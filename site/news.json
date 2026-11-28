@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T12:57:12Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T21:43:58Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内方面，央行发布存贷款利率新规，取消贷款罚息利率上下限；国常会强调发挥“国家队”稳市作用，股票型ETF十月以来净申购近8000亿；指数样本调整涉及长鑫科技等；巴基斯坦航天员访华及航天合作受关注。",
+    "overview": "国内方面，国常会部署稳市政策、央行调整存贷款规则、台海军事动态及多地民生经济议题受关注。",
     "items": [
-      {
-        "id": "5a123377296810734a60",
-        "title": "央行发布人民币存贷款利率管理新规：取消贷款罚息利率的上下限",
-        "summary": "央行发布人民币存贷款利率管理新规，取消贷款罚息利率上下限，规范计结息管理。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34576324",
-        "publishedAt": "2026-11-28T12:57:12Z"
-      },
-      {
-        "id": "4462df7cfdebedb375bf",
-        "title": "合力稳市！“国家队”护盘过程中各类机构均为净买入，股票型ETF十月以来净申购近8000亿",
-        "summary": "“国家队”护盘期间各类机构均为净买入，股票型ETF十月以来净申购近8000亿元。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34576889",
-        "publishedAt": "2026-11-28T12:57:12Z"
-      },
       {
         "id": "0e5c1bf0e6ad6a50441d",
         "title": "【早报】国常会：加力发挥“国家队”稳市作用；深夜，美股存储股全线大爆发；黄金、白银，同步反弹",
-        "summary": "国常会要求加力发挥“国家队”稳市作用；美股存储股大涨，黄金白银同步反弹。",
+        "summary": "国常会强调加力发挥“国家队”稳市作用，释放增量政策信号。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2547143",
-        "publishedAt": "2026-11-28T12:57:12Z"
+        "publishedAt": "2026-11-28T21:43:58Z"
       },
       {
-        "id": "5e5a179af8c5ef239487",
-        "title": "涉长鑫科技、长飞光纤、源杰科技等，上证50、科创50、创业板50调整指数样本",
-        "summary": "上证50、科创50、创业板50调整指数样本，涉及长鑫科技、长飞光纤、源杰科技等。",
+        "id": "c05a540497bb3346ffaa",
+        "title": "我军45架艘次军机舰船位台岛周边活动",
+        "summary": "我军45架艘次军机舰船在台岛周边活动，台海动态持续受关注。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7713080906977886746/",
+        "publishedAt": "2026-11-28T21:43:58Z"
+      },
+      {
+        "id": "45dbe478dab7a3bae303",
+        "title": "央行新规调整大额存单业务规则、规范存贷款计结息管理 业内：储户“买了难变现”顾虑有望缓解 预计罚息利率总体将有所下行",
+        "summary": "央行新规调整大额存单业务规则，规范存贷款计结息管理。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2546872",
-        "publishedAt": "2026-11-28T12:57:12Z"
+        "url": "https://www.cls.cn/detail/2546952",
+        "publishedAt": "2026-11-28T21:43:58Z"
       },
       {
-        "id": "e3800008fd529930a94f",
-        "title": "我国河湖面貌发生历史性改善",
-        "summary": "我国河湖面貌发生历史性改善，水生态环境质量持续提升。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7712844263637942810/",
-        "publishedAt": "2026-11-28T12:57:12Z"
+        "id": "971d44b3139bebfc3d11",
+        "title": "不接受！日本长崎市篡改“南京大屠杀”",
+        "summary": "日本长崎市篡改“南京大屠杀”表述，中方表示不接受。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yQFa0dyZPh",
+        "publishedAt": "2026-11-28T21:43:58Z"
       },
       {
-        "id": "040b27070c66c060b0cf",
-        "title": "今年前10个月物流业总收入12.3万亿元",
-        "summary": "今年前10个月物流业总收入12.3万亿元，行业运行总体平稳。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E5%89%8D10%E4%B8%AA%E6%9C%88%E7%89%A9%E6%B5%81%E4%B8%9A%E6%80%BB%E6%94%B6%E5%85%A512.3%E4%B8%87%E4%BA%BF%E5%85%83",
-        "publishedAt": "2026-11-28T12:57:12Z"
+        "id": "1ed9c606e7e85bc3226c",
+        "title": "经济日报刊文：“399元羽绒服卖断货”是消费降级吗？",
+        "summary": "经济日报刊文讨论“399元羽绒服卖断货”是否意味消费降级。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34579821",
+        "publishedAt": "2026-11-28T21:43:58Z"
       },
       {
-        "id": "d08c2443a4a915a0f071",
-        "title": "人民日报评论：英语科目何去何从",
-        "summary": "人民日报评论探讨英语科目何去何从，引发教育政策关注。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E8%AE%BA%EF%BC%9A%E8%8B%B1%E8%AF%AD%E7%A7%91%E7%9B%AE%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E",
-        "publishedAt": "2026-11-28T12:57:12Z"
+        "id": "541efb08215e7e518c54",
+        "title": "高盛首次覆盖宇树给予“卖出”评级：股价已提前透支未来十年的增长预期",
+        "summary": "高盛首次覆盖宇树科技并给予“卖出”评级，称股价透支未来增长。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3786894",
+        "publishedAt": "2026-11-28T21:43:58Z"
       },
       {
-        "id": "49e17a3350d92e3309c1",
-        "title": "巴航天员为何只在中国空间站待几天",
-        "summary": "巴航天员为何只在中国空间站待几天，引发对中巴航天合作的关注。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7713169712586165810/",
-        "publishedAt": "2026-11-28T12:57:12Z"
+        "id": "6018a56bba31b53a390f",
+        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+        "summary": "神舟二十三号和神舟二十四号航天员完成在轨交接。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34583112",
+        "publishedAt": "2026-11-28T21:43:58Z"
+      },
+      {
+        "id": "12c00107c0dc403e3db1",
+        "title": "有关暗物质，我国科学家有新发现",
+        "summary": "我国科学家在暗物质研究方面取得新发现。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2547239",
+        "publishedAt": "2026-11-28T21:43:58Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，阿富汗东部学校附近爆炸致重大伤亡；西班牙大选投票，极右翼可能首次入阁；以色列在加沙空袭致MSF两名员工死亡；阿根廷阻止福克兰群岛石油钻探的请求被国际法庭驳回；OpenAI反诉苹果窃取商业秘密。",
+    "overview": "国际方面，西班牙大选极右翼崛起、阿富汗学校爆炸、以色列组阁谈判及多国网络安全事件成为焦点。",
     "items": [
-      {
-        "id": "754fd678a054285a7a97",
-        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-        "summary": "阿富汗东部学校附近爆炸致至少10名学生死亡、百余人受伤，官方称系炸药库疏忽所致。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-28T04:49:44Z"
-      },
       {
         "id": "2895acc4c8a17bf39ac9",
         "title": "Spain to vote in election that could put far right in power for first time since Franco",
-        "summary": "西班牙大选投票，极右翼可能首次进入政府，首相桑切斯面临严峻挑战。",
+        "summary": "西班牙大选投票，极右翼或首次进入政府，首相桑切斯面临挑战。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
         "publishedAt": "2026-11-28T03:00:39Z"
       },
       {
+        "id": "754fd678a054285a7a97",
+        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+        "summary": "阿富汗东部学校附近爆炸致至少10名学生死亡、百余人受伤。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-28T04:49:44Z"
+      },
+      {
+        "id": "f3246d897da8e6445a3e",
+        "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+        "summary": "以色列看守总理内塔尼亚胡提议与艾森科特轮流担任总理并谈组阁。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+        "publishedAt": "2026-11-28T10:48:52Z"
+      },
+      {
+        "id": "dd0a82fca3d73d36ffa1",
+        "title": "UK pensions department confirms cyberattack",
+        "summary": "英国就业与养老金部确认网络攻击，部分在线服务下线。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-11-28T11:16:00Z"
+      },
+      {
+        "id": "0e4408a7dbad214d8b7a",
+        "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+        "summary": "俄乌互相打击能源基础设施，袭击已致至少10人死亡。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+        "publishedAt": "2026-11-28T10:06:10Z"
+      },
+      {
+        "id": "920c21d7d1cc150fe94e",
+        "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+        "summary": "台湾地区民进党在地方选举中取得十年来最佳结果。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+        "publishedAt": "2026-11-28T09:39:53Z"
+      },
+      {
         "id": "b009a94b885e3d4094eb",
         "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-        "summary": "以色列空袭加沙城MSF诊所，致两名工作人员死亡，世卫组织谴责。",
+        "summary": "以色列空袭加沙城MSF诊所，致两名无国界医生组织员工死亡。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
         "publishedAt": "2026-11-28T04:14:49Z"
       },
       {
-        "id": "26ba8f7d0ce69fd68144",
-        "title": "Argentina's bid to stop Falklands oil drilling rejected",
-        "summary": "国际法庭驳回阿根廷阻止福克兰群岛石油钻探的请求，英以合资企业将开始勘探。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-28T04:36:59Z"
-      },
-      {
-        "id": "d93ac76146d39bacd8e6",
-        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-        "summary": "OpenAI反诉苹果窃取商业秘密，并称苹果施压硬件供应商，双方法律战升级。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-28T03:35:34Z"
-      },
-      {
-        "id": "f67a91e9f4bf230f8f06",
-        "title": "Polls open in Taiwan's closely watched local elections",
-        "summary": "台湾地区举行地方选举，投票站开放，聚焦交通、育儿等民生议题。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/polls-open-in-taiwan-s-closely-watched-local-elections/a-80083086?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-11-27T18:37:00Z"
-      },
-      {
-        "id": "ea9fd5a8f3d05e55d6a9",
-        "title": "Ukraine's expertise comes in handy for international drone alliances",
-        "summary": "乌克兰与德国等欧洲国家扩大无人机合作，重塑欧洲防务产业格局。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-11-28T04:52:00Z"
-      },
-      {
-        "id": "92cf9b7a9581020a36e4",
-        "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-        "summary": "英国就业与养老金部网络事件疑似攻击，前首席技术官称政府已下线相关服务。",
+        "id": "bd02b863f15a582851b9",
+        "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+        "summary": "比利时当局以规划许可问题要求谷歌停止建设大型数据中心。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-        "publishedAt": "2026-11-28T02:52:00Z"
+        "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+        "publishedAt": "2026-11-28T09:09:41Z"
       }
     ]
   }
