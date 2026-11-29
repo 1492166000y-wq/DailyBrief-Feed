@@ -1,34 +1,66 @@
 {
   "version": 1,
   "date": "2026-11-29",
-  "generatedAt": "2026-11-28T21:43:58Z",
+  "generatedAt": "2026-11-29T03:02:05Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内方面，国常会部署稳市政策、央行调整存贷款规则、台海军事动态及多地民生经济议题受关注。",
+    "overview": "国常会首提“国家队”稳市作用，A股迎增量资金与制度调整；科技创新与航天、军工进展受关注；国际时事涉及中日、巴以与伊朗局势。",
     "items": [
+      {
+        "id": "f277e51e66eb7df5c4df",
+        "title": "重量级定调！国常会首提“国家队”，释放重要信号",
+        "summary": "国常会首提“国家队”稳市，释放加力发挥其稳市作用的重要信号。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34583696",
+        "publishedAt": "2026-11-29T03:02:05Z"
+      },
       {
         "id": "0e5c1bf0e6ad6a50441d",
         "title": "【早报】国常会：加力发挥“国家队”稳市作用；深夜，美股存储股全线大爆发；黄金、白银，同步反弹",
-        "summary": "国常会强调加力发挥“国家队”稳市作用，释放增量政策信号。",
+        "summary": "早报聚焦国常会稳市部署、美股存储股大涨及金银反弹。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2547143",
-        "publishedAt": "2026-11-28T21:43:58Z"
+        "publishedAt": "2026-11-29T03:02:05Z"
       },
       {
-        "id": "c05a540497bb3346ffaa",
-        "title": "我军45架艘次军机舰船位台岛周边活动",
-        "summary": "我军45架艘次军机舰船在台岛周边活动，台海动态持续受关注。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7713080906977886746/",
-        "publishedAt": "2026-11-28T21:43:58Z"
+        "id": "088d80cb8a45b92eae6a",
+        "title": "A股近4000亿增量资金即将进场",
+        "summary": "A股近4000亿增量资金即将进场，市场资金面预期改善。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E8%BF%914000%E4%BA%BF%E5%A2%9E%E9%87%8F%E8%B5%84%E9%87%91%E5%8D%B3%E5%B0%86%E8%BF%9B%E5%9C%BA",
+        "publishedAt": "2026-11-29T03:02:05Z"
       },
       {
-        "id": "45dbe478dab7a3bae303",
-        "title": "央行新规调整大额存单业务规则、规范存贷款计结息管理 业内：储户“买了难变现”顾虑有望缓解 预计罚息利率总体将有所下行",
-        "summary": "央行新规调整大额存单业务规则，规范存贷款计结息管理。",
+        "id": "cfb5fc3da3d25fc72b37",
+        "title": "国常会释放稳市新信号，后市怎么走？卖方一线解读：增量政策可期",
+        "summary": "卖方解读国常会稳市新信号，预计增量政策有望落地。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2546952",
-        "publishedAt": "2026-11-28T21:43:58Z"
+        "url": "https://www.cls.cn/detail/2547218",
+        "publishedAt": "2026-11-29T03:02:05Z"
+      },
+      {
+        "id": "2de963934432080ea6dd",
+        "title": "中信建投：八次国常会后的市场规律",
+        "summary": "中信建投梳理八次国常会后的市场规律，研判后续走势。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3786907",
+        "publishedAt": "2026-11-29T03:02:05Z"
+      },
+      {
+        "id": "6018a56bba31b53a390f",
+        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+        "summary": "神舟二十三号与神舟二十四号航天员完成在轨交接。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34583112",
+        "publishedAt": "2026-11-29T03:02:05Z"
+      },
+      {
+        "id": "fb00904e324f8db93cdb",
+        "title": "歼-35A飞抵珠海，将首次真机进馆展出",
+        "summary": "歼-35A飞抵珠海，将首次以真机进馆方式展出。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34581386",
+        "publishedAt": "2026-11-29T03:02:05Z"
       },
       {
         "id": "971d44b3139bebfc3d11",
@@ -36,76 +68,36 @@
         "summary": "日本长崎市篡改“南京大屠杀”表述，中方表示不接受。",
         "source": "凤凰网",
         "url": "https://news.ifeng.com/c/8yQFa0dyZPh",
-        "publishedAt": "2026-11-28T21:43:58Z"
-      },
-      {
-        "id": "1ed9c606e7e85bc3226c",
-        "title": "经济日报刊文：“399元羽绒服卖断货”是消费降级吗？",
-        "summary": "经济日报刊文讨论“399元羽绒服卖断货”是否意味消费降级。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34579821",
-        "publishedAt": "2026-11-28T21:43:58Z"
-      },
-      {
-        "id": "541efb08215e7e518c54",
-        "title": "高盛首次覆盖宇树给予“卖出”评级：股价已提前透支未来十年的增长预期",
-        "summary": "高盛首次覆盖宇树科技并给予“卖出”评级，称股价透支未来增长。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3786894",
-        "publishedAt": "2026-11-28T21:43:58Z"
-      },
-      {
-        "id": "6018a56bba31b53a390f",
-        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-        "summary": "神舟二十三号和神舟二十四号航天员完成在轨交接。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34583112",
-        "publishedAt": "2026-11-28T21:43:58Z"
-      },
-      {
-        "id": "12c00107c0dc403e3db1",
-        "title": "有关暗物质，我国科学家有新发现",
-        "summary": "我国科学家在暗物质研究方面取得新发现。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2547239",
-        "publishedAt": "2026-11-28T21:43:58Z"
+        "publishedAt": "2026-11-29T03:02:05Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，西班牙大选极右翼崛起、阿富汗学校爆炸、以色列组阁谈判及多国网络安全事件成为焦点。",
+    "overview": "西班牙大选投票，极右翼或首次进入政府；以色列组阁磋商；俄乌互袭能源设施；阿富汗、缅甸爆炸与空袭致重大伤亡；美国洛杉矶地震及英国网络攻击。",
     "items": [
       {
         "id": "2895acc4c8a17bf39ac9",
         "title": "Spain to vote in election that could put far right in power for first time since Franco",
-        "summary": "西班牙大选投票，极右翼或首次进入政府，首相桑切斯面临挑战。",
+        "summary": "西班牙大选投票，极右翼或首次进入政府，桑切斯面临挑战。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
         "publishedAt": "2026-11-28T03:00:39Z"
       },
       {
-        "id": "754fd678a054285a7a97",
-        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-        "summary": "阿富汗东部学校附近爆炸致至少10名学生死亡、百余人受伤。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-28T04:49:44Z"
-      },
-      {
         "id": "f3246d897da8e6445a3e",
         "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-        "summary": "以色列看守总理内塔尼亚胡提议与艾森科特轮流担任总理并谈组阁。",
+        "summary": "内塔尼亚胡提议与艾森科特轮流担任总理，并磋商组阁。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
         "publishedAt": "2026-11-28T10:48:52Z"
       },
       {
-        "id": "dd0a82fca3d73d36ffa1",
-        "title": "UK pensions department confirms cyberattack",
-        "summary": "英国就业与养老金部确认网络攻击，部分在线服务下线。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-11-28T11:16:00Z"
+        "id": "b348b259457fe2a1d9e7",
+        "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+        "summary": "艾森科特回应内塔尼亚胡提议，邀请其立即举行会谈。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+        "publishedAt": "2026-11-28T12:04:23Z"
       },
       {
         "id": "0e4408a7dbad214d8b7a",
@@ -116,28 +108,36 @@
         "publishedAt": "2026-11-28T10:06:10Z"
       },
       {
-        "id": "920c21d7d1cc150fe94e",
-        "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-        "summary": "台湾地区民进党在地方选举中取得十年来最佳结果。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-        "publishedAt": "2026-11-28T09:39:53Z"
+        "id": "754fd678a054285a7a97",
+        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+        "summary": "阿富汗东部学校附近爆炸，至少10名学生死亡、百余人受伤。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-28T04:49:44Z"
       },
       {
-        "id": "b009a94b885e3d4094eb",
-        "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-        "summary": "以色列空袭加沙城MSF诊所，致两名无国界医生组织员工死亡。",
+        "id": "6709b6ad20b1b24a4968",
+        "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+        "summary": "缅甸军方空袭婚礼现场与市场，至少30人死亡。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-        "publishedAt": "2026-11-28T04:14:49Z"
+        "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+        "publishedAt": "2026-11-28T13:40:35Z"
       },
       {
-        "id": "bd02b863f15a582851b9",
-        "title": "Google told to cease building Belgian datacentre over lack of planning permit",
-        "summary": "比利时当局以规划许可问题要求谷歌停止建设大型数据中心。",
+        "id": "7c43fb07e69d1637e4ec",
+        "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+        "summary": "美国洛杉矶地区发生5级地震，触发40余次余震。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-        "publishedAt": "2026-11-28T09:09:41Z"
+        "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+        "publishedAt": "2026-11-28T16:12:00Z"
+      },
+      {
+        "id": "dd0a82fca3d73d36ffa1",
+        "title": "UK pensions department confirms cyberattack",
+        "summary": "英国就业与养老金部确认遭网络攻击，部分在线服务下线。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-11-28T11:16:00Z"
       }
     ]
   }
