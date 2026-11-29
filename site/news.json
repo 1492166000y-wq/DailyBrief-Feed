@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T03:02:05Z",
+  "generatedAt": "2026-11-29T13:20:39Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国常会首提“国家队”稳市作用，A股迎增量资金与制度调整；科技创新与航天、军工进展受关注；国际时事涉及中日、巴以与伊朗局势。",
+    "overview": "国内重要新闻已按影响范围、时效与来源权重整理。",
     "items": [
       {
-        "id": "f277e51e66eb7df5c4df",
-        "title": "重量级定调！国常会首提“国家队”，释放重要信号",
-        "summary": "国常会首提“国家队”稳市，释放加力发挥其稳市作用的重要信号。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34583696",
-        "publishedAt": "2026-11-29T03:02:05Z"
-      },
-      {
-        "id": "0e5c1bf0e6ad6a50441d",
-        "title": "【早报】国常会：加力发挥“国家队”稳市作用；深夜，美股存储股全线大爆发；黄金、白银，同步反弹",
-        "summary": "早报聚焦国常会稳市部署、美股存储股大涨及金银反弹。",
+        "id": "c285acc8cd33af460514",
+        "title": "人民日报：以深化改革之进 夯实资本市场之稳",
+        "summary": "人民日报发文定调资本市场，强调以深化改革夯实市场稳定基础。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2547143",
-        "publishedAt": "2026-11-29T03:02:05Z"
+        "url": "https://www.cls.cn/detail/2547420",
+        "publishedAt": "2026-11-29T13:20:39Z"
       },
       {
-        "id": "088d80cb8a45b92eae6a",
-        "title": "A股近4000亿增量资金即将进场",
-        "summary": "A股近4000亿增量资金即将进场，市场资金面预期改善。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E8%BF%914000%E4%BA%BF%E5%A2%9E%E9%87%8F%E8%B5%84%E9%87%91%E5%8D%B3%E5%B0%86%E8%BF%9B%E5%9C%BA",
-        "publishedAt": "2026-11-29T03:02:05Z"
-      },
-      {
-        "id": "cfb5fc3da3d25fc72b37",
-        "title": "国常会释放稳市新信号，后市怎么走？卖方一线解读：增量政策可期",
-        "summary": "卖方解读国常会稳市新信号，预计增量政策有望落地。",
+        "id": "d2688c70cf2949d3e66f",
+        "title": "周末要闻汇总：事关资本市场，国务院、央行、证监会最新部署来了",
+        "summary": "国务院、央行、证监会周末密集部署资本市场稳定工作。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2547218",
-        "publishedAt": "2026-11-29T03:02:05Z"
+        "url": "https://www.cls.cn/detail/2547429",
+        "publishedAt": "2026-11-29T13:20:39Z"
       },
       {
-        "id": "2de963934432080ea6dd",
-        "title": "中信建投：八次国常会后的市场规律",
-        "summary": "中信建投梳理八次国常会后的市场规律，研判后续走势。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3786907",
-        "publishedAt": "2026-11-29T03:02:05Z"
+        "id": "0776f007718c8c38a709",
+        "title": "东风着陆场将首次迎回外籍航天员",
+        "summary": "东风着陆场将首次迎回外籍航天员，标志中国航天国际合作新进展。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7713486375047676442/",
+        "publishedAt": "2026-11-29T13:20:39Z"
       },
       {
-        "id": "6018a56bba31b53a390f",
-        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-        "summary": "神舟二十三号与神舟二十四号航天员完成在轨交接。",
+        "id": "be7553202eb370603e8e",
+        "title": "人类首次获取的月背月壤在上海科技馆展出",
+        "summary": "人类首次获取的月背月壤在上海科技馆展出，展示深空探测成果。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34583112",
-        "publishedAt": "2026-11-29T03:02:05Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34584560",
+        "publishedAt": "2026-11-29T13:20:39Z"
       },
       {
-        "id": "fb00904e324f8db93cdb",
-        "title": "歼-35A飞抵珠海，将首次真机进馆展出",
-        "summary": "歼-35A飞抵珠海，将首次以真机进馆方式展出。",
+        "id": "7917098339d06d32d130",
+        "title": "A股重要调整明起实施",
+        "summary": "A股重要调整明起实施，涉及交易机制或指数成分变动。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7710945931923718706/",
+        "publishedAt": "2026-11-29T13:20:39Z"
+      },
+      {
+        "id": "9adef18affe45a246f1a",
+        "title": "央媒曝光湖北公安县丹水河变黑水河：大面积死鱼死虾，记者取样被执法队长阻拦",
+        "summary": "央媒曝光湖北公安县丹水河变黑水河，致大量鱼虾死亡，记者取样受阻。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34581386",
-        "publishedAt": "2026-11-29T03:02:05Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34587450",
+        "publishedAt": "2026-11-29T13:20:39Z"
       },
       {
-        "id": "971d44b3139bebfc3d11",
-        "title": "不接受！日本长崎市篡改“南京大屠杀”",
-        "summary": "日本长崎市篡改“南京大屠杀”表述，中方表示不接受。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yQFa0dyZPh",
-        "publishedAt": "2026-11-29T03:02:05Z"
+        "id": "2fa517262b6847e00803",
+        "title": "马上测｜新规实施后电信、移动、联通、广电开机广告没了，仍有电信用户开机不能全屏直播",
+        "summary": "新规实施后多数运营商开机广告取消，但仍有电信用户无法全屏直播。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34584706",
+        "publishedAt": "2026-11-29T13:20:39Z"
+      },
+      {
+        "id": "60987cfa10ca547a1c88",
+        "title": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势",
+        "summary": "马斯克披露谷歌意向租用SpaceX更多算力，GPU租赁价格呈上行趋势。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2547251",
+        "publishedAt": "2026-11-29T13:20:39Z"
       }
     ]
   },
   "global": {
-    "overview": "西班牙大选投票，极右翼或首次进入政府；以色列组阁磋商；俄乌互袭能源设施；阿富汗、缅甸爆炸与空袭致重大伤亡；美国洛杉矶地震及英国网络攻击。",
+    "overview": "国际重要新闻已按公共影响、时效与来源权重整理。",
     "items": [
       {
-        "id": "2895acc4c8a17bf39ac9",
-        "title": "Spain to vote in election that could put far right in power for first time since Franco",
-        "summary": "西班牙大选投票，极右翼或首次进入政府，桑切斯面临挑战。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-        "publishedAt": "2026-11-28T03:00:39Z"
-      },
-      {
-        "id": "f3246d897da8e6445a3e",
-        "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-        "summary": "内塔尼亚胡提议与艾森科特轮流担任总理，并磋商组阁。",
+        "id": "bb72cedfdc21781637b4",
+        "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
+        "summary": "西班牙大选投票，桑切斯与费霍角逐首相，极右翼Vox党或获进展。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-        "publishedAt": "2026-11-28T10:48:52Z"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+        "publishedAt": "2026-11-29T01:40:55Z"
       },
       {
         "id": "b348b259457fe2a1d9e7",
         "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-        "summary": "艾森科特回应内塔尼亚胡提议，邀请其立即举行会谈。",
+        "summary": "以色列看守总理内塔尼亚胡提议与艾森科特轮流任总理并磋商组阁。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-        "publishedAt": "2026-11-28T12:04:23Z"
+        "publishedAt": "2026-11-29T04:23:02Z"
       },
       {
-        "id": "0e4408a7dbad214d8b7a",
-        "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-        "summary": "俄乌互相打击能源基础设施，袭击已致至少10人死亡。",
+        "id": "372abfce0bfa278f1a68",
+        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+        "summary": "俄军空袭乌克兰扎波罗热等地致至少3死，莫斯科称控制一村庄。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-        "publishedAt": "2026-11-28T10:06:10Z"
+        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+        "publishedAt": "2026-11-29T02:50:38Z"
       },
       {
-        "id": "754fd678a054285a7a97",
-        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-        "summary": "阿富汗东部学校附近爆炸，至少10名学生死亡、百余人受伤。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-28T04:49:44Z"
+        "id": "c42a6d24207c3f3f935a",
+        "title": "Flames rise from burning ship near Strait of Hormuz",
+        "summary": "霍尔木兹海峡附近阿曼海域一船只起火，网络视频显示火焰升腾。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+        "publishedAt": "2026-11-29T04:55:00Z"
       },
       {
-        "id": "6709b6ad20b1b24a4968",
-        "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-        "summary": "缅甸军方空袭婚礼现场与市场，至少30人死亡。",
+        "id": "150a7e8be303059f0be7",
+        "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
+        "summary": "波黑以涉嫌间谍活动为由驱逐四名伊朗公民，其中三人有外交身份。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+        "publishedAt": "2026-11-29T04:50:44Z"
+      },
+      {
+        "id": "55b62848c2aa03eceb63",
+        "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+        "summary": "孟加拉国因哈西娜回国计划引发紧张，执政党与支持者冲突致2死。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+        "publishedAt": "2026-11-29T04:16:59Z"
+      },
+      {
+        "id": "7430e97a0bbffa2e546b",
+        "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+        "summary": "巴基斯坦宣布向沙特派兵，增强防御以应对胡塞武装袭击。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+        "publishedAt": "2026-11-29T03:29:44Z"
+      },
+      {
+        "id": "160999c2392e51755708",
+        "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+        "summary": "英国就业与养老金部确认遭网络攻击，内阁大臣警告或现更多攻击。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-        "publishedAt": "2026-11-28T13:40:35Z"
-      },
-      {
-        "id": "7c43fb07e69d1637e4ec",
-        "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-        "summary": "美国洛杉矶地区发生5级地震，触发40余次余震。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-        "publishedAt": "2026-11-28T16:12:00Z"
-      },
-      {
-        "id": "dd0a82fca3d73d36ffa1",
-        "title": "UK pensions department confirms cyberattack",
-        "summary": "英国就业与养老金部确认遭网络攻击，部分在线服务下线。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-11-28T11:16:00Z"
+        "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+        "publishedAt": "2026-11-29T03:15:05Z"
       }
     ]
   }
