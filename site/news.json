@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T13:20:39Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T21:45:07Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内重要新闻已按影响范围、时效与来源权重整理。",
+    "overview": "国内聚焦资本市场稳市政策密集部署与A股调整，神舟二十三号返回、国考举行等重大事件，另有公考虚假报名、饮水工程与生态污染等监督报道。",
     "items": [
-      {
-        "id": "c285acc8cd33af460514",
-        "title": "人民日报：以深化改革之进 夯实资本市场之稳",
-        "summary": "人民日报发文定调资本市场，强调以深化改革夯实市场稳定基础。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2547420",
-        "publishedAt": "2026-11-29T13:20:39Z"
-      },
       {
         "id": "d2688c70cf2949d3e66f",
         "title": "周末要闻汇总：事关资本市场，国务院、央行、证监会最新部署来了",
-        "summary": "国务院、央行、证监会周末密集部署资本市场稳定工作。",
+        "summary": "国务院、央行、证监会对资本市场作出最新部署，周末多项稳市政策集中释放。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2547429",
-        "publishedAt": "2026-11-29T13:20:39Z"
+        "publishedAt": "2026-11-29T21:45:07Z"
       },
       {
-        "id": "0776f007718c8c38a709",
-        "title": "东风着陆场将首次迎回外籍航天员",
-        "summary": "东风着陆场将首次迎回外籍航天员，标志中国航天国际合作新进展。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7713486375047676442/",
-        "publishedAt": "2026-11-29T13:20:39Z"
-      },
-      {
-        "id": "be7553202eb370603e8e",
-        "title": "人类首次获取的月背月壤在上海科技馆展出",
-        "summary": "人类首次获取的月背月壤在上海科技馆展出，展示深空探测成果。",
+        "id": "bae64f3d984e8006758a",
+        "title": "国常会重磅信号稳市！10位券商首席最新解读：资本市场战略定位提升，A股“政策底”已现",
+        "summary": "国常会释放稳市信号，10位券商首席解读称资本市场战略定位提升，A股政策底已现。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34584560",
-        "publishedAt": "2026-11-29T13:20:39Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34576213",
+        "publishedAt": "2026-11-29T21:45:07Z"
       },
       {
-        "id": "7917098339d06d32d130",
-        "title": "A股重要调整明起实施",
-        "summary": "A股重要调整明起实施，涉及交易机制或指数成分变动。",
+        "id": "dc9328c0b5b530815429",
+        "title": "国常会明确稳市“子弹不限量”",
+        "summary": "国常会明确稳市“子弹不限量”，释放更强力度政策支持资本市场的信号。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%B8%B8%E4%BC%9A%E6%98%8E%E7%A1%AE%E7%A8%B3%E5%B8%82%E2%80%9C%E5%AD%90%E5%BC%B9%E4%B8%8D%E9%99%90%E9%87%8F%E2%80%9D",
+        "publishedAt": "2026-11-29T21:45:07Z"
+      },
+      {
+        "id": "44537c4c1460a391f7a4",
+        "title": "A股重要调整，明起实施",
+        "summary": "A股重要指数与规则调整将于明日起正式实施，市场关注资金面与配置影响。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2547339",
+        "publishedAt": "2026-11-29T21:45:07Z"
+      },
+      {
+        "id": "c285acc8cd33af460514",
+        "title": "人民日报：以深化改革之进 夯实资本市场之稳",
+        "summary": "人民日报发文称以深化改革之进夯实资本市场之稳，强调制度性建设方向。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2547420",
+        "publishedAt": "2026-11-29T21:45:07Z"
+      },
+      {
+        "id": "f6605603f3ca3e618088",
+        "title": "日本前首相为日本侵略历史道歉",
+        "summary": "日本前首相就日本侵略历史作出道歉表态，引发关注。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7710945931923718706/",
-        "publishedAt": "2026-11-29T13:20:39Z"
+        "url": "https://www.toutiao.com/trending/7713061497224855606/",
+        "publishedAt": "2026-11-29T21:45:07Z"
+      },
+      {
+        "id": "773adf85d6880dd103da",
+        "title": "神23回地球",
+        "summary": "神舟二十三号乘组返回地球，3名航天员安全着陆，返回用时约50分钟。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9E23%E5%9B%9E%E5%9C%B0%E7%90%83%23",
+        "publishedAt": "2026-11-29T21:45:07Z"
       },
       {
         "id": "9adef18affe45a246f1a",
         "title": "央媒曝光湖北公安县丹水河变黑水河：大面积死鱼死虾，记者取样被执法队长阻拦",
-        "summary": "央媒曝光湖北公安县丹水河变黑水河，致大量鱼虾死亡，记者取样受阻。",
+        "summary": "央媒曝光湖北公安县丹水河变黑水河，出现大面积死鱼死虾，记者取样被执法人员阻拦。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34587450",
-        "publishedAt": "2026-11-29T13:20:39Z"
-      },
-      {
-        "id": "2fa517262b6847e00803",
-        "title": "马上测｜新规实施后电信、移动、联通、广电开机广告没了，仍有电信用户开机不能全屏直播",
-        "summary": "新规实施后多数运营商开机广告取消，但仍有电信用户无法全屏直播。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34584706",
-        "publishedAt": "2026-11-29T13:20:39Z"
-      },
-      {
-        "id": "60987cfa10ca547a1c88",
-        "title": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势",
-        "summary": "马斯克披露谷歌意向租用SpaceX更多算力，GPU租赁价格呈上行趋势。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2547251",
-        "publishedAt": "2026-11-29T13:20:39Z"
+        "publishedAt": "2026-11-29T21:45:07Z"
       }
     ]
   },
   "global": {
-    "overview": "国际重要新闻已按公共影响、时效与来源权重整理。",
+    "overview": "国际关注西班牙大选右翼逼近多数、以色列组阁谈判与内塔尼亚胡去留、胡塞袭击沙特及巴基斯坦派兵，另有美国银行业风险与瑞士放宽军售。",
     "items": [
       {
-        "id": "bb72cedfdc21781637b4",
-        "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
-        "summary": "西班牙大选投票，桑切斯与费霍角逐首相，极右翼Vox党或获进展。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-        "publishedAt": "2026-11-29T01:40:55Z"
-      },
-      {
-        "id": "b348b259457fe2a1d9e7",
-        "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-        "summary": "以色列看守总理内塔尼亚胡提议与艾森科特轮流任总理并磋商组阁。",
+        "id": "ea648e9c0802986a22e6",
+        "title": "Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live",
+        "summary": "西班牙大选部分结果显示，人民党与Vox逼近议会多数，桑切斯八年执政面临终结。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-        "publishedAt": "2026-11-29T04:23:02Z"
+        "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+        "publishedAt": "2026-11-29T13:31:45Z"
       },
       {
-        "id": "372abfce0bfa278f1a68",
-        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-        "summary": "俄军空袭乌克兰扎波罗热等地致至少3死，莫斯科称控制一村庄。",
+        "id": "2be089994e8cf4cee015",
+        "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+        "summary": "以色列组阁谈判中，艾森科特淡化与内塔尼亚胡组建联合政府的前景。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-        "publishedAt": "2026-11-29T02:50:38Z"
+        "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+        "publishedAt": "2026-11-29T12:16:24Z"
       },
       {
-        "id": "c42a6d24207c3f3f935a",
-        "title": "Flames rise from burning ship near Strait of Hormuz",
-        "summary": "霍尔木兹海峡附近阿曼海域一船只起火，网络视频显示火焰升腾。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
-        "publishedAt": "2026-11-29T04:55:00Z"
+        "id": "d1f614d65294a29dac5a",
+        "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+        "summary": "胡塞武装称袭击沙特天然气设施与吉达港，沙特领导联军称打击也门荷台达港。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-29T13:25:49Z"
       },
       {
-        "id": "150a7e8be303059f0be7",
-        "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
-        "summary": "波黑以涉嫌间谍活动为由驱逐四名伊朗公民，其中三人有外交身份。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
-        "publishedAt": "2026-11-29T04:50:44Z"
+        "id": "ee687e07fdab6cac221e",
+        "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+        "summary": "巴基斯坦确认依据防务协议向沙特部署部队，为“麦加防务联盟”下首次此类行动。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-11-29T09:06:00Z"
       },
       {
-        "id": "55b62848c2aa03eceb63",
-        "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
-        "summary": "孟加拉国因哈西娜回国计划引发紧张，执政党与支持者冲突致2死。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-        "publishedAt": "2026-11-29T04:16:59Z"
-      },
-      {
-        "id": "7430e97a0bbffa2e546b",
-        "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-        "summary": "巴基斯坦宣布向沙特派兵，增强防御以应对胡塞武装袭击。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-        "publishedAt": "2026-11-29T03:29:44Z"
-      },
-      {
-        "id": "160999c2392e51755708",
-        "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-        "summary": "英国就业与养老金部确认遭网络攻击，内阁大臣警告或现更多攻击。",
+        "id": "a6fda1dbc38326b8a654",
+        "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+        "summary": "美国监管机构关闭联合忠诚银行，为2024年以来美国最大银行倒闭案。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-        "publishedAt": "2026-11-29T03:15:05Z"
+        "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+        "publishedAt": "2026-11-29T12:53:16Z"
+      },
+      {
+        "id": "e37f6cd0fe5ab3a452b1",
+        "title": "Switzerland votes to ease strict restrictions on arms exports",
+        "summary": "瑞士公投以54.3%通过放宽武器出口限制，允许向36个西方国家售武，引发中立性争议。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+        "publishedAt": "2026-11-29T10:02:14Z"
+      },
+      {
+        "id": "a1cd3858927cdb5a551a",
+        "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
+        "summary": "马斯克旗下SpaceX否认伊朗使用星链协调袭击美军的报道，此前《华盛顿邮报》作出相关指控。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-11-29T12:33:00Z"
+      },
+      {
+        "id": "4606054cab4bcbec90e1",
+        "title": "Myanmar air raids kill at least 70 civilians, including children",
+        "summary": "缅甸军方空袭婚礼场所、居民区与学校，造成至少70名平民死亡，含儿童。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+        "publishedAt": "2026-11-29T09:32:53Z"
       }
     ]
   }
