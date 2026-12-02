@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T06:51:03Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:45:19Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "金正恩国事访华、英伟达治理与人事变动、国内楼市与企业动态，以及AI芯片产业动向构成当日国内要点。",
+    "overview": "2026年12月2日国内时政、宏观经济与科技产业要闻综述：中共中央纪念朱德诞辰140周年，习近平发表讲话；习近平同金正恩会谈，中朝高层互动受关注；国台办就两岸议题发声；巴菲特逝世引发财经界关注；英伟达相关动向波及A股产业链；中方延长对49国免签政策。",
     "items": [
       {
-        "id": "ea54427c9384b6a44e1d",
-        "title": "金正恩抵达北京",
-        "summary": "金正恩抵达北京，展开对中国的国事访问，中朝高层互动引发外界高度关注。",
+        "id": "59b100ff63de0bf6f2cd",
+        "title": "中共中央举行纪念朱德同志诞辰140周年座谈会，习近平发表重要讲话",
+        "summary": "中共中央举行纪念朱德同志诞辰140周年座谈会，习近平发表重要讲话。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34600664",
+        "publishedAt": "2026-12-02T05:45:19Z"
+      },
+      {
+        "id": "a09474cd850331211a6a",
+        "title": "详讯丨习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+        "summary": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈，就双边关系交换意见。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34602845",
+        "publishedAt": "2026-12-02T05:45:19Z"
+      },
+      {
+        "id": "d9a6c5ff34b68abb8b91",
+        "title": "金正恩高规格访华团人员名单公布",
+        "summary": "金正恩高规格访华团人员名单公布，外界关注此访议题与成果。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7713502050205617700/",
-        "publishedAt": "2026-12-01T06:51:03Z"
+        "url": "https://www.toutiao.com/trending/7714548095329144358/",
+        "publishedAt": "2026-12-02T05:45:19Z"
       },
       {
-        "id": "a3c4439ff1c2825af77a",
-        "title": "外交部介绍金正恩访华安排",
-        "summary": "外交部介绍金正恩访华具体安排，包括会谈议程与双边关系、地区议题。",
+        "id": "1e2ec1165b1e364b6fbf",
+        "title": "国台办：“小三通”是两岸航线",
+        "summary": "国台办就“小三通”两岸航线表态，重申相关定位与政策立场。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7713763058413584426/",
-        "publishedAt": "2026-12-01T06:51:03Z"
+        "url": "https://www.toutiao.com/trending/7714530744886788646/",
+        "publishedAt": "2026-12-02T05:45:19Z"
       },
       {
-        "id": "752f401ac73cce3bc764",
-        "title": "王兴兴最新判断：家庭机器人是下一站，模型泛化、算力与数据是关键卡点",
-        "summary": "王兴兴称家庭机器人是下一站，模型泛化、算力与数据仍是关键卡点。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2549052",
-        "publishedAt": "2026-12-01T06:51:03Z"
+        "id": "7d250d48d41b215feaac",
+        "title": "中方决定将对49国单方面免签政策延期，免签政策落地以来有旅游城市外国游客“成倍增长”",
+        "summary": "中方决定将对49国单方面免签政策延期，入境游相关城市外国游客成倍增长。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34602705",
+        "publishedAt": "2026-12-02T05:45:19Z"
       },
       {
-        "id": "c8c66b61939a666148ac",
-        "title": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片",
-        "summary": "英伟达宣布在以色列建设AI基础设施，2030年前部署逾20万颗芯片。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2548856",
-        "publishedAt": "2026-12-01T06:51:03Z"
+        "id": "d75776b90628f397d99e",
+        "title": "“股神”沃伦·巴菲特去世，终年96岁",
+        "summary": "“股神”沃伦·巴菲特去世，终年96岁，全球投资界广泛关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34605872",
+        "publishedAt": "2026-12-02T05:45:19Z"
       },
       {
-        "id": "ba9bf00be26b9c0eeadd",
-        "title": "创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨",
-        "summary": "创业板午后大涨超4%，科创50涨逾5%，半导体掀涨停潮，AI硬件板块走强。",
+        "id": "04db00de2849ce4d0fd0",
+        "title": "任正非：感谢特朗普！中国芯片超越美国，只是时间问题！",
+        "summary": "任正非谈特朗普与中国芯片，称中国芯片超越美国只是时间问题。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3786957",
-        "publishedAt": "2026-12-01T06:51:03Z"
+        "url": "https://wallstreetcn.com/articles/3787078",
+        "publishedAt": "2026-12-02T05:45:19Z"
       },
       {
-        "id": "0bcf5039ec9084eb78f2",
-        "title": "上海第11批集中供地收金49.7亿元：两地块均溢价成交，土拍热度延续",
-        "summary": "上海第11批集中供地收金49.7亿元，两宗地块均溢价成交，土拍热度延续。",
+        "id": "868eb3d11e72ae141fd0",
+        "title": "四川省政府原党组成员、副省长，省公安厅原党委书记、厅长叶寒冰一审被判死缓",
+        "summary": "四川省政府原副省长、省公安厅原厅长叶寒冰一审被判死缓。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34591848",
-        "publishedAt": "2026-12-01T06:51:03Z"
-      },
-      {
-        "id": "6b9ed7fa2d6e74a006f9",
-        "title": "“2026中国企业500强”出炉！（附榜单）",
-        "summary": "“2026中国企业500强”榜单出炉，反映头部企业规模与行业格局变化。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34592713",
-        "publishedAt": "2026-12-01T06:51:03Z"
-      },
-      {
-        "id": "1e771b17b308530ab8e7",
-        "title": "内塔尼亚胡“重大让步”，为何还是谈崩了",
-        "summary": "内塔尼亚胡作出重大让步后谈判仍告破裂，中东局势走向再添不确定性。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yTbTUmD8CE",
-        "publishedAt": "2026-12-01T06:51:03Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34601071",
+        "publishedAt": "2026-12-02T05:45:19Z"
       }
     ]
   },
   "global": {
-    "overview": "加拿大遭疑似AI辅助网络攻击、西班牙大选与萨科齐案、加沙与伊朗局势，以及Anthropic加密研究等国际焦点。",
+    "overview": "2026年12月2日国际要闻综述：英伟达CEO黄仁勋就涉华关联接受美国国会长时间质询；巴菲特去世引发全球悼念；巴布亚新几内亚议会否决布干维尔独立；美国会众议院推动公开爱泼斯坦案文件；伊朗警告海湾石油出口；沙特与卡塔尔签署防务协议；法国罢工持续；加州遭风暴侵袭。",
     "items": [
       {
-        "id": "0286a74b8d542f9103dd",
-        "title": "Canadian government detects suspected AI-assisted cyberattack",
-        "summary": "加拿大政府检测到疑似借助AI工具的网络入侵，警告部分公共网站或服务可能下线。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-        "publishedAt": "2026-11-30T22:21:51Z"
+        "id": "d66f9fb0b6d7f2d7ec9e",
+        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+        "summary": "英伟达CEO黄仁勋向美国国会表示，不认为自己向疑似中国间谍泄露敏感信息。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-01T20:40:45Z"
       },
       {
-        "id": "ea8c2171941dc64f51e1",
-        "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
-        "summary": "西班牙大选落败后桑切斯辞任社工党领袖，右翼政党有望主导组阁。",
+        "id": "8c2b44ceac0c3feaf769",
+        "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+        "summary": "共和党高层指黄仁勋对国家安全议题“蓄意无视”，涉其与Alice Huang关系。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-        "publishedAt": "2026-11-30T07:01:14Z"
+        "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+        "publishedAt": "2026-12-01T20:13:24Z"
       },
       {
-        "id": "2968f44400b4dd4ac8cb",
-        "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-        "summary": "法国上诉法院维持前总统萨科齐五年刑期，涉2007年竞选非法资金案。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-11-30T07:07:00Z"
-      },
-      {
-        "id": "941033959532fb89f3da",
-        "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
-        "summary": "以色列放行稳定部队进入加沙，其解除哈马斯武装的授权引发争议。",
+        "id": "8842f429b4c217a05130",
+        "title": "Warren Buffett, legendary investor, dies at 96",
+        "summary": "传奇投资者沃伦·巴菲特去世，终年96岁，全球商界与政要致哀。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
-        "publishedAt": "2026-11-30T05:22:22Z"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss",
+        "publishedAt": "2026-12-01T17:21:28Z"
       },
       {
-        "id": "1b3e4dcc050a53a2e26a",
-        "title": "Iran war live: Tehran says new steps to counter US naval blockade ‘soon’",
-        "summary": "伊朗海军称将很快采取新海上行动，回应美国海军封锁。",
+        "id": "cf97a53359a06992b1f5",
+        "title": "Papua New Guinea rejects Bougainville’s bid for independence",
+        "summary": "巴布亚新几内亚议会否决布干维尔独立公投结果，未予批准。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-        "publishedAt": "2026-11-30T16:00:00Z"
+        "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss",
+        "publishedAt": "2026-12-01T20:50:35Z"
       },
       {
-        "id": "e6aa42f423f16db30c90",
-        "title": "Anthropic unveils method to theoretically break post-quantum encryption",
-        "summary": "Anthropic公布理论上破解后量子加密的方法，但称对现有加密信息无实际威胁。",
+        "id": "33c81e97b1e00816cef6",
+        "title": "US House passes bill to force further Epstein file releases",
+        "summary": "美国众议院通过法案，推动进一步公开爱泼斯坦案相关文件。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
-        "publishedAt": "2026-11-30T20:02:53Z"
+        "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss",
+        "publishedAt": "2026-12-01T20:41:23Z"
       },
       {
-        "id": "1d30ad48fbbe6e828848",
-        "title": "North Korea’s Kim Jong Un in China for first state visit",
-        "summary": "金正恩抵华进行首次国事访问，预计与习近平讨论双边关系与地区议题。",
+        "id": "32016b74a8a7cef62660",
+        "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+        "summary": "伊朗威胁海湾石油出口，回应美国封锁，特朗普称不寻求达成协议。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
-        "publishedAt": "2026-11-30T21:15:15Z"
+        "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
+        "publishedAt": "2026-12-01T20:44:15Z"
       },
       {
-        "id": "770b3a9b0ff7a64e3d2b",
-        "title": "Estonia shuts its border with Russia",
-        "summary": "爱沙尼亚关闭与俄罗斯全部五个边境口岸，称涉俄方破坏活动。",
+        "id": "9d7bae8a3e4ce4c2503a",
+        "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
+        "summary": "沙特阿拉伯与卡塔尔签署防务合作协议，加强联合协调。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
-        "publishedAt": "2026-11-30T18:23:35Z"
+        "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
+        "publishedAt": "2026-12-01T18:52:13Z"
+      },
+      {
+        "id": "86883122173960d21aa7",
+        "title": "France strike puts wages and students’ futures in the spotlight",
+        "summary": "法国罢工持续，工人与学生走上巴黎街头，要求提高工资与教育拨款。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_2-12-sv-workers-students-nationwide-strike-021226?traffic_source=rss",
+        "publishedAt": "2026-12-01T20:28:20Z"
       }
     ]
   }
