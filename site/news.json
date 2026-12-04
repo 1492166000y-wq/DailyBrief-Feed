@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T07:09:24Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:50:19Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内方面，人大社会建设委员会副主任委员沈晓明被查，基础教育改革与教师轮岗政策发布，央行行长潘功胜强调完善人工智能企业融资支持体系，两大央企重组及A股公司划转受关注。",
+    "overview": "国内方面，中央八项规定精神持续深化，义务教育就近入学全面落地，铁路客运价格新规出台；科技领域英伟达CEO黄仁勋在美听证引发芯片出口与对华管制关注，AI安全忧虑冲击加密市场；此外极端天气与冬季安全事件值得关注。",
     "items": [
       {
-        "id": "9785f8499e63498ed3c6",
-        "title": "十四届全国人大社会建设委员会副主任委员沈晓明被查",
-        "summary": "十四届全国人大社会建设委员会副主任委员沈晓明涉嫌严重违纪违法接受审查调查。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34609434",
-        "publishedAt": "2026-12-03T07:09:24Z"
+        "id": "fa3a70bf0b905dc131da",
+        "title": "中央八项规定重塑全党 改变中国",
+        "summary": "中央八项规定实施多年重塑党风政风，持续改变中国治理生态。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%85%AB%E9%A1%B9%E8%A7%84%E5%AE%9A%E9%87%8D%E5%A1%91%E5%85%A8%E5%85%9A+%E6%94%B9%E5%8F%98%E4%B8%AD%E5%9B%BD",
+        "publishedAt": "2026-12-04T06:50:19Z"
       },
       {
-        "id": "dd71c81ab2aefe88780e",
-        "title": "全面推行中小学教师交流轮岗",
-        "summary": "全国全面推行中小学教师交流轮岗，促进义务教育资源均衡配置。",
+        "id": "55f160bba9044b881b14",
+        "title": "义务教育免试就近入学全面落地",
+        "summary": "义务教育免试就近入学政策全面落地，进一步规范招生秩序。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7714671602336317482/",
-        "publishedAt": "2026-12-03T07:09:24Z"
+        "url": "https://www.toutiao.com/trending/7715288829477322779/",
+        "publishedAt": "2026-12-04T06:50:19Z"
       },
       {
-        "id": "f0c9a0ff6f88b032b618",
-        "title": "中办、国办关于深入推进基础教育高质量发展的意见",
-        "summary": "中办、国办印发意见，深入推进基础教育高质量发展，优化教育体系。",
+        "id": "0733160fbfbde85ff6cb",
+        "title": "全国中小学幼儿园在校生2.2亿人",
+        "summary": "全国中小学幼儿园在校生达2.2亿人，教育规模持续保持高位。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%9C%A8%E6%A0%A1%E7%94%9F2.2%E4%BA%BF%E4%BA%BA",
+        "publishedAt": "2026-12-04T06:50:19Z"
+      },
+      {
+        "id": "d88228ccb5ec9d24cc11",
+        "title": "铁路客运价格新规月底施行，有哪些新变化？",
+        "summary": "铁路客运价格新规月底施行，票价机制与旅客权益迎来调整。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34608352",
-        "publishedAt": "2026-12-03T07:09:24Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34615253",
+        "publishedAt": "2026-12-04T06:50:19Z"
       },
       {
-        "id": "400b535b7eee42599f0f",
-        "title": "潘功胜：进一步完善人工智能企业融资支持体系 提升融资对科技创新的支持强度和多元化水平",
-        "summary": "潘功胜表示将完善人工智能企业融资支持体系，提升对科技创新的支持强度。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2551480",
-        "publishedAt": "2026-12-03T07:09:24Z"
-      },
-      {
-        "id": "bf82c07116abe3a24dca",
-        "title": "两家A股公司控制权易主！将被划入新央企中国特种化工集团",
-        "summary": "两家A股上市公司控制权易主，将被划入新组建的中国特种化工集团。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2551403",
-        "publishedAt": "2026-12-03T07:09:24Z"
-      },
-      {
-        "id": "b35dddbc1cad77f8c631",
-        "title": "黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V",
-        "summary": "黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨。",
+        "id": "5b94757d7624c177e7c7",
+        "title": "美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应：我们对于美国对华出口芯片管制的立场是一贯的",
+        "summary": "外交部回应美议员称英伟达芯片流入中国，重申出口管制立场一贯。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787163",
-        "publishedAt": "2026-12-03T07:09:24Z"
+        "url": "https://wallstreetcn.com/articles/3787274",
+        "publishedAt": "2026-12-04T06:50:19Z"
       },
       {
-        "id": "135f0796105f046656aa",
-        "title": "非法收受财物1.44亿余元，王莉霞一审被判无期",
-        "summary": "王莉霞非法收受财物1.44亿余元，一审被判处无期徒刑。",
+        "id": "0ae22226b14ce1fb7da9",
+        "title": "近百名挑山工抬1.5吨变压器上泰山",
+        "summary": "近百名挑山工合力将1.5吨变压器抬上泰山，展现人力运输场景。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7715083478405120522/",
+        "publishedAt": "2026-12-04T06:50:19Z"
+      },
+      {
+        "id": "3045104b948cea3a5cb2",
+        "title": "超强厄尔尼诺这次有多强?30°C的冬日意味着什么?",
+        "summary": "超强厄尔尼诺来袭，30°C冬日引发对极端气候影响的关注。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34608184",
-        "publishedAt": "2026-12-03T07:09:24Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34606965",
+        "publishedAt": "2026-12-04T06:50:19Z"
       },
       {
-        "id": "797f99c95e2346f25728",
-        "title": "DeepSeek披露，昇腾950DT推理性能约为B200四成",
-        "summary": "DeepSeek披露昇腾950DT推理性能约为B200四成，国产算力受关注。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787164",
-        "publishedAt": "2026-12-03T07:09:24Z"
+        "id": "0d648cb98c6eca6c2f2c",
+        "title": "微信明确：禁止账号多开",
+        "summary": "微信明确禁止账号多开，强化平台账号使用规范。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%BE%AE%E4%BF%A1%E6%98%8E%E7%A1%AE%EF%BC%9A%E7%A6%81%E6%AD%A2%E8%B4%A6%E5%8F%B7%E5%A4%9A%E5%BC%80",
+        "publishedAt": "2026-12-04T06:50:19Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，美欧科技监管与AI投资持续升温，黄仁勋就芯片出口等议题接受国会质询，全球气候异常与加密技术升级引发关注，尼泊尔确认洪灾数千人遇难，俄乌冲突对基辅及外交设施造成损害。",
+    "overview": "国际方面，委内瑞拉反对派领袖结束流亡返国，欧洲极右翼势力在罗马集结；俄乌冲突升级致基辅多地受损与人员伤亡；加拿大放弃2030减排目标引争议，全球11月气温提前突破2°C警戒线，AI监控与后量子加密安全成为新兴议题。",
     "items": [
       {
-        "id": "df369a2ab0f06ebbeb7e",
-        "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
-        "summary": "OpenAI、Anthropic、微软等紧急呼吁加快向抗量子加密迁移，应对AI威胁。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-        "publishedAt": "2026-12-02T22:24:45Z"
-      },
-      {
-        "id": "55162dc381de3b2363fd",
-        "title": "Nepal confirms thousands more deaths from August floods",
-        "summary": "尼泊尔确认8月洪灾新增数千人死亡，此前列为失踪的约4000人遇难。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-02T22:21:46Z"
-      },
-      {
-        "id": "77d3610fe2aba95ea974",
-        "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-        "summary": "11月全球气温创“疯狂”纪录，升温水平科学家原预计2030年代才出现。",
+        "id": "5aef182a0f922cd14d46",
+        "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+        "summary": "委内瑞拉反对派领袖冈萨雷斯结束流亡返国，支持者集会迎接。",
         "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-        "publishedAt": "2026-12-02T22:55:46Z"
+        "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+        "publishedAt": "2026-12-03T22:32:22Z"
       },
       {
-        "id": "21d6108d3374704d48af",
-        "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
-        "summary": "全球11月提前跨越2°C温控线，科学家警告危险变暖加速到来。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-02T19:20:00Z"
+        "id": "ec08543770691026402b",
+        "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
+        "summary": "意大利总理梅洛尼将在罗马会晤勒庞等欧洲极右翼领导人。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
+        "publishedAt": "2026-12-03T21:00:37Z"
       },
       {
         "id": "9e2ecd51af9d5f62e3da",
         "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-        "summary": "俄袭击乌克兰多地致25死，德国驻基辅使馆受损，泽连斯基谴责恐怖行径。",
+        "summary": "俄袭击乌克兰多地致25人死亡，德国驻基辅使馆受损。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-02T16:15:42Z"
       },
       {
-        "id": "f26f650b46b76147604f",
-        "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
-        "summary": "俄无人机袭击基辅，德国使馆与乌克兰国家歌剧院受损，乐团成员死亡。",
+        "id": "660b0790105873f6918b",
+        "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+        "summary": "加拿大总理卡尼放弃2030年减排目标，众议院通过加快基建项目法案。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
-        "publishedAt": "2026-12-02T15:48:51Z"
+        "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+        "publishedAt": "2026-12-03T21:24:32Z"
       },
       {
-        "id": "8163f4a0e9ee4c7e2423",
-        "title": "AI boom in Europe could create as much annual pollution as Belgium",
-        "summary": "调查显示欧洲AI数据中心到2035年每年或新增1.16亿吨污染，堪比比利时。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
-        "publishedAt": "2026-12-02T21:00:44Z"
+        "id": "21d6108d3374704d48af",
+        "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
+        "summary": "全球11月提前跨越2°C温控线，科学家警告危险变暖加速。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-02T19:20:00Z"
       },
       {
-        "id": "1c99b75d83e62bb1551a",
-        "title": "Jeff Dean's startup raises $1.2B",
-        "summary": "谷歌AI负责人Jeff Dean创办的初创公司Discovery Loop完成12亿美元种子轮融资。",
-        "source": "Hacker News",
-        "url": "https://www.discoveryloop.com/blog/our-seed-round/",
-        "publishedAt": "2026-12-02T20:29:02Z"
+        "id": "f9418ddd85c00e7d5f79",
+        "title": "AI enables mass surveillance and profiling of the public, study warns",
+        "summary": "研究警告AI可对公众实施大规模监控与画像，侵蚀隐私保护。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
+        "publishedAt": "2026-12-03T20:20:32Z"
+      },
+      {
+        "id": "df369a2ab0f06ebbeb7e",
+        "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+        "summary": "OpenAI、Anthropic与微软紧急呼吁加快向抗量子加密迁移。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+        "publishedAt": "2026-12-02T22:24:45Z"
+      },
+      {
+        "id": "6f36162c1df38dfb277f",
+        "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+        "summary": "霍尔木兹海峡及周边已确认150起船只袭击，扰乱石油运输。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+        "publishedAt": "2026-12-03T21:22:45Z"
       }
     ]
   }
