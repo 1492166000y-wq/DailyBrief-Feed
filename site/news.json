@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T06:50:19Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T16:57:57Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内方面，中央八项规定精神持续深化，义务教育就近入学全面落地，铁路客运价格新规出台；科技领域英伟达CEO黄仁勋在美听证引发芯片出口与对华管制关注，AI安全忧虑冲击加密市场；此外极端天气与冬季安全事件值得关注。",
+    "overview": "国内关注点集中于校园安全护学岗全覆盖、证监会内幕交易处罚新规、美股23小时交易时代开启及美非农爆冷；产业层面涵盖银行下调存款利率、长鑫科技引入中东资本等。",
     "items": [
       {
-        "id": "fa3a70bf0b905dc131da",
-        "title": "中央八项规定重塑全党 改变中国",
-        "summary": "中央八项规定实施多年重塑党风政风，持续改变中国治理生态。",
+        "id": "034736bc4fcc6476f464",
+        "title": "中小学幼儿园全面设置公安机关护学岗",
+        "summary": "公安机关将在全国中小学幼儿园全面设置护学岗，强化校园周边安全保卫。",
         "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%85%AB%E9%A1%B9%E8%A7%84%E5%AE%9A%E9%87%8D%E5%A1%91%E5%85%A8%E5%85%9A+%E6%94%B9%E5%8F%98%E4%B8%AD%E5%9B%BD",
-        "publishedAt": "2026-12-04T06:50:19Z"
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97",
+        "publishedAt": "2026-12-04T16:57:57Z"
       },
       {
-        "id": "55f160bba9044b881b14",
-        "title": "义务教育免试就近入学全面落地",
-        "summary": "义务教育免试就近入学政策全面落地，进一步规范招生秩序。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7715288829477322779/",
-        "publishedAt": "2026-12-04T06:50:19Z"
-      },
-      {
-        "id": "0733160fbfbde85ff6cb",
-        "title": "全国中小学幼儿园在校生2.2亿人",
-        "summary": "全国中小学幼儿园在校生达2.2亿人，教育规模持续保持高位。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%9C%A8%E6%A0%A1%E7%94%9F2.2%E4%BA%BF%E4%BA%BA",
-        "publishedAt": "2026-12-04T06:50:19Z"
-      },
-      {
-        "id": "d88228ccb5ec9d24cc11",
-        "title": "铁路客运价格新规月底施行，有哪些新变化？",
-        "summary": "铁路客运价格新规月底施行，票价机制与旅客权益迎来调整。",
+        "id": "b554fa5cb524a8a7a6e0",
+        "title": "证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》征求意见",
+        "summary": "证监会就内幕交易行政处罚实施规则征求意见，拟明确认定标准与处罚尺度。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34615253",
-        "publishedAt": "2026-12-04T06:50:19Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34624584",
+        "publishedAt": "2026-12-04T16:57:57Z"
       },
       {
-        "id": "5b94757d7624c177e7c7",
-        "title": "美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应：我们对于美国对华出口芯片管制的立场是一贯的",
-        "summary": "外交部回应美议员称英伟达芯片流入中国，重申出口管制立场一贯。",
+        "id": "e29bac82110e3e4df52f",
+        "title": "一图看懂 | A股、美股进入盘中联动时代！纳斯达克“23小时”交易制下周一开启",
+        "summary": "美股下周进入23小时盘中联动交易时代，纳斯达克延长交易时段影响全球投资者。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2552678",
+        "publishedAt": "2026-12-04T16:57:57Z"
+      },
+      {
+        "id": "da1af9da05f1cfc1ce3c",
+        "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
+        "summary": "美国11月非农就业减少0.6万人，远逊预期，前两月合计下修7.8万人，美债收益率走低。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787274",
-        "publishedAt": "2026-12-04T06:50:19Z"
+        "url": "https://wallstreetcn.com/articles/3787395",
+        "publishedAt": "2026-12-04T16:57:57Z"
       },
       {
-        "id": "0ae22226b14ce1fb7da9",
-        "title": "近百名挑山工抬1.5吨变压器上泰山",
-        "summary": "近百名挑山工合力将1.5吨变压器抬上泰山，展现人力运输场景。",
+        "id": "3a8b2c3e533327eecb07",
+        "title": "又有多家银行下调存款利率",
+        "summary": "又有多家银行下调存款利率，存款收益进一步收窄，引导资金流向实体与消费。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7715083478405120522/",
-        "publishedAt": "2026-12-04T06:50:19Z"
+        "url": "https://www.toutiao.com/trending/7715427185792614950/",
+        "publishedAt": "2026-12-04T16:57:57Z"
       },
       {
-        "id": "3045104b948cea3a5cb2",
-        "title": "超强厄尔尼诺这次有多强?30°C的冬日意味着什么?",
-        "summary": "超强厄尔尼诺来袭，30°C冬日引发对极端气候影响的关注。",
+        "id": "5452994379cb28f7f43e",
+        "title": "通过“闲鱼”等二手交易平台出售闲置物品是否需缴纳个税？官方回应",
+        "summary": "官方回应通过闲鱼等二手平台出售闲置物品是否需缴个税，厘清个人交易纳税边界。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34606965",
-        "publishedAt": "2026-12-04T06:50:19Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34623627",
+        "publishedAt": "2026-12-04T16:57:57Z"
       },
       {
-        "id": "0d648cb98c6eca6c2f2c",
-        "title": "微信明确：禁止账号多开",
-        "summary": "微信明确禁止账号多开，强化平台账号使用规范。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%BE%AE%E4%BF%A1%E6%98%8E%E7%A1%AE%EF%BC%9A%E7%A6%81%E6%AD%A2%E8%B4%A6%E5%8F%B7%E5%A4%9A%E5%BC%80",
-        "publishedAt": "2026-12-04T06:50:19Z"
+        "id": "d2b2dcd75726c0a43e28",
+        "title": "外资加仓！长鑫科技披露新股东名单 中东长线资金首进前十大",
+        "summary": "长鑫科技披露新股东名单，中东长线资金首次进入前十大股东，显示外资加仓半导体。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2553480",
+        "publishedAt": "2026-12-04T16:57:57Z"
+      },
+      {
+        "id": "a43a4daff67b148e7185",
+        "title": "英伟达盘前跌幅扩大至7%！报道：10-Q报告或再度延期，芯片最终流向披露成焦点",
+        "summary": "英伟达盘前跌幅扩大至7%，报道称10-Q报告或再度延期，芯片最终流向披露成焦点。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787396",
+        "publishedAt": "2026-12-04T16:57:57Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，委内瑞拉反对派领袖结束流亡返国，欧洲极右翼势力在罗马集结；俄乌冲突升级致基辅多地受损与人员伤亡；加拿大放弃2030减排目标引争议，全球11月气温提前突破2°C警戒线，AI监控与后量子加密安全成为新兴议题。",
+    "overview": "国际焦点包括俄罗斯核研究中心爆炸致5死、美国11月非农意外减少6000人、特朗普力挺黄仁勋，以及以色列组阁与委内瑞拉反对派返国等政治动态。",
     "items": [
       {
-        "id": "5aef182a0f922cd14d46",
-        "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-        "summary": "委内瑞拉反对派领袖冈萨雷斯结束流亡返国，支持者集会迎接。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-        "publishedAt": "2026-12-03T22:32:22Z"
-      },
-      {
-        "id": "ec08543770691026402b",
-        "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
-        "summary": "意大利总理梅洛尼将在罗马会晤勒庞等欧洲极右翼领导人。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
-        "publishedAt": "2026-12-03T21:00:37Z"
-      },
-      {
-        "id": "9e2ecd51af9d5f62e3da",
-        "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-        "summary": "俄袭击乌克兰多地致25人死亡，德国驻基辅使馆受损。",
+        "id": "74497e7b4cb50ae6950b",
+        "title": "Five killed in explosion at Russian nuclear centre, officials say",
+        "summary": "俄罗斯萨罗夫核研究中心发生爆炸，5人死亡，官方称对环境和公众无威胁。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-02T16:15:42Z"
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-04T07:41:38Z"
       },
       {
-        "id": "660b0790105873f6918b",
-        "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-        "summary": "加拿大总理卡尼放弃2030年减排目标，众议院通过加快基建项目法案。",
+        "id": "b821a83e810c5a9f3c99",
+        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "summary": "美国11月意外减少6000个岗位，远低于预期，美联储利率决策前就业市场走弱。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-04T06:59:42Z"
+      },
+      {
+        "id": "3c231528827aa7949aad",
+        "title": "Trump defends Jensen Huang after Senate grilling",
+        "summary": "特朗普在黄仁勋国会作证次日公开力挺，称芯片是最强武器，需保护这位行业领袖。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
+        "publishedAt": "2026-12-04T07:44:36Z"
+      },
+      {
+        "id": "22118419c4c3e7a97d33",
+        "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+        "summary": "以色列艾森科特加紧在周日截止前组建联盟，力争联合阿拉伯与极端正统党派取代内塔尼亚胡。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-        "publishedAt": "2026-12-03T21:24:32Z"
+        "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+        "publishedAt": "2026-12-04T07:04:53Z"
       },
       {
-        "id": "21d6108d3374704d48af",
-        "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
-        "summary": "全球11月提前跨越2°C温控线，科学家警告危险变暖加速。",
+        "id": "f441f98482ec7f41ff12",
+        "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+        "summary": "委内瑞拉反对派领袖冈萨雷斯结束两年流亡返国，支持者集会迎接。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+        "publishedAt": "2026-12-04T06:14:50Z"
+      },
+      {
+        "id": "7786881024a90269a7f0",
+        "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+        "summary": "印尼巴布亚独立诉求相关骚乱两天致至少64人死亡，数千人流离失所。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+        "publishedAt": "2026-12-04T06:46:45Z"
+      },
+      {
+        "id": "86cfbf4d9b825d7066bc",
+        "title": "Wall Street to launch all-night share trading",
+        "summary": "华尔街将启动美股隔夜交易，五家交易所本周日起全天候运行，含纳斯达克。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-04T05:26:00Z"
+      },
+      {
+        "id": "7719fac4afef8112d1ff",
+        "title": "Sweden forms new government under Prime Minister Ulf Kristersson",
+        "summary": "瑞典克里斯滕森开启第二任期，领导四党少数政府，支持乌克兰与打击帮派犯罪为优先。",
         "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-02T19:20:00Z"
-      },
-      {
-        "id": "f9418ddd85c00e7d5f79",
-        "title": "AI enables mass surveillance and profiling of the public, study warns",
-        "summary": "研究警告AI可对公众实施大规模监控与画像，侵蚀隐私保护。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
-        "publishedAt": "2026-12-03T20:20:32Z"
-      },
-      {
-        "id": "df369a2ab0f06ebbeb7e",
-        "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
-        "summary": "OpenAI、Anthropic与微软紧急呼吁加快向抗量子加密迁移。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-        "publishedAt": "2026-12-02T22:24:45Z"
-      },
-      {
-        "id": "6f36162c1df38dfb277f",
-        "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-        "summary": "霍尔木兹海峡及周边已确认150起船只袭击，扰乱石油运输。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-        "publishedAt": "2026-12-03T21:22:45Z"
+        "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-04T06:43:00Z"
       }
     ]
   }
