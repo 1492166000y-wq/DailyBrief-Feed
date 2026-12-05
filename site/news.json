@@ -1,84 +1,92 @@
 {
   "version": 1,
   "date": "2026-12-05",
-  "generatedAt": "2026-12-04T16:57:57Z",
+  "generatedAt": "2026-12-05T00:55:05Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内关注点集中于校园安全护学岗全覆盖、证监会内幕交易处罚新规、美股23小时交易时代开启及美非农爆冷；产业层面涵盖银行下调存款利率、长鑫科技引入中东资本等。",
+    "overview": "国内聚焦金融监管、科技产业与国防动态：证监会对内幕交易和程序化交易拟出新规；美股AI交易遭冲击，英伟达推迟季报并承认内控缺陷；非农数据爆冷影响加息预期；特斯拉FSD在华推送；海军主战舰艇抵达珠海。",
     "items": [
       {
-        "id": "034736bc4fcc6476f464",
-        "title": "中小学幼儿园全面设置公安机关护学岗",
-        "summary": "公安机关将在全国中小学幼儿园全面设置护学岗，强化校园周边安全保卫。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97",
-        "publishedAt": "2026-12-04T16:57:57Z"
+        "id": "07edb7fe87c747e0e7b8",
+        "title": "小林制药毒保健品已致数百人死亡",
+        "summary": "小林制药毒保健品已致数百人死亡，引发公共卫生安全关注。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23",
+        "publishedAt": "2026-12-05T00:55:05Z"
       },
       {
-        "id": "b554fa5cb524a8a7a6e0",
-        "title": "证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》征求意见",
-        "summary": "证监会就内幕交易行政处罚实施规则征求意见，拟明确认定标准与处罚尺度。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34624584",
-        "publishedAt": "2026-12-04T16:57:57Z"
-      },
-      {
-        "id": "e29bac82110e3e4df52f",
-        "title": "一图看懂 | A股、美股进入盘中联动时代！纳斯达克“23小时”交易制下周一开启",
-        "summary": "美股下周进入23小时盘中联动交易时代，纳斯达克延长交易时段影响全球投资者。",
+        "id": "05616d58bb6908b503f9",
+        "title": "内幕交易怎么罚？证监会拟出新规，最高可罚十倍罚款",
+        "summary": "证监会拟出新规严打内幕交易，最高可罚十倍罚款。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2552678",
-        "publishedAt": "2026-12-04T16:57:57Z"
+        "url": "https://www.cls.cn/detail/2553332",
+        "publishedAt": "2026-12-05T00:55:05Z"
       },
       {
-        "id": "da1af9da05f1cfc1ce3c",
-        "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
-        "summary": "美国11月非农就业减少0.6万人，远逊预期，前两月合计下修7.8万人，美债收益率走低。",
+        "id": "556bd79542e1cc2c15be",
+        "title": "证监会首次系统立规“老鼠仓”，程序化交易抄算法抄模型也纳入",
+        "summary": "证监会首次系统立规“老鼠仓”，程序化交易抄算法抄模型也纳入。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2553348",
+        "publishedAt": "2026-12-05T00:55:05Z"
+      },
+      {
+        "id": "01e1f7a100cf620507cc",
+        "title": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口",
+        "summary": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，比特币跌破5万。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787395",
-        "publishedAt": "2026-12-04T16:57:57Z"
+        "url": "https://wallstreetcn.com/articles/3787343",
+        "publishedAt": "2026-12-05T00:55:05Z"
       },
       {
-        "id": "3a8b2c3e533327eecb07",
-        "title": "又有多家银行下调存款利率",
-        "summary": "又有多家银行下调存款利率，存款收益进一步收窄，引导资金流向实体与消费。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7715427185792614950/",
-        "publishedAt": "2026-12-04T16:57:57Z"
-      },
-      {
-        "id": "5452994379cb28f7f43e",
-        "title": "通过“闲鱼”等二手交易平台出售闲置物品是否需缴纳个税？官方回应",
-        "summary": "官方回应通过闲鱼等二手平台出售闲置物品是否需缴个税，厘清个人交易纳税边界。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34623627",
-        "publishedAt": "2026-12-04T16:57:57Z"
-      },
-      {
-        "id": "d2b2dcd75726c0a43e28",
-        "title": "外资加仓！长鑫科技披露新股东名单 中东长线资金首进前十大",
-        "summary": "长鑫科技披露新股东名单，中东长线资金首次进入前十大股东，显示外资加仓半导体。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2553480",
-        "publishedAt": "2026-12-04T16:57:57Z"
-      },
-      {
-        "id": "a43a4daff67b148e7185",
-        "title": "英伟达盘前跌幅扩大至7%！报道：10-Q报告或再度延期，芯片最终流向披露成焦点",
-        "summary": "英伟达盘前跌幅扩大至7%，报道称10-Q报告或再度延期，芯片最终流向披露成焦点。",
+        "id": "f05ada0ce3cd7f617876",
+        "title": "英伟达大跌！官宣10-Q报告延迟，称内控存在重大缺陷",
+        "summary": "英伟达官宣10-Q报告延迟，称内控存在重大缺陷，股价大跌。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3787396",
-        "publishedAt": "2026-12-04T16:57:57Z"
+        "publishedAt": "2026-12-05T00:55:05Z"
+      },
+      {
+        "id": "34e74e9b7a92b5d149aa",
+        "title": "美国11月非农爆冷减少6000人 美联储明年加息节奏添变数",
+        "summary": "美国11月非农爆冷减少6000人，美联储明年加息节奏添变数。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2553616",
+        "publishedAt": "2026-12-05T00:55:05Z"
+      },
+      {
+        "id": "2d6cafd0cea1dd37ca17",
+        "title": "特斯拉FSD在中国大陆正式推送：首批适配10款车型",
+        "summary": "特斯拉FSD在中国大陆正式推送，首批适配10款车型。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787388",
+        "publishedAt": "2026-12-05T00:55:05Z"
+      },
+      {
+        "id": "594e140f49890796180f",
+        "title": "台积电再向美国追加1000亿美元！苹果、AMD高管现场“争产能”",
+        "summary": "台积电再向美国追加1000亿美元投资，苹果、AMD高管现场争产能。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8ybIpmQNNZl",
+        "publishedAt": "2026-12-05T00:55:05Z"
       }
     ]
   },
   "global": {
-    "overview": "国际焦点包括俄罗斯核研究中心爆炸致5死、美国11月非农意外减少6000人、特朗普力挺黄仁勋，以及以色列组阁与委内瑞拉反对派返国等政治动态。",
+    "overview": "国际方面，美国F-16在霍尔木兹海峡附近坠毁；俄罗斯核研究中心爆炸致5人死亡；特朗普力挺黄仁勋并出席台积电芯片厂动工；约翰·博尔顿因机密材料获刑；多国关注AI与科技监管。",
     "items": [
+      {
+        "id": "7135b30753e55ff322a2",
+        "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+        "summary": "美国F-16战机在霍尔木兹海峡附近坠毁，飞行员获救，原因待查。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+        "publishedAt": "2026-12-04T16:11:40Z"
+      },
       {
         "id": "74497e7b4cb50ae6950b",
         "title": "Five killed in explosion at Russian nuclear centre, officials say",
-        "summary": "俄罗斯萨罗夫核研究中心发生爆炸，5人死亡，官方称对环境和公众无威胁。",
+        "summary": "俄罗斯萨罗夫核研究中心爆炸致5人死亡，官方称无环境威胁。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-04T07:41:38Z"
@@ -86,58 +94,50 @@
       {
         "id": "b821a83e810c5a9f3c99",
         "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-        "summary": "美国11月意外减少6000个岗位，远低于预期，美联储利率决策前就业市场走弱。",
+        "summary": "美国11月意外减少6000个岗位，远低于预期，就业市场走弱。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-04T06:59:42Z"
       },
       {
-        "id": "3c231528827aa7949aad",
-        "title": "Trump defends Jensen Huang after Senate grilling",
-        "summary": "特朗普在黄仁勋国会作证次日公开力挺，称芯片是最强武器，需保护这位行业领袖。",
+        "id": "6ea6234ef94729614144",
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "summary": "特朗普在黄仁勋国会作证次日公开力挺，称芯片是最强武器。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-04T13:13:36Z"
+      },
+      {
+        "id": "1ce4b59f35f4efac1f83",
+        "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+        "summary": "台积电宣布追加1000亿美元投资，亚利桑那芯片园区动工。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-        "publishedAt": "2026-12-04T07:44:36Z"
+        "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+        "publishedAt": "2026-12-04T13:02:42Z"
       },
       {
-        "id": "22118419c4c3e7a97d33",
-        "title": "Israel’s Eisenkot races to form government before Sunday deadline",
-        "summary": "以色列艾森科特加紧在周日截止前组建联盟，力争联合阿拉伯与极端正统党派取代内塔尼亚胡。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
-        "publishedAt": "2026-12-04T07:04:53Z"
-      },
-      {
-        "id": "f441f98482ec7f41ff12",
-        "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-        "summary": "委内瑞拉反对派领袖冈萨雷斯结束两年流亡返国，支持者集会迎接。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-        "publishedAt": "2026-12-04T06:14:50Z"
-      },
-      {
-        "id": "7786881024a90269a7f0",
-        "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-        "summary": "印尼巴布亚独立诉求相关骚乱两天致至少64人死亡，数千人流离失所。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-        "publishedAt": "2026-12-04T06:46:45Z"
+        "id": "983a765ca810bf4bb454",
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "summary": "前特朗普顾问博尔顿因不当处理机密材料被判六个月监禁。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-04T14:26:29Z"
       },
       {
         "id": "86cfbf4d9b825d7066bc",
         "title": "Wall Street to launch all-night share trading",
-        "summary": "华尔街将启动美股隔夜交易，五家交易所本周日起全天候运行，含纳斯达克。",
+        "summary": "华尔街将启动美股隔夜交易，五家交易所本周日起全天候运行。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-04T05:26:00Z"
       },
       {
-        "id": "7719fac4afef8112d1ff",
-        "title": "Sweden forms new government under Prime Minister Ulf Kristersson",
-        "summary": "瑞典克里斯滕森开启第二任期，领导四党少数政府，支持乌克兰与打击帮派犯罪为优先。",
+        "id": "cc71ff5a12b9d2362ce9",
+        "title": "Meta bans 1.8M accounts tied to West Africa sextortion",
+        "summary": "Meta封禁180万个与西非性勒索相关的账户，涉及多国受害者。",
         "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-04T06:43:00Z"
+        "url": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-04T15:22:00Z"
       }
     ]
   }
