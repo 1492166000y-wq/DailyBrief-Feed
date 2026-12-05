@@ -1,58 +1,66 @@
 {
   "version": 1,
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T00:55:05Z",
+  "generatedAt": "2026-12-05T10:39:25Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦金融监管、科技产业与国防动态：证监会对内幕交易和程序化交易拟出新规；美股AI交易遭冲击，英伟达推迟季报并承认内控缺陷；非农数据爆冷影响加息预期；特斯拉FSD在华推送；海军主战舰艇抵达珠海。",
+    "overview": "国内关注福建沈海高速隧道火灾致26人死亡事故，国务院安委会挂牌督办，涉事司机被控制；资本市场方面，证监会拟严打内幕交易、首次系统规范“老鼠仓”，英伟达推迟季报引发芯片股大跌；非农数据爆冷影响美联储加息预期。",
     "items": [
       {
-        "id": "07edb7fe87c747e0e7b8",
-        "title": "小林制药毒保健品已致数百人死亡",
-        "summary": "小林制药毒保健品已致数百人死亡，引发公共卫生安全关注。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23",
-        "publishedAt": "2026-12-05T00:55:05Z"
+        "id": "054f70a5d95de8ab2a01",
+        "title": "国务院安委会挂牌督办26死隧道事故",
+        "summary": "国务院安委会对沈海高速隧道26死事故挂牌督办，要求彻查原因并追责。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7715698554051759652/",
+        "publishedAt": "2026-12-05T10:39:25Z"
+      },
+      {
+        "id": "9204a58f07c2db6a0956",
+        "title": "沈海高速26死隧道事故起火挂车司机已被控制：事发时驾驶车头先行撤离",
+        "summary": "沈海高速26死隧道事故中，起火挂车司机已被控制，事发时其驾驶车头先行撤离。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34632301",
+        "publishedAt": "2026-12-05T10:39:25Z"
       },
       {
         "id": "05616d58bb6908b503f9",
         "title": "内幕交易怎么罚？证监会拟出新规，最高可罚十倍罚款",
-        "summary": "证监会拟出新规严打内幕交易，最高可罚十倍罚款。",
+        "summary": "证监会拟出台内幕交易处罚新规，最高可处违法所得十倍罚款。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2553332",
-        "publishedAt": "2026-12-05T00:55:05Z"
+        "publishedAt": "2026-12-05T10:39:25Z"
       },
       {
         "id": "556bd79542e1cc2c15be",
         "title": "证监会首次系统立规“老鼠仓”，程序化交易抄算法抄模型也纳入",
-        "summary": "证监会首次系统立规“老鼠仓”，程序化交易抄算法抄模型也纳入。",
+        "summary": "证监会首次系统立规“老鼠仓”，程序化交易中抄袭算法、模型亦纳入监管。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2553348",
-        "publishedAt": "2026-12-05T00:55:05Z"
+        "publishedAt": "2026-12-05T10:39:25Z"
       },
       {
-        "id": "01e1f7a100cf620507cc",
-        "title": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口",
-        "summary": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，比特币跌破5万。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787343",
-        "publishedAt": "2026-12-05T00:55:05Z"
-      },
-      {
-        "id": "f05ada0ce3cd7f617876",
-        "title": "英伟达大跌！官宣10-Q报告延迟，称内控存在重大缺陷",
-        "summary": "英伟达官宣10-Q报告延迟，称内控存在重大缺陷，股价大跌。",
+        "id": "f863bb7b1e7cc5b327a0",
+        "title": "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
+        "summary": "英伟达推迟提交季报，称财务内控存在重大缺陷，股价重挫。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3787396",
-        "publishedAt": "2026-12-05T00:55:05Z"
+        "publishedAt": "2026-12-05T10:39:25Z"
       },
       {
         "id": "34e74e9b7a92b5d149aa",
         "title": "美国11月非农爆冷减少6000人 美联储明年加息节奏添变数",
-        "summary": "美国11月非农爆冷减少6000人，美联储明年加息节奏添变数。",
+        "summary": "美国11月非农意外减少6000人，为美联储明年加息节奏增添变数。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2553616",
-        "publishedAt": "2026-12-05T00:55:05Z"
+        "publishedAt": "2026-12-05T10:39:25Z"
+      },
+      {
+        "id": "594e140f49890796180f",
+        "title": "台积电再向美国追加1000亿美元！苹果、AMD高管现场“争产能”",
+        "summary": "台积电再向美国追加1000亿美元投资，苹果、AMD高管现场争抢产能。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8ybIpmQNNZl",
+        "publishedAt": "2026-12-05T10:39:25Z"
       },
       {
         "id": "2d6cafd0cea1dd37ca17",
@@ -60,84 +68,76 @@
         "summary": "特斯拉FSD在中国大陆正式推送，首批适配10款车型。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3787388",
-        "publishedAt": "2026-12-05T00:55:05Z"
-      },
-      {
-        "id": "594e140f49890796180f",
-        "title": "台积电再向美国追加1000亿美元！苹果、AMD高管现场“争产能”",
-        "summary": "台积电再向美国追加1000亿美元投资，苹果、AMD高管现场争产能。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8ybIpmQNNZl",
-        "publishedAt": "2026-12-05T00:55:05Z"
+        "publishedAt": "2026-12-05T10:39:25Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，美国F-16在霍尔木兹海峡附近坠毁；俄罗斯核研究中心爆炸致5人死亡；特朗普力挺黄仁勋并出席台积电芯片厂动工；约翰·博尔顿因机密材料获刑；多国关注AI与科技监管。",
+    "overview": "国际焦点包括美军F-16在霍尔木兹海峡附近坠毁、飞行员获救；特朗普提名联合国大使沃尔兹出任白宫新闻秘书；巴基斯坦俾路支分离武装袭击铜金矿并劫持含外国人在内的人质；俄罗斯核研究中心爆炸、哈瓦那上空传单事件及美国就业数据走弱。",
     "items": [
       {
-        "id": "7135b30753e55ff322a2",
-        "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
-        "summary": "美国F-16战机在霍尔木兹海峡附近坠毁，飞行员获救，原因待查。",
+        "id": "579b70a515475a5d9d76",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "summary": "美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员获救，特朗普称其状况良好。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-05T00:40:39Z"
+      },
+      {
+        "id": "b660008bd8c3d76a9a9d",
+        "title": "Trump picks Mike Waltz as next White House press secretary",
+        "summary": "特朗普提名联合国大使沃尔兹出任白宫新闻秘书，将于明年1月1日就职。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-        "publishedAt": "2026-12-04T16:11:40Z"
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+        "publishedAt": "2026-12-04T22:57:50Z"
+      },
+      {
+        "id": "985a3d17effd50a3d8d3",
+        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "summary": "巴基斯坦俾路支分离武装袭击一铜金矿项目，5人死亡，含外国人在内多人被劫持。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-05T00:10:36Z"
       },
       {
         "id": "74497e7b4cb50ae6950b",
         "title": "Five killed in explosion at Russian nuclear centre, officials say",
-        "summary": "俄罗斯萨罗夫核研究中心爆炸致5人死亡，官方称无环境威胁。",
+        "summary": "俄罗斯萨罗夫核研究中心发生爆炸，致5人死亡，官方称无环境威胁。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-04T07:41:38Z"
       },
       {
+        "id": "9b4505dcc8f28f1c6aed",
+        "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+        "summary": "一加拿大飞行员驾机飞越哈瓦那上空散发反政府传单，古巴谴责其侵犯领空。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+        "publishedAt": "2026-12-04T22:33:58Z"
+      },
+      {
         "id": "b821a83e810c5a9f3c99",
         "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-        "summary": "美国11月意外减少6000个岗位，远低于预期，就业市场走弱。",
+        "summary": "美国11月意外减少6000个就业岗位，远低于预期，就业市场走弱。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-04T06:59:42Z"
       },
       {
-        "id": "6ea6234ef94729614144",
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "summary": "特朗普在黄仁勋国会作证次日公开力挺，称芯片是最强武器。",
+        "id": "6f72fb7aebe647473ff5",
+        "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+        "summary": "美国驻联合国大使沃尔兹获任白宫新闻秘书，此前曾任国家安全顾问。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-04T13:13:36Z"
+        "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-04T21:25:10Z"
       },
       {
-        "id": "1ce4b59f35f4efac1f83",
-        "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
-        "summary": "台积电宣布追加1000亿美元投资，亚利桑那芯片园区动工。",
+        "id": "687129db29aa015416fa",
+        "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+        "summary": "俄罗斯导弹袭击基辅，造成至少2人死亡、11人受伤。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
-        "publishedAt": "2026-12-04T13:02:42Z"
-      },
-      {
-        "id": "983a765ca810bf4bb454",
-        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-        "summary": "前特朗普顾问博尔顿因不当处理机密材料被判六个月监禁。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-04T14:26:29Z"
-      },
-      {
-        "id": "86cfbf4d9b825d7066bc",
-        "title": "Wall Street to launch all-night share trading",
-        "summary": "华尔街将启动美股隔夜交易，五家交易所本周日起全天候运行。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-04T05:26:00Z"
-      },
-      {
-        "id": "cc71ff5a12b9d2362ce9",
-        "title": "Meta bans 1.8M accounts tied to West Africa sextortion",
-        "summary": "Meta封禁180万个与西非性勒索相关的账户，涉及多国受害者。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-04T15:22:00Z"
+        "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+        "publishedAt": "2026-12-04T21:28:55Z"
       }
     ]
   }
