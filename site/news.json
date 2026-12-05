@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T10:39:25Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T20:26:19Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内关注福建沈海高速隧道火灾致26人死亡事故，国务院安委会挂牌督办，涉事司机被控制；资本市场方面，证监会拟严打内幕交易、首次系统规范“老鼠仓”，英伟达推迟季报引发芯片股大跌；非农数据爆冷影响美联储加息预期。",
+    "overview": "国内方面，国务院安委会挂牌督办致26人死亡的沈海高速隧道火灾事故，事件持续受关注；英伟达推迟提交季报并披露财务内控重大缺陷，引发美股芯片股与AI板块大跌；美国11月非农意外减少6000人，牵动市场对美联储政策的预期；比特币及币圈资产剧烈波动，AI相关交易明显承压。",
     "items": [
       {
         "id": "054f70a5d95de8ab2a01",
         "title": "国务院安委会挂牌督办26死隧道事故",
-        "summary": "国务院安委会对沈海高速隧道26死事故挂牌督办，要求彻查原因并追责。",
+        "summary": "国务院安委会对沈海高速隧道火灾事故挂牌督办，该事故已致26人死亡，调查和责任追究升级。",
         "source": "今日头条",
         "url": "https://www.toutiao.com/trending/7715698554051759652/",
-        "publishedAt": "2026-12-05T10:39:25Z"
+        "publishedAt": "2026-12-05T20:26:19Z"
       },
       {
-        "id": "9204a58f07c2db6a0956",
-        "title": "沈海高速26死隧道事故起火挂车司机已被控制：事发时驾驶车头先行撤离",
-        "summary": "沈海高速26死隧道事故中，起火挂车司机已被控制，事发时其驾驶车头先行撤离。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34632301",
-        "publishedAt": "2026-12-05T10:39:25Z"
-      },
-      {
-        "id": "05616d58bb6908b503f9",
-        "title": "内幕交易怎么罚？证监会拟出新规，最高可罚十倍罚款",
-        "summary": "证监会拟出台内幕交易处罚新规，最高可处违法所得十倍罚款。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2553332",
-        "publishedAt": "2026-12-05T10:39:25Z"
-      },
-      {
-        "id": "556bd79542e1cc2c15be",
-        "title": "证监会首次系统立规“老鼠仓”，程序化交易抄算法抄模型也纳入",
-        "summary": "证监会首次系统立规“老鼠仓”，程序化交易中抄袭算法、模型亦纳入监管。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2553348",
-        "publishedAt": "2026-12-05T10:39:25Z"
-      },
-      {
-        "id": "f863bb7b1e7cc5b327a0",
-        "title": "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
-        "summary": "英伟达推迟提交季报，称财务内控存在重大缺陷，股价重挫。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787396",
-        "publishedAt": "2026-12-05T10:39:25Z"
+        "id": "8a389ecac6a1aaad063b",
+        "title": "特朗普称“有权撤回支持”，黄仁勋再次离职概率飙升",
+        "summary": "特朗普称有权撤回支持，黄仁勋再次离职概率飙升，引发外界对英伟达高层稳定的关注。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8ybOXOg39Tg",
+        "publishedAt": "2026-12-05T20:26:19Z"
       },
       {
         "id": "34e74e9b7a92b5d149aa",
         "title": "美国11月非农爆冷减少6000人 美联储明年加息节奏添变数",
-        "summary": "美国11月非农意外减少6000人，为美联储明年加息节奏增添变数。",
+        "summary": "美国11月非农意外减少6000人，就业数据爆冷，令美联储明年加息节奏增添变数。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2553616",
-        "publishedAt": "2026-12-05T10:39:25Z"
+        "publishedAt": "2026-12-05T20:26:19Z"
       },
       {
-        "id": "594e140f49890796180f",
-        "title": "台积电再向美国追加1000亿美元！苹果、AMD高管现场“争产能”",
-        "summary": "台积电再向美国追加1000亿美元投资，苹果、AMD高管现场争抢产能。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8ybIpmQNNZl",
-        "publishedAt": "2026-12-05T10:39:25Z"
+        "id": "8e5db38538d26c725efb",
+        "title": "专家：歼-35性能大大超过美国F-35",
+        "summary": "专家称歼-35性能大幅超过美国F-35，相关军事技术对比引发关注。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7713203310610219571/",
+        "publishedAt": "2026-12-05T20:26:19Z"
       },
       {
-        "id": "2d6cafd0cea1dd37ca17",
-        "title": "特斯拉FSD在中国大陆正式推送：首批适配10款车型",
-        "summary": "特斯拉FSD在中国大陆正式推送，首批适配10款车型。",
+        "id": "6d61fe5120d2b30d28b4",
+        "title": "P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？",
+        "summary": "市场传闻P-256等密码体系被攻破，OpenAI紧急否认，消息仍引发币圈剧烈震荡。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787388",
-        "publishedAt": "2026-12-05T10:39:25Z"
+        "url": "https://wallstreetcn.com/articles/3787425",
+        "publishedAt": "2026-12-05T20:26:19Z"
+      },
+      {
+        "id": "7c9295f56a3df00dc794",
+        "title": "南京博物院院长王奇志被免职",
+        "summary": "南京博物院院长王奇志被免职，相关人事调整受到文化界关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34633781",
+        "publishedAt": "2026-12-05T20:26:19Z"
+      },
+      {
+        "id": "0b8e4c809195e890ca2e",
+        "title": "呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击",
+        "summary": "比尔·盖茨呼吁为AI发展踩刹车，警告未来几年可能每周出现重大网络攻击。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787423",
+        "publishedAt": "2026-12-05T20:26:19Z"
+      },
+      {
+        "id": "a0b2a112b33e245e5e43",
+        "title": "市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件",
+        "summary": "英伟达市值一夜蒸发逾1.8万亿元并推迟提交季度10-Q文件，引发市场对其财务披露的担忧。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2553735",
+        "publishedAt": "2026-12-05T20:26:19Z"
       }
     ]
   },
   "global": {
-    "overview": "国际焦点包括美军F-16在霍尔木兹海峡附近坠毁、飞行员获救；特朗普提名联合国大使沃尔兹出任白宫新闻秘书；巴基斯坦俾路支分离武装袭击铜金矿并劫持含外国人在内的人质；俄罗斯核研究中心爆炸、哈瓦那上空传单事件及美国就业数据走弱。",
+    "overview": "国际方面，美军以行刑队方式处决胡德堡枪击案凶手，为60余年来首次军事处决；巴基斯坦俾路支省矿业项目遭袭，多名外国人遇难；希腊政府税务网站疑遭网络攻击下线；OpenAI与Anthropic宣布加快AI安全防护措施；也门与中东、俄乌等局势持续紧张。",
     "items": [
+      {
+        "id": "bfd21072445bacf6368a",
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "summary": "美军以行刑队方式处决胡德堡枪击案凶手哈桑，系美军自1961年以来首次执行死刑。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-05T12:08:19Z"
+      },
+      {
+        "id": "13d0314d8bbdf305028b",
+        "title": "Pakistan: Three foreign nationals killed in mine attack",
+        "summary": "巴基斯坦俾路支省矿业项目遭武装袭击，两名澳大利亚人和一名南非人等共九人死亡。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-05T12:01:00Z"
+      },
+      {
+        "id": "48e48bb8c0ee7b940e62",
+        "title": "Greece tax site temporarily taken offline over cyber-attack",
+        "summary": "希腊政府税务网站因网络攻击暂时下线，当局正调查攻击范围与来源。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-05T12:16:36Z"
+      },
+      {
+        "id": "2b315c2eeef90d99983e",
+        "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+        "summary": "OpenAI与Anthropic称将加快落实AI安全防护措施，此前测试发现加密防护存在弱点。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+        "publishedAt": "2026-12-05T11:15:21Z"
+      },
+      {
+        "id": "8e76e43b0b4fc1ec7cc7",
+        "title": "Yemen: Saudi coalition launches operation against Houthis",
+        "summary": "沙特领导联军宣布对也门胡塞武装发起军事行动，胡塞方面威胁袭击利雅得重要目标。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-05T10:17:00Z"
+      },
+      {
+        "id": "8ff475adf8fe2ae57ac3",
+        "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+        "summary": "真主党领导人誓言开展政治行动捍卫该组织存在，黎巴嫩政治紧张进一步升级。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+        "publishedAt": "2026-12-05T09:15:37Z"
+      },
+      {
+        "id": "c70f3927ed8bc2b97fff",
+        "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+        "summary": "俄无人机袭击扎波罗热圣诞树旁拍照人群，致五人受伤，包括两名儿童。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+        "publishedAt": "2026-12-05T07:56:01Z"
+      },
       {
         "id": "579b70a515475a5d9d76",
         "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "summary": "美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员获救，特朗普称其状况良好。",
+        "summary": "美军一架战斗机在霍尔木兹海峡附近被击落，飞行员获救，特朗普称其状况良好。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-05T00:40:39Z"
-      },
-      {
-        "id": "b660008bd8c3d76a9a9d",
-        "title": "Trump picks Mike Waltz as next White House press secretary",
-        "summary": "特朗普提名联合国大使沃尔兹出任白宫新闻秘书，将于明年1月1日就职。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-        "publishedAt": "2026-12-04T22:57:50Z"
-      },
-      {
-        "id": "985a3d17effd50a3d8d3",
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-        "summary": "巴基斯坦俾路支分离武装袭击一铜金矿项目，5人死亡，含外国人在内多人被劫持。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-05T00:10:36Z"
-      },
-      {
-        "id": "74497e7b4cb50ae6950b",
-        "title": "Five killed in explosion at Russian nuclear centre, officials say",
-        "summary": "俄罗斯萨罗夫核研究中心发生爆炸，致5人死亡，官方称无环境威胁。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-04T07:41:38Z"
-      },
-      {
-        "id": "9b4505dcc8f28f1c6aed",
-        "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-        "summary": "一加拿大飞行员驾机飞越哈瓦那上空散发反政府传单，古巴谴责其侵犯领空。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-        "publishedAt": "2026-12-04T22:33:58Z"
-      },
-      {
-        "id": "b821a83e810c5a9f3c99",
-        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-        "summary": "美国11月意外减少6000个就业岗位，远低于预期，就业市场走弱。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-04T06:59:42Z"
-      },
-      {
-        "id": "6f72fb7aebe647473ff5",
-        "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-        "summary": "美国驻联合国大使沃尔兹获任白宫新闻秘书，此前曾任国家安全顾问。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-04T21:25:10Z"
-      },
-      {
-        "id": "687129db29aa015416fa",
-        "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-        "summary": "俄罗斯导弹袭击基辅，造成至少2人死亡、11人受伤。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-        "publishedAt": "2026-12-04T21:28:55Z"
+        "publishedAt": "2026-12-05T11:04:15Z"
       }
     ]
   }
