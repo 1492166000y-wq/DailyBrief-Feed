@@ -1,132 +1,132 @@
 {
   "version": 1,
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T20:26:19Z",
+  "generatedAt": "2026-12-06T03:13:35Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内方面，国务院安委会挂牌督办致26人死亡的沈海高速隧道火灾事故，事件持续受关注；英伟达推迟提交季报并披露财务内控重大缺陷，引发美股芯片股与AI板块大跌；美国11月非农意外减少6000人，牵动市场对美联储政策的预期；比特币及币圈资产剧烈波动，AI相关交易明显承压。",
+    "overview": "国内焦点集中于美国非农数据爆冷、AI加密安全争议、台积电产能告急、沈海高速隧道火灾问责、以及纽约华人遇害案引发的跨洋维权。",
     "items": [
-      {
-        "id": "054f70a5d95de8ab2a01",
-        "title": "国务院安委会挂牌督办26死隧道事故",
-        "summary": "国务院安委会对沈海高速隧道火灾事故挂牌督办，该事故已致26人死亡，调查和责任追究升级。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7715698554051759652/",
-        "publishedAt": "2026-12-05T20:26:19Z"
-      },
-      {
-        "id": "8a389ecac6a1aaad063b",
-        "title": "特朗普称“有权撤回支持”，黄仁勋再次离职概率飙升",
-        "summary": "特朗普称有权撤回支持，黄仁勋再次离职概率飙升，引发外界对英伟达高层稳定的关注。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8ybOXOg39Tg",
-        "publishedAt": "2026-12-05T20:26:19Z"
-      },
       {
         "id": "34e74e9b7a92b5d149aa",
         "title": "美国11月非农爆冷减少6000人 美联储明年加息节奏添变数",
-        "summary": "美国11月非农意外减少6000人，就业数据爆冷，令美联储明年加息节奏增添变数。",
+        "summary": "美国11月非农就业减少6000人，为2021年以来首次负增长，市场对美联储明年加息路径预期分歧加大。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2553616",
-        "publishedAt": "2026-12-05T20:26:19Z"
+        "publishedAt": "2026-12-06T03:13:35Z"
       },
       {
-        "id": "8e5db38538d26c725efb",
-        "title": "专家：歼-35性能大大超过美国F-35",
-        "summary": "专家称歼-35性能大幅超过美国F-35，相关军事技术对比引发关注。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7713203310610219571/",
-        "publishedAt": "2026-12-05T20:26:19Z"
+        "id": "7b633d725f6dcb6b7c39",
+        "title": "一则传闻引爆币圈恐慌！比特币加速“失血”，原因找到了？",
+        "summary": "一则关于P-256被攻破的传闻引发币圈恐慌，比特币加速下跌，OpenAI与Anthropic紧急否认并称已封存研究。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2553827",
+        "publishedAt": "2026-12-06T03:13:35Z"
       },
       {
-        "id": "6d61fe5120d2b30d28b4",
-        "title": "P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？",
-        "summary": "市场传闻P-256等密码体系被攻破，OpenAI紧急否认，消息仍引发币圈剧烈震荡。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787425",
-        "publishedAt": "2026-12-05T20:26:19Z"
+        "id": "a5f9c484894d86ab2e0a",
+        "title": "【早报】字节Seed：国产卡未来会为大规模训练提供关键支撑；台积电：公司已没有额外晶圆产能可供分配",
+        "summary": "字节Seed称国产算力卡未来将为大规模训练提供关键支撑；台积电表示已无额外晶圆产能可供分配。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2553950",
+        "publishedAt": "2026-12-06T03:13:35Z"
       },
       {
-        "id": "7c9295f56a3df00dc794",
-        "title": "南京博物院院长王奇志被免职",
-        "summary": "南京博物院院长王奇志被免职，相关人事调整受到文化界关注。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34633781",
-        "publishedAt": "2026-12-05T20:26:19Z"
+        "id": "20061c51b30d3e2cd175",
+        "title": "42岁华人厨师遇袭身亡，美国华人愤怒了",
+        "summary": "42岁华人厨师梁杰才在纽约地铁遇袭身亡，当地华人社区举行万人游行要求追责，引发广泛关注。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yd05KbG1fK",
+        "publishedAt": "2026-12-06T03:13:35Z"
       },
       {
-        "id": "0b8e4c809195e890ca2e",
-        "title": "呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击",
-        "summary": "比尔·盖茨呼吁为AI发展踩刹车，警告未来几年可能每周出现重大网络攻击。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787423",
-        "publishedAt": "2026-12-05T20:26:19Z"
+        "id": "0db3257287538033a68b",
+        "title": "“婆婆妈妈公司”火了",
+        "summary": "沈海高速福鼎段吉坑隧道起火事故已致多人伤亡，福建省政府成立调查组，客车及货车驾驶员等5人被控制。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%A9%86%E5%A9%86%E5%A6%88%E5%A6%88%E5%85%AC%E5%8F%B8%E2%80%9D%E7%81%AB%E4%BA%86",
+        "publishedAt": "2026-12-06T03:13:35Z"
       },
       {
         "id": "a0b2a112b33e245e5e43",
         "title": "市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件",
-        "summary": "英伟达市值一夜蒸发逾1.8万亿元并推迟提交季度10-Q文件，引发市场对其财务披露的担忧。",
+        "summary": "英伟达市值一夜蒸发逾1.8万亿元，公司官宣推迟提交季度10-Q文件，芯片股集体承压。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2553735",
-        "publishedAt": "2026-12-05T20:26:19Z"
+        "publishedAt": "2026-12-06T03:13:35Z"
+      },
+      {
+        "id": "7c9295f56a3df00dc794",
+        "title": "南京博物院院长王奇志被免职",
+        "summary": "南京博物院院长王奇志被免职，具体原因尚未披露，引发文博系统关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34633781",
+        "publishedAt": "2026-12-06T03:13:35Z"
+      },
+      {
+        "id": "0b8e4c809195e890ca2e",
+        "title": "呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击",
+        "summary": "比尔·盖茨呼吁为AI发展踩刹车，警告未来几年可能每周都会发生重大网络攻击，需加强全球防护。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787423",
+        "publishedAt": "2026-12-06T03:13:35Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，美军以行刑队方式处决胡德堡枪击案凶手，为60余年来首次军事处决；巴基斯坦俾路支省矿业项目遭袭，多名外国人遇难；希腊政府税务网站疑遭网络攻击下线；OpenAI与Anthropic宣布加快AI安全防护措施；也门与中东、俄乌等局势持续紧张。",
+    "overview": "国际方面，霍尔木兹海峡油轮遇袭与美伊冲突持续，真主党抗议升级，巴基斯坦矿场恐袭致外籍人员死亡，美军罕见以行刑队处决枪击案凶手。",
     "items": [
       {
-        "id": "bfd21072445bacf6368a",
-        "title": "US military executes Fort Hood attacker by firing squad",
-        "summary": "美军以行刑队方式处决胡德堡枪击案凶手哈桑，系美军自1961年以来首次执行死刑。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-05T12:08:19Z"
-      },
-      {
-        "id": "13d0314d8bbdf305028b",
-        "title": "Pakistan: Three foreign nationals killed in mine attack",
-        "summary": "巴基斯坦俾路支省矿业项目遭武装袭击，两名澳大利亚人和一名南非人等共九人死亡。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-05T12:01:00Z"
-      },
-      {
-        "id": "48e48bb8c0ee7b940e62",
-        "title": "Greece tax site temporarily taken offline over cyber-attack",
-        "summary": "希腊政府税务网站因网络攻击暂时下线，当局正调查攻击范围与来源。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-05T12:16:36Z"
-      },
-      {
-        "id": "2b315c2eeef90d99983e",
-        "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-        "summary": "OpenAI与Anthropic称将加快落实AI安全防护措施，此前测试发现加密防护存在弱点。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-        "publishedAt": "2026-12-05T11:15:21Z"
-      },
-      {
-        "id": "8e76e43b0b4fc1ec7cc7",
-        "title": "Yemen: Saudi coalition launches operation against Houthis",
-        "summary": "沙特领导联军宣布对也门胡塞武装发起军事行动，胡塞方面威胁袭击利雅得重要目标。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-05T10:17:00Z"
-      },
-      {
-        "id": "8ff475adf8fe2ae57ac3",
-        "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-        "summary": "真主党领导人誓言开展政治行动捍卫该组织存在，黎巴嫩政治紧张进一步升级。",
+        "id": "ef931c434e699a08d079",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+        "summary": "伊朗革命卫队称五艘油轮在霍尔木兹海峡起火，指其非法运输原油并使用未经授权路线，海峡局势持续紧张。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-        "publishedAt": "2026-12-05T09:15:37Z"
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "publishedAt": "2026-12-05T15:34:18Z"
+      },
+      {
+        "id": "818b475fcda0e4ec95cc",
+        "title": "US executes Fort Hood shooter by military firing squad",
+        "summary": "美国军方以行刑队方式处决胡德堡枪击案凶手尼达尔·哈桑，系美军自1961年以来首次执行死刑。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+        "publishedAt": "2026-12-05T13:03:56Z"
+      },
+      {
+        "id": "26ed2ba30a83ed956dda",
+        "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+        "summary": "巴基斯坦俾路支省雷科迪克矿业项目遭武装袭击，两名澳大利亚人、一名南非人等共九人死亡，澳总理谴责恐袭。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+        "publishedAt": "2026-12-05T13:27:32Z"
+      },
+      {
+        "id": "f36f85f02548f936a544",
+        "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+        "summary": "纽约市政界人士与社区领袖跨布鲁克林大桥游行，为地铁遇袭身亡的华人厨师梁杰才伸张正义。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+        "publishedAt": "2026-12-05T14:36:01Z"
+      },
+      {
+        "id": "b29b5d36dce50df0dab1",
+        "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+        "summary": "以色列极端正统派领袖讨论艾森科特的联合政府提案，兵役豁免争议持续，组阁面临最后期限。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+        "publishedAt": "2026-12-05T18:28:16Z"
+      },
+      {
+        "id": "07dfd00cb666254d27a3",
+        "title": "Show HN: Bebox – back end in a box, inside a single process",
+        "summary": "真主党支持者封锁道路抗议解除武装，黎巴嫩政治紧张局势显著升级，真主党领导人誓言发起政治运动捍卫存在。",
+        "source": "Hacker News",
+        "url": "https://bebox.run",
+        "publishedAt": "2026-12-05T18:25:51Z"
       },
       {
         "id": "c70f3927ed8bc2b97fff",
         "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
-        "summary": "俄无人机袭击扎波罗热圣诞树旁拍照人群，致五人受伤，包括两名儿童。",
+        "summary": "俄罗斯无人机袭击乌克兰扎波罗热一处圣诞树旁拍照人群，致五人受伤，其中包括两名儿童。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
         "publishedAt": "2026-12-05T07:56:01Z"
@@ -134,7 +134,7 @@
       {
         "id": "579b70a515475a5d9d76",
         "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "summary": "美军一架战斗机在霍尔木兹海峡附近被击落，飞行员获救，特朗普称其状况良好。",
+        "summary": "美军一架战斗机在霍尔木兹海峡附近被击落，飞行员获救，特朗普称其状况良好，美伊冲突风险加剧。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-05T11:04:15Z"
