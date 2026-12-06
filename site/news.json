@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T13:25:13Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T21:51:02Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "本期国内焦点包括沈海高速隧道火灾致26死、纽约华人厨师遇袭身亡引发跨社区关注、公安部原副部长被查、以及OpenAI与Anthropic联合警示后量子加密紧迫性等科技与产业动态。",
+    "overview": "国内候选聚焦时政、宏观经济、产业与科技：公安部原副部长被查、证监会公司治理与内幕交易征意、A股跨年策略、台积电产能告急、后量子加密与英伟达GPU价格动向。",
     "items": [
-      {
-        "id": "9641a3be6dbdf05b7c20",
-        "title": "吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次",
-        "summary": "沈海高速福鼎段吉坑隧道火灾致26人死亡，涉事客运公司成立一年半已被罚29次。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34639300",
-        "publishedAt": "2026-12-06T13:25:13Z"
-      },
-      {
-        "id": "b49b86dc424b77d4f038",
-        "title": "华人厨师去世，马斯克、纽约市长发声",
-        "summary": "42岁华人厨师梁杰才在纽约地铁遇袭身亡，马斯克与纽约市长发声，华人社区募款300万元。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8ydHotrfXOY",
-        "publishedAt": "2026-12-06T13:25:13Z"
-      },
       {
         "id": "b81d7c87f40c560f7053",
         "title": "公安部原副部长孟庆丰被查，已卸任6年多",
-        "summary": "公安部原副部长孟庆丰被查，已卸任六年多，引发对退休高官监督关注。",
+        "summary": "公安部原副部长孟庆丰被查，已卸任六年多，系近期又一名落马的原省部级官员。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34640345",
-        "publishedAt": "2026-12-06T13:25:13Z"
+        "publishedAt": "2026-12-06T21:51:02Z"
       },
       {
-        "id": "7b64813e28082565c884",
-        "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
-        "summary": "OpenAI与Anthropic联合确认攻破密码学底层，要求六个月内推进后量子转移。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787441",
-        "publishedAt": "2026-12-06T13:25:13Z"
-      },
-      {
-        "id": "a0b2a112b33e245e5e43",
-        "title": "市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件",
-        "summary": "英伟达市值一夜蒸发逾1.8万亿元，并官宣推迟提交季度10-Q文件。",
+        "id": "aaa44af00e1d9990f9ee",
+        "title": "证监会就公司治理专项行动进展情况答记者问",
+        "summary": "证监会就公司治理专项行动进展答问，通报治理成效并明确下一步监管重点。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2553735",
-        "publishedAt": "2026-12-06T13:25:13Z"
-      },
-      {
-        "id": "993516ef06fcca74061c",
-        "title": "顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
-        "summary": "顶尖英伟达GPU价格首次环比下跌，马斯克称当前存在两个算力市场。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787445",
-        "publishedAt": "2026-12-06T13:25:13Z"
+        "url": "https://www.cls.cn/detail/2554106",
+        "publishedAt": "2026-12-06T21:51:02Z"
       },
       {
         "id": "7601fbac191334a96361",
         "title": "周末要闻汇总：事关内幕交易，证监会公开征求意见；上海徐家汇气温今再创新百年纪录",
-        "summary": "证监会就内幕交易公开征求意见，上海徐家汇气温创百年纪录。",
+        "summary": "周末要闻汇总：证监会就内幕交易公开征求意见，上海徐家汇气温再创百年纪录。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2554072",
-        "publishedAt": "2026-12-06T13:25:13Z"
+        "publishedAt": "2026-12-06T21:51:02Z"
       },
       {
-        "id": "fbfaa0a3f53371815bdb",
-        "title": "矿山致命隐患根源何在：有人挪瓦斯探头，有检测公司出假报告",
-        "summary": "矿山致命隐患调查：有人挪动瓦斯探头，有检测公司出具假报告。",
+        "id": "aef4c175c15488f65465",
+        "title": "A股将迎来跨年行情？投资主线有哪些？十大券商策略来了",
+        "summary": "A股是否迎来跨年行情受关注，十大券商策略梳理投资主线与配置方向。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2554125",
+        "publishedAt": "2026-12-06T21:51:02Z"
+      },
+      {
+        "id": "a5f9c484894d86ab2e0a",
+        "title": "【早报】字节Seed：国产卡未来会为大规模训练提供关键支撑；台积电：公司已没有额外晶圆产能可供分配",
+        "summary": "字节Seed称国产卡未来将为大规模训练提供关键支撑；台积电称已无额外晶圆产能可分配。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2553950",
+        "publishedAt": "2026-12-06T21:51:02Z"
+      },
+      {
+        "id": "7b64813e28082565c884",
+        "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
+        "summary": "OpenAI与Anthropic罕见联合确认攻破密码学底层，研究成果封存并给出后量子转移六个月期限。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787441",
+        "publishedAt": "2026-12-06T21:51:02Z"
+      },
+      {
+        "id": "993516ef06fcca74061c",
+        "title": "顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
+        "summary": "顶尖英伟达GPU价格首次环比下跌，马斯克称当前存在两个算力市场，需求结构引关注。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787445",
+        "publishedAt": "2026-12-06T21:51:02Z"
+      },
+      {
+        "id": "9641a3be6dbdf05b7c20",
+        "title": "吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次",
+        "summary": "沈海高速福鼎段吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34635694",
-        "publishedAt": "2026-12-06T13:25:13Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34639300",
+        "publishedAt": "2026-12-06T21:51:02Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，澳大利亚邦迪海滩枪击案周年纪念、哈马斯军事指挥官在加沙被击毙、霍尔木兹海峡油轮起火与美伊摩擦升级、以及多国政治与安全事件持续发酵。",
+    "overview": "国际候选以中东与美洲政治为主：以色列艾森科特宣布组建新政府取代内塔尼亚胡、冈比亚总统三度连任、美国南部龙卷风、胡塞袭击利雅得高楼、舒默宣布2028不连任。",
     "items": [
       {
-        "id": "f6cd16ca9cb5e7bd3f17",
-        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-        "summary": "澳大利亚邦迪海滩举行枪击案一周年纪念，数千人聚集悼念遇难者。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-06T02:51:18Z"
-      },
-      {
-        "id": "52d67d1b79c6695fc7a1",
-        "title": "Hamas military chief killed in overnight Gaza strike",
-        "summary": "以色列军方称在加沙夜间空袭中击毙哈马斯军事指挥官纳菲兹·萨比赫。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-06T04:17:02Z"
-      },
-      {
-        "id": "ef931c434e699a08d079",
-        "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-        "summary": "伊朗称五艘油轮在霍尔木兹海峡起火，指其非法运输原油，海峡局势持续紧张。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-        "publishedAt": "2026-12-05T15:34:18Z"
-      },
-      {
-        "id": "82c76a12c6d1550418c6",
-        "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-        "summary": "伊朗称扣押一艘救援美军F-16飞行员的海上无人机，并公布相关视频。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-        "publishedAt": "2026-12-06T02:23:58Z"
-      },
-      {
-        "id": "2784336f4dc8c93eb7f0",
-        "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
-        "summary": "美国参议员舒默宣布2028年不寻求连任，此前其党内领导地位遭挑战。",
+        "id": "bb7f7ccc17e304003d41",
+        "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+        "summary": "以色列艾森科特宣布组建新政府以取代内塔尼亚胡，议会信任投票预计数日内举行。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
-        "publishedAt": "2026-12-06T04:37:51Z"
+        "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+        "publishedAt": "2026-12-06T13:24:38Z"
       },
       {
-        "id": "a5bacf2ec7edff81c169",
-        "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
-        "summary": "世卫组织警告刚果（金）暴力冲突使埃博拉疫情“几乎无法”控制。",
+        "id": "cd08975994c79c551256",
+        "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+        "summary": "冈比亚现任总统巴罗以39%得票率赢得第三个总统任期，击败主要反对派候选人达博。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
-        "publishedAt": "2026-12-06T04:49:19Z"
+        "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+        "publishedAt": "2026-12-06T13:19:03Z"
+      },
+      {
+        "id": "6ef3b3002eb4650b8ae2",
+        "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+        "summary": "美国南部遭遇强对流天气，近500万人处于龙卷风警报下，阿肯色州受灾严重。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+        "publishedAt": "2026-12-06T08:42:22Z"
+      },
+      {
+        "id": "e73fe143a1c7a8c05383",
+        "title": "Houthi drone strikes iconic Riyadh tower",
+        "summary": "胡塞武装无人机袭击沙特首都利雅得一标志性高楼，此前联军空袭萨那。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+        "publishedAt": "2026-12-06T12:24:16Z"
+      },
+      {
+        "id": "591ed93913c1bb59a036",
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "summary": "美国参议院民主党领袖舒默宣布2028年不再寻求连任，称将交棒给下一代。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-06T10:02:44Z"
+      },
+      {
+        "id": "ec875f5bbec4abdcf23f",
+        "title": "Israeli strike kills Hamas military chief in Gaza",
+        "summary": "以色列空袭加沙击毙哈马斯军事指挥官萨比赫，正值美方推动 disarm 与撤军方案。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+        "publishedAt": "2026-12-06T06:55:35Z"
+      },
+      {
+        "id": "ed2681982cbc9a68cf9f",
+        "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+        "summary": "世卫组织警告刚果（金）武装冲突正使埃博拉疫情应对“脱轨”，防控形势严峻。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-06T06:08:35Z"
       },
       {
         "id": "4bfb16fcdda1ab234344",
         "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "summary": "巴基斯坦一矿场遭武装分子袭击致八人死亡，包括三名外国人，巴里克暂停运营。",
+        "summary": "巴基斯坦一矿场遭武装分子袭击致八人死亡，含三名外国人，巴里克暂停运营。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-05T19:21:21Z"
-      },
-      {
-        "id": "c70f3927ed8bc2b97fff",
-        "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
-        "summary": "俄罗斯无人机袭击乌克兰扎波罗热圣诞树旁人群，致五人受伤含两名儿童。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
-        "publishedAt": "2026-12-05T07:56:01Z"
       }
     ]
   }
