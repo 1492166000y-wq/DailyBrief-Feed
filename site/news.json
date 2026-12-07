@@ -1,116 +1,124 @@
 {
   "version": 1,
   "date": "2026-12-07",
-  "generatedAt": "2026-12-06T21:51:02Z",
+  "generatedAt": "2026-12-07T03:26:31Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内候选聚焦时政、宏观经济、产业与科技：公安部原副部长被查、证监会公司治理与内幕交易征意、A股跨年策略、台积电产能告急、后量子加密与英伟达GPU价格动向。",
+    "overview": "国内重要新闻已按影响范围、时效与来源权重整理。",
     "items": [
       {
         "id": "b81d7c87f40c560f7053",
         "title": "公安部原副部长孟庆丰被查，已卸任6年多",
-        "summary": "公安部原副部长孟庆丰被查，已卸任六年多，系近期又一名落马的原省部级官员。",
+        "summary": "公安部原副部长孟庆丰被查，已卸任6年多，释放反腐持续深入信号。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34640345",
-        "publishedAt": "2026-12-06T21:51:02Z"
+        "publishedAt": "2026-12-07T03:26:31Z"
       },
       {
-        "id": "aaa44af00e1d9990f9ee",
-        "title": "证监会就公司治理专项行动进展情况答记者问",
-        "summary": "证监会就公司治理专项行动进展答问，通报治理成效并明确下一步监管重点。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2554106",
-        "publishedAt": "2026-12-06T21:51:02Z"
+        "id": "5eb80c985e703af454ed",
+        "title": "教育部：中小学幼儿园100%设置护学岗",
+        "summary": "教育部要求中小学幼儿园100%设置护学岗，强化校园周边安全防护。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E6%95%99%E8%82%B2%E9%83%A8%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD100%25%E8%AE%BE%E7%BD%AE%E6%8A%A4%E5%AD%A6%E5%B2%97",
+        "publishedAt": "2026-12-07T03:26:31Z"
       },
       {
-        "id": "7601fbac191334a96361",
-        "title": "周末要闻汇总：事关内幕交易，证监会公开征求意见；上海徐家汇气温今再创新百年纪录",
-        "summary": "周末要闻汇总：证监会就内幕交易公开征求意见，上海徐家汇气温再创百年纪录。",
+        "id": "2fe3e2f0be34b6964c38",
+        "title": "【早报】证监会发声，事关上市公司分红、收购监管；美股本周进入“23小时交易”时代；美国司法部长：目前没有证据显示黄仁勋涉嫌犯罪",
+        "summary": "证监会就上市公司分红、收购监管发声，美股本周进入23小时交易时代。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2554072",
-        "publishedAt": "2026-12-06T21:51:02Z"
+        "url": "https://www.cls.cn/detail/2554220",
+        "publishedAt": "2026-12-07T03:26:31Z"
       },
       {
         "id": "aef4c175c15488f65465",
         "title": "A股将迎来跨年行情？投资主线有哪些？十大券商策略来了",
-        "summary": "A股是否迎来跨年行情受关注，十大券商策略梳理投资主线与配置方向。",
+        "summary": "十大券商发布A股跨年行情策略，关注投资主线与市场配置方向。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2554125",
-        "publishedAt": "2026-12-06T21:51:02Z"
+        "publishedAt": "2026-12-07T03:26:31Z"
       },
       {
-        "id": "a5f9c484894d86ab2e0a",
-        "title": "【早报】字节Seed：国产卡未来会为大规模训练提供关键支撑；台积电：公司已没有额外晶圆产能可供分配",
-        "summary": "字节Seed称国产卡未来将为大规模训练提供关键支撑；台积电称已无额外晶圆产能可分配。",
+        "id": "2c34cd39f35507979cbd",
+        "title": "“国家队”入市护盘信号明显，股票型ETF总规模增至3.1万亿元",
+        "summary": "国家队入市护盘信号明显，股票型ETF总规模增至3.1万亿元。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34641267",
+        "publishedAt": "2026-12-07T03:26:31Z"
+      },
+      {
+        "id": "aaa44af00e1d9990f9ee",
+        "title": "证监会就公司治理专项行动进展情况答记者问",
+        "summary": "证监会就公司治理专项行动进展情况答记者问，回应市场关切。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2553950",
-        "publishedAt": "2026-12-06T21:51:02Z"
+        "url": "https://www.cls.cn/detail/2554106",
+        "publishedAt": "2026-12-07T03:26:31Z"
       },
       {
-        "id": "7b64813e28082565c884",
-        "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
-        "summary": "OpenAI与Anthropic罕见联合确认攻破密码学底层，研究成果封存并给出后量子转移六个月期限。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787441",
-        "publishedAt": "2026-12-06T21:51:02Z"
-      },
-      {
-        "id": "993516ef06fcca74061c",
-        "title": "顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
-        "summary": "顶尖英伟达GPU价格首次环比下跌，马斯克称当前存在两个算力市场，需求结构引关注。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787445",
-        "publishedAt": "2026-12-06T21:51:02Z"
+        "id": "d7d114fba4a3e8d0c0c3",
+        "title": "视频丨四川舰将加入海军战斗序列",
+        "summary": "四川舰即将加入海军战斗序列，海军发言人回应万吨大驱数量问题。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34639975",
+        "publishedAt": "2026-12-07T03:26:31Z"
       },
       {
         "id": "9641a3be6dbdf05b7c20",
         "title": "吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次",
-        "summary": "沈海高速福鼎段吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次。",
+        "summary": "吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34639300",
-        "publishedAt": "2026-12-06T21:51:02Z"
+        "publishedAt": "2026-12-07T03:26:31Z"
       }
     ]
   },
   "global": {
-    "overview": "国际候选以中东与美洲政治为主：以色列艾森科特宣布组建新政府取代内塔尼亚胡、冈比亚总统三度连任、美国南部龙卷风、胡塞袭击利雅得高楼、舒默宣布2028不连任。",
+    "overview": "国际重要新闻已按公共影响、时效与来源权重整理。",
     "items": [
       {
-        "id": "bb7f7ccc17e304003d41",
-        "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-        "summary": "以色列艾森科特宣布组建新政府以取代内塔尼亚胡，议会信任投票预计数日内举行。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-        "publishedAt": "2026-12-06T13:24:38Z"
+        "id": "b95711be88fafc7fd57e",
+        "title": "Eisenkot says he's ready to form Israeli government",
+        "summary": "以色列反对党领袖艾森科特宣布已组建政府，内塔尼亚胡执政面临终结。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-06T17:32:32Z"
       },
       {
-        "id": "cd08975994c79c551256",
-        "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-        "summary": "冈比亚现任总统巴罗以39%得票率赢得第三个总统任期，击败主要反对派候选人达博。",
+        "id": "733a89a539461bc84b23",
+        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+        "summary": "美军称霍尔木兹海峡附近F-16战机遭友军误击，飞行员弹射获救。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-06T16:45:21Z"
+      },
+      {
+        "id": "553499e11915b43a0b75",
+        "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+        "summary": "特朗普在美联储会议前呼吁大幅降息，称可惠及企业与消费者。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-        "publishedAt": "2026-12-06T13:19:03Z"
+        "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+        "publishedAt": "2026-12-06T15:28:36Z"
       },
       {
-        "id": "6ef3b3002eb4650b8ae2",
-        "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-        "summary": "美国南部遭遇强对流天气，近500万人处于龙卷风警报下，阿肯色州受灾严重。",
+        "id": "cdcae5ef9515adc71222",
+        "title": "US military kills 2 in Caribbean boat strike",
+        "summary": "美军在加勒比海打击疑似运毒船只致2人死亡，行动已致近250人丧生。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-06T17:28:00Z"
+      },
+      {
+        "id": "cadee032e2662a0545f9",
+        "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+        "summary": "胡塞武装袭击沙特利雅得标志性高楼及红海岛屿发电厂，地区紧张升级。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-        "publishedAt": "2026-12-06T08:42:22Z"
-      },
-      {
-        "id": "e73fe143a1c7a8c05383",
-        "title": "Houthi drone strikes iconic Riyadh tower",
-        "summary": "胡塞武装无人机袭击沙特首都利雅得一标志性高楼，此前联军空袭萨那。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-        "publishedAt": "2026-12-06T12:24:16Z"
+        "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+        "publishedAt": "2026-12-06T17:05:11Z"
       },
       {
         "id": "591ed93913c1bb59a036",
         "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-        "summary": "美国参议院民主党领袖舒默宣布2028年不再寻求连任，称将交棒给下一代。",
+        "summary": "美国参议院民主党领袖舒默宣布2028年不再寻求连任，将交棒下一代。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-06T10:02:44Z"
@@ -118,7 +126,7 @@
       {
         "id": "ec875f5bbec4abdcf23f",
         "title": "Israeli strike kills Hamas military chief in Gaza",
-        "summary": "以色列空袭加沙击毙哈马斯军事指挥官萨比赫，正值美方推动 disarm 与撤军方案。",
+        "summary": "以色列空袭加沙击毙哈马斯军事指挥官，正值美方推动 disarm 与撤军方案。",
         "source": "NPR World",
         "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
         "publishedAt": "2026-12-06T06:55:35Z"
@@ -126,18 +134,10 @@
       {
         "id": "ed2681982cbc9a68cf9f",
         "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-        "summary": "世卫组织警告刚果（金）武装冲突正使埃博拉疫情应对“脱轨”，防控形势严峻。",
+        "summary": "世卫组织警告刚果（金）武装冲突正使埃博拉疫情应对脱轨，防控严峻。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-06T06:08:35Z"
-      },
-      {
-        "id": "4bfb16fcdda1ab234344",
-        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "summary": "巴基斯坦一矿场遭武装分子袭击致八人死亡，含三名外国人，巴里克暂停运营。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-05T19:21:21Z"
       }
     ]
   }
