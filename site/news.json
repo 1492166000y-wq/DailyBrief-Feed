@@ -1,95 +1,87 @@
 {
   "version": 1,
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T15:12:26Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:00:18Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "中共中央政治局会议研究部署2027年经济工作，释放稳增长与稳市信号；社保基金股票投资比例上限明确为40%，多地优化医保与民生政策，科技与产业领域亦有多项进展。",
+    "overview": "12月8日国内聚焦中央政治局会议定调2027年经济工作，上海市委主要负责同志职务调整，社保基金权益投资比例设限及特斯拉大跌引领科技股调整；社会层面华人厨师纽约遇害案持续发酵。",
     "items": [
-      {
-        "id": "740a66a3e879ecfe7710",
-        "title": "中共中央政治局召开会议 分析研究2027年经济工作",
-        "summary": "中共中央政治局召开会议，分析研究2027年经济工作，部署明年宏观政策。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787485",
-        "publishedAt": "2026-12-07T15:12:26Z"
-      },
       {
         "id": "eea76ff69bdf2e8157e7",
         "title": "中共中央政治局召开会议，中共中央总书记习近平主持会议",
-        "summary": "中共中央政治局召开会议，习近平总书记主持会议，研究2027年经济工作。",
+        "summary": "中共中央政治局召开会议，习近平总书记主持，分析研究2027年经济工作。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34645190",
-        "publishedAt": "2026-12-07T15:12:26Z"
-      },
-      {
-        "id": "1305c7f4f6acaafe651b",
-        "title": "“稳市机制”首次进入政治局会议年度经济部署，历年提法有何不同？",
-        "summary": "“稳市机制”首次写入政治局会议年度经济部署，历年提法出现明显变化。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2555080",
-        "publishedAt": "2026-12-07T15:12:26Z"
-      },
-      {
-        "id": "fa944d1799fdd3456084",
-        "title": "政治局会议释放哪些政策信号？后续财政政策重心或更趋效果导向 货币政策取向更偏连续性",
-        "summary": "政治局会议释放政策信号，财政政策或更重效果导向，货币政策强调连续性。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2555145",
-        "publishedAt": "2026-12-07T15:12:26Z"
-      },
-      {
-        "id": "83d63e3a58547dd4e1da",
-        "title": "两部门：全国社会保障基金投资股票、存托凭证、混合型证券投资基金等合计不得高于40%",
-        "summary": "两部门明确社保基金投资股票等权益类资产合计比例不得高于40%。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2555116",
-        "publishedAt": "2026-12-07T15:12:26Z"
+        "publishedAt": "2026-12-08T05:00:18Z"
       },
       {
         "id": "4b2b54223c1781807b98",
         "title": "上海市委主要负责同志职务调整",
-        "summary": "上海市委主要负责同志职务调整，相关任免信息由官方渠道发布。",
+        "summary": "上海市委主要负责同志职务调整，中央决定在全市领导干部会议上宣布。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34646570",
-        "publishedAt": "2026-12-07T15:12:26Z"
+        "publishedAt": "2026-12-08T05:00:18Z"
       },
       {
-        "id": "ad141ede49bd6f63b114",
-        "title": "全球唯一！月球正背面月壤同框航展",
-        "summary": "月球正背面月壤同框亮相航展，为全球唯一一次公开展示。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7716024673888501779/",
-        "publishedAt": "2026-12-07T15:12:26Z"
+        "id": "0e5a097b15aa98b834b1",
+        "title": "两部门：社保基金境内投资股票等权益类资产比例合计不得超过40%",
+        "summary": "两部门明确社保基金境内投资股票等权益类资产比例合计不得超过40%。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787506",
+        "publishedAt": "2026-12-08T05:00:18Z"
       },
       {
-        "id": "1f1997881339edb65a86",
-        "title": "C919大飞机签下合计210架订单",
-        "summary": "C919大飞机签下合计210架订单，国产民机市场化进程再进一步。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7715734943304892452/",
-        "publishedAt": "2026-12-07T15:12:26Z"
+        "id": "b8c70f21d35c2e78791e",
+        "title": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%，已适配华为昇腾950DT",
+        "summary": "MiniMax开源MFlashKV，用国产SSD将KV Cache成本降低约99%，适配昇腾950DT。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2555540",
+        "publishedAt": "2026-12-08T05:00:18Z"
+      },
+      {
+        "id": "3df26939aa6e7050c440",
+        "title": "特斯拉与SpaceX合并谈判终止！估值谈不拢，特斯拉盘前暴跌超11%",
+        "summary": "特斯拉与SpaceX合并谈判因估值分歧终止，特斯拉盘前暴跌超11%。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787518",
+        "publishedAt": "2026-12-08T05:00:18Z"
+      },
+      {
+        "id": "8534210db2e305123dde",
+        "title": "中国公民梁杰财在美遇袭身亡案中两名嫌疑人被控谋杀罪",
+        "summary": "中国公民梁杰财在美遇袭身亡案两名嫌疑人被控谋杀罪，案件引发广泛关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34650122",
+        "publishedAt": "2026-12-08T05:00:18Z"
+      },
+      {
+        "id": "e2fd82355ee15e9bf55c",
+        "title": "受贿数额特别巨大，水利部原党组成员、副部长田学斌被提起公诉",
+        "summary": "水利部原党组成员、副部长田学斌受贿数额特别巨大，被依法提起公诉。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34650757",
+        "publishedAt": "2026-12-08T05:00:18Z"
+      },
+      {
+        "id": "ce4fed5ef00b0e47a429",
+        "title": "多家车企智驾要收费了",
+        "summary": "多家车企智能驾驶功能开始收费，行业商业模式调整引发关注。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E8%A6%81%E6%94%B6%E8%B4%B9%E4%BA%86",
+        "publishedAt": "2026-12-08T05:00:18Z"
       }
     ]
   },
   "global": {
-    "overview": "以色列政坛出现重大变局，艾森科特宣布已组建政府，内塔尼亚胡执政面临终结；美欧方面，特斯拉与SpaceX合并谈判破裂，美股启动23小时交易，欧洲军售创新高。",
+    "overview": "国际方面，美政府停摆风险逼近，特朗普威胁削减对乌援助；以色列艾森科特组阁进入议会七日倒计时；英国拟2027年起实施16岁以下社媒禁令；澳储行维持利率不变。",
     "items": [
       {
-        "id": "01681c12d5ae936c01ff",
-        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-        "summary": "特斯拉与SpaceX宣布终止合并谈判，交易搁浅原因涉及估值分歧。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-07T06:50:45Z"
-      },
-      {
-        "id": "852cec939cbb7ab34e84",
-        "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-        "summary": "特斯拉、SpaceX放弃超级合并计划，公司称各方未能达成一致。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-        "publishedAt": "2026-12-07T05:44:13Z"
+        "id": "fdaf59e1be746cbe43ae",
+        "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+        "summary": "特朗普威胁称若美国政府停摆将削减对乌援助，两党支出谈判逼近周五期限。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-07T20:53:00Z"
       },
       {
         "id": "d302f824e84654d4ecbd",
@@ -100,44 +92,52 @@
         "publishedAt": "2026-12-07T05:10:26Z"
       },
       {
-        "id": "8b8c39dab33935c316cc",
-        "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
-        "summary": "以色列议会启动七天倒计时，将就艾森科特政府进行信任投票。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-        "publishedAt": "2026-12-07T06:51:06Z"
-      },
-      {
-        "id": "b57f90758202c3049fd6",
-        "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
-        "summary": "艾森科特所属政党称，其对新一轮以色列对伊朗军事行动持开放态度。",
+        "id": "af8981d23d0a6bccde42",
+        "title": "UK to enforce under-16 social media ban from May 2027",
+        "summary": "英国宣布自2027年5月起实施16岁以下社交媒体禁令，违规平台最高罚全球营收10%。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
-        "publishedAt": "2026-12-07T04:15:33Z"
+        "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+        "publishedAt": "2026-12-07T19:26:32Z"
       },
       {
-        "id": "fbdddc213d79836cb1e2",
-        "title": "England goalkeeper Jordan Pickford fined £87,000 for careless driving",
-        "summary": "英格兰门将皮克福德因危险驾驶被罚款8.7万英镑并记五分（体育类，仅保留以核验来源）",
+        "id": "d5564b111d349b6a22ad",
+        "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+        "summary": "澳储行年内最后一次会议维持现金利率4.85%不变，避免一年内第六次加息。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/07/england-goalkeeper-jordan-pickford-fined-for-careless-driving",
-        "publishedAt": "2026-12-07T06:39:50Z"
+        "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+        "publishedAt": "2026-12-07T19:42:16Z"
       },
       {
-        "id": "0f4cee1df0d74d3b9b8a",
-        "title": "New 23-hour-a-day Wall Street trading kicks off",
-        "summary": "华尔街23小时交易正式启动，亚洲投资者可在本地时段交易美股。",
+        "id": "bb2ca4e3ecc3a0598cb1",
+        "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+        "summary": "开发者发布轻量级Postgres图形界面工具Postbird，支持Mac、Linux和Windows。",
+        "source": "Hacker News",
+        "url": "https://postbirdapp.com/",
+        "publishedAt": "2026-12-07T17:55:52Z"
+      },
+      {
+        "id": "d3703874208063a7f299",
+        "title": "Reports of up to 100 killed in southern Somalia",
+        "summary": "索马里南部政府军与被罢黜州领导人冲突加剧，据报道多达百人死亡。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+        "publishedAt": "2026-12-07T18:14:29Z"
+      },
+      {
+        "id": "cadee032e2662a0545f9",
+        "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+        "summary": "胡塞武装袭击沙特利雅得地标建筑及红海岛电厂，称也门遭空袭致九人死亡。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+        "publishedAt": "2026-12-07T18:59:17Z"
+      },
+      {
+        "id": "233df19cb7796ccc212a",
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "summary": "英伟达股价续跌，公司称黄仁勋相关事件致财务报告内部控制存在重大缺陷。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-07T03:56:44Z"
-      },
-      {
-        "id": "5f8ed11e5b62fa192e03",
-        "title": "Europe drives global arms sales to a record high",
-        "summary": "报告显示欧洲军火商销售增速超过美国同行，全球军售创历史新高。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/europe-drives-global-arms-sales-to-a-record-high/a-80158880?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-07T05:21:00Z"
+        "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-07T13:16:30Z"
       }
     ]
   }
