@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T05:00:18Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T18:16:46Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "12月8日国内聚焦中央政治局会议定调2027年经济工作，上海市委主要负责同志职务调整，社保基金权益投资比例设限及特斯拉大跌引领科技股调整；社会层面华人厨师纽约遇害案持续发酵。",
+    "overview": "国内要闻聚焦中央经济部署与民生治理，涉及服务业促就业、外贸数据创新高、金融监管与AI产业动态。",
     "items": [
       {
-        "id": "eea76ff69bdf2e8157e7",
-        "title": "中共中央政治局召开会议，中共中央总书记习近平主持会议",
-        "summary": "中共中央政治局召开会议，习近平总书记主持，分析研究2027年经济工作。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34645190",
-        "publishedAt": "2026-12-08T05:00:18Z"
+        "id": "5e09320c4e9fa3a1b60b",
+        "title": "我国部署服务业发展促就业行动",
+        "summary": "国务院部署服务业发展促就业行动，着力扩大就业容量。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7716827027127205938/",
+        "publishedAt": "2026-12-08T18:16:46Z"
       },
       {
-        "id": "4b2b54223c1781807b98",
-        "title": "上海市委主要负责同志职务调整",
-        "summary": "上海市委主要负责同志职务调整，中央决定在全市领导干部会议上宣布。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34646570",
-        "publishedAt": "2026-12-08T05:00:18Z"
-      },
-      {
-        "id": "0e5a097b15aa98b834b1",
-        "title": "两部门：社保基金境内投资股票等权益类资产比例合计不得超过40%",
-        "summary": "两部门明确社保基金境内投资股票等权益类资产比例合计不得超过40%。",
+        "id": "50f28e8266d1be727221",
+        "title": "中国11月出口同比增30.2%，进口同比增41.8%，创逾五年新高，前11个月集成电路出口实现倍增",
+        "summary": "11月出口同比增30.2%、进口增41.8%，均创逾五年新高。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787506",
-        "publishedAt": "2026-12-08T05:00:18Z"
+        "url": "https://wallstreetcn.com/articles/3787563",
+        "publishedAt": "2026-12-08T18:16:46Z"
       },
       {
-        "id": "b8c70f21d35c2e78791e",
-        "title": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%，已适配华为昇腾950DT",
-        "summary": "MiniMax开源MFlashKV，用国产SSD将KV Cache成本降低约99%，适配昇腾950DT。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2555540",
-        "publishedAt": "2026-12-08T05:00:18Z"
+        "id": "7cfc8f4c7c99243b8ffe",
+        "title": "政治局会议定调2027楼市",
+        "summary": "政治局会议定调2027年楼市政策方向。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7716742130651106835/",
+        "publishedAt": "2026-12-08T18:16:46Z"
       },
       {
-        "id": "3df26939aa6e7050c440",
-        "title": "特斯拉与SpaceX合并谈判终止！估值谈不拢，特斯拉盘前暴跌超11%",
-        "summary": "特斯拉与SpaceX合并谈判因估值分歧终止，特斯拉盘前暴跌超11%。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787518",
-        "publishedAt": "2026-12-08T05:00:18Z"
-      },
-      {
-        "id": "8534210db2e305123dde",
-        "title": "中国公民梁杰财在美遇袭身亡案中两名嫌疑人被控谋杀罪",
-        "summary": "中国公民梁杰财在美遇袭身亡案两名嫌疑人被控谋杀罪，案件引发广泛关注。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34650122",
-        "publishedAt": "2026-12-08T05:00:18Z"
+        "id": "90f28bc1ff4fd5cf4f7f",
+        "title": "珠海原市长被开除党籍：使用假身份证",
+        "summary": "珠海原市长因使用假身份证等严重违纪被开除党籍。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7716858061230460457/",
+        "publishedAt": "2026-12-08T18:16:46Z"
       },
       {
         "id": "e2fd82355ee15e9bf55c",
         "title": "受贿数额特别巨大，水利部原党组成员、副部长田学斌被提起公诉",
-        "summary": "水利部原党组成员、副部长田学斌受贿数额特别巨大，被依法提起公诉。",
+        "summary": "水利部原副部长田学斌受贿数额特别巨大被提起公诉。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34650757",
-        "publishedAt": "2026-12-08T05:00:18Z"
+        "publishedAt": "2026-12-08T18:16:46Z"
       },
       {
-        "id": "ce4fed5ef00b0e47a429",
-        "title": "多家车企智驾要收费了",
-        "summary": "多家车企智能驾驶功能开始收费，行业商业模式调整引发关注。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E8%BD%A6%E4%BC%81%E6%99%BA%E9%A9%BE%E8%A6%81%E6%94%B6%E8%B4%B9%E4%BA%86",
-        "publishedAt": "2026-12-08T05:00:18Z"
+        "id": "ef7d3ad9344a9b1175ac",
+        "title": "工信部：要加快建设全球领先的信息基础设施体系 推进卫星互联网与地面网络等深度融合",
+        "summary": "工信部提出加快建设全球领先信息基础设施，推进卫星互联网融合。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2556422",
+        "publishedAt": "2026-12-08T18:16:46Z"
+      },
+      {
+        "id": "2eb8bcec17f17283bf4f",
+        "title": "字节跳动组织架构调整：CEO梁汝波兼任大模型部门负责人，整合抖音TikTok头条番茄红果等信息平台业务的算法、研发与产品战略团队",
+        "summary": "字节跳动调整架构，CEO梁汝波兼任大模型部门负责人。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2556542",
+        "publishedAt": "2026-12-08T18:16:46Z"
+      },
+      {
+        "id": "3336ec8cac5761ed2f2a",
+        "title": "华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名",
+        "summary": "华尔街投行唱多中国AI股，预计资本支出猛增并点名六只半导体股。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2556211",
+        "publishedAt": "2026-12-08T18:16:46Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，美政府停摆风险逼近，特朗普威胁削减对乌援助；以色列艾森科特组阁进入议会七日倒计时；英国拟2027年起实施16岁以下社媒禁令；澳储行维持利率不变。",
+    "overview": "国际新闻关注德国极右翼首夺州政权、美国政治与司法动向、俄乌局势及全球科技安全议题。",
     "items": [
+      {
+        "id": "ffe8e69968c98957fb47",
+        "title": "Far-right politician elected as German state premier for first time since 1945",
+        "summary": "德国选择党候选人当选萨安州州长，系二战后极右翼首次掌权州政府。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+        "publishedAt": "2026-12-08T07:45:55Z"
+      },
+      {
+        "id": "b9923311c4768b41e815",
+        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+        "summary": "奥卡西奥-科尔特斯宣布竞选2028年美国参议员。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-08T07:59:24Z"
+      },
       {
         "id": "fdaf59e1be746cbe43ae",
         "title": "Trump threatens Ukraine aid cuts if US government shuts down",
-        "summary": "特朗普威胁称若美国政府停摆将削减对乌援助，两党支出谈判逼近周五期限。",
+        "summary": "特朗普威胁若政府停摆将削减对乌援助，两党支出谈判逼近期限。",
         "source": "DW Top Stories",
         "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-top-1022-rdf",
         "publishedAt": "2026-12-07T20:53:00Z"
       },
       {
-        "id": "d302f824e84654d4ecbd",
-        "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-        "summary": "艾森科特宣布已组建政府，以色列议会须在七天内投票批准，内塔尼亚胡或下台。",
+        "id": "850245564d59d6ffecf2",
+        "title": "Supreme court justices appear split over Trump-backed push for voters to prove citizenship – live",
+        "summary": "美最高法院就选民登记须证明公民身份展开辩论，大法官立场分裂。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+        "publishedAt": "2026-12-08T09:54:20Z"
+      },
+      {
+        "id": "182b3b6d492bcc6a5eca",
+        "title": "World on borrowed time with AI safety, Microsoft warns",
+        "summary": "微软警告全球AI安全治理滞后，不应等到灾难性事件才行动。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-07T05:10:26Z"
+        "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-08T09:47:05Z"
+      },
+      {
+        "id": "f9bab84bb0850dca9e9d",
+        "title": "France’s Macron announces major nuclear energy expansion",
+        "summary": "法国总统马克龙宣布大规模核能扩张计划，拟新建最多20座反应堆。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+        "publishedAt": "2026-12-08T08:08:45Z"
+      },
+      {
+        "id": "3b63cdd1454bc33462ff",
+        "title": "China and Russia pledge closer security ties at Beijing talks",
+        "summary": "中俄在北京会谈承诺加强安全合作，共同反对日本军事扩张。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+        "publishedAt": "2026-12-08T09:06:10Z"
       },
       {
         "id": "af8981d23d0a6bccde42",
         "title": "UK to enforce under-16 social media ban from May 2027",
-        "summary": "英国宣布自2027年5月起实施16岁以下社交媒体禁令，违规平台最高罚全球营收10%。",
+        "summary": "英国宣布自2027年5月起实施16岁以下社交媒体禁令，违者重罚。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
         "publishedAt": "2026-12-07T19:26:32Z"
-      },
-      {
-        "id": "d5564b111d349b6a22ad",
-        "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
-        "summary": "澳储行年内最后一次会议维持现金利率4.85%不变，避免一年内第六次加息。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-        "publishedAt": "2026-12-07T19:42:16Z"
-      },
-      {
-        "id": "bb2ca4e3ecc3a0598cb1",
-        "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-        "summary": "开发者发布轻量级Postgres图形界面工具Postbird，支持Mac、Linux和Windows。",
-        "source": "Hacker News",
-        "url": "https://postbirdapp.com/",
-        "publishedAt": "2026-12-07T17:55:52Z"
-      },
-      {
-        "id": "d3703874208063a7f299",
-        "title": "Reports of up to 100 killed in southern Somalia",
-        "summary": "索马里南部政府军与被罢黜州领导人冲突加剧，据报道多达百人死亡。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
-        "publishedAt": "2026-12-07T18:14:29Z"
-      },
-      {
-        "id": "cadee032e2662a0545f9",
-        "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-        "summary": "胡塞武装袭击沙特利雅得地标建筑及红海岛电厂，称也门遭空袭致九人死亡。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-        "publishedAt": "2026-12-07T18:59:17Z"
-      },
-      {
-        "id": "233df19cb7796ccc212a",
-        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-        "summary": "英伟达股价续跌，公司称黄仁勋相关事件致财务报告内部控制存在重大缺陷。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-07T13:16:30Z"
       }
     ]
   }
