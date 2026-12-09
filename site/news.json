@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-09",
-  "generatedAt": "2026-12-08T18:16:46Z",
+  "generatedAt": "2026-12-09T03:47:07Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦中央经济部署与民生治理，涉及服务业促就业、外贸数据创新高、金融监管与AI产业动态。",
+    "overview": "国内关注点集中在民生监管、宏观经济数据、科技产业动态与公共安全事件。多部门调查顺丰货到付款乱象、国家电网招聘泄题调查、人民日报厘清房市认识等议题影响面广；11月CPI与PPI数据、智驾险落地、字节组织调整等体现产业与政策动向。",
     "items": [
       {
-        "id": "5e09320c4e9fa3a1b60b",
-        "title": "我国部署服务业发展促就业行动",
-        "summary": "国务院部署服务业发展促就业行动，着力扩大就业容量。",
+        "id": "210ffa5b6154faa14312",
+        "title": "多部门介入调查顺丰货到付款乱象",
+        "summary": "多部门介入调查顺丰货到付款乱象，事关消费者权益与快递行业规范，监管动向受关注。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7716827027127205938/",
-        "publishedAt": "2026-12-08T18:16:46Z"
+        "url": "https://www.toutiao.com/trending/7716033886627201060/",
+        "publishedAt": "2026-12-09T03:47:07Z"
       },
       {
-        "id": "50f28e8266d1be727221",
-        "title": "中国11月出口同比增30.2%，进口同比增41.8%，创逾五年新高，前11个月集成电路出口实现倍增",
-        "summary": "11月出口同比增30.2%、进口增41.8%，均创逾五年新高。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787563",
-        "publishedAt": "2026-12-08T18:16:46Z"
+        "id": "08739a420012461b7b22",
+        "title": "人民日报：厘清房市三大错误认识",
+        "summary": "人民日报发文厘清房市三大错误认识，释放房地产政策与舆论引导信号。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%8E%98%E6%B8%85%E6%88%BF%E5%B8%82%E4%B8%89%E5%A4%A7%E9%94%99%E8%AF%AF%E8%AE%A4%E8%AF%86",
+        "publishedAt": "2026-12-09T03:47:07Z"
       },
       {
-        "id": "7cfc8f4c7c99243b8ffe",
-        "title": "政治局会议定调2027楼市",
-        "summary": "政治局会议定调2027年楼市政策方向。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7716742130651106835/",
-        "publishedAt": "2026-12-08T18:16:46Z"
-      },
-      {
-        "id": "90f28bc1ff4fd5cf4f7f",
-        "title": "珠海原市长被开除党籍：使用假身份证",
-        "summary": "珠海原市长因使用假身份证等严重违纪被开除党籍。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7716858061230460457/",
-        "publishedAt": "2026-12-08T18:16:46Z"
-      },
-      {
-        "id": "e2fd82355ee15e9bf55c",
-        "title": "受贿数额特别巨大，水利部原党组成员、副部长田学斌被提起公诉",
-        "summary": "水利部原副部长田学斌受贿数额特别巨大被提起公诉。",
+        "id": "d40071d9c5118d5ed2b3",
+        "title": "国家电网招聘笔试被指涉嫌泄题？公司总部纪委：相关部门已介入调查",
+        "summary": "国家电网招聘笔试被指涉嫌泄题，公司总部纪委称相关部门已介入调查。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34650757",
-        "publishedAt": "2026-12-08T18:16:46Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34654865",
+        "publishedAt": "2026-12-09T03:47:07Z"
       },
       {
-        "id": "ef7d3ad9344a9b1175ac",
-        "title": "工信部：要加快建设全球领先的信息基础设施体系 推进卫星互联网与地面网络等深度融合",
-        "summary": "工信部提出加快建设全球领先信息基础设施，推进卫星互联网融合。",
+        "id": "43aa9b1f8fd820208af1",
+        "title": "国家统计局：11月份CPI同比上涨0.6% PPI同比上涨5.3%",
+        "summary": "国家统计局：11月CPI同比上涨0.6%，PPI同比上涨5.3%，通胀数据反映经济走势。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2556422",
-        "publishedAt": "2026-12-08T18:16:46Z"
+        "url": "https://www.cls.cn/detail/2556833",
+        "publishedAt": "2026-12-09T03:47:07Z"
+      },
+      {
+        "id": "0c41d67f1bfcd76ea1bd",
+        "title": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
+        "summary": "国内首个智驾险落地，首批覆盖八家车企，智能驾驶责任与保险机制迈出关键一步。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2556804",
+        "publishedAt": "2026-12-09T03:47:07Z"
       },
       {
         "id": "2eb8bcec17f17283bf4f",
         "title": "字节跳动组织架构调整：CEO梁汝波兼任大模型部门负责人，整合抖音TikTok头条番茄红果等信息平台业务的算法、研发与产品战略团队",
-        "summary": "字节跳动调整架构，CEO梁汝波兼任大模型部门负责人。",
+        "summary": "字节跳动组织调整：CEO梁汝波兼任大模型部门负责人，整合多平台算法与产品团队。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2556542",
-        "publishedAt": "2026-12-08T18:16:46Z"
+        "publishedAt": "2026-12-09T03:47:07Z"
       },
       {
-        "id": "3336ec8cac5761ed2f2a",
-        "title": "华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名",
-        "summary": "华尔街投行唱多中国AI股，预计资本支出猛增并点名六只半导体股。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2556211",
-        "publishedAt": "2026-12-08T18:16:46Z"
+        "id": "205af26ea3ddb81f24ee",
+        "title": "A股三大股指集体涨超1%，物理AI掀涨停潮，海光信息午后一度涨9%，恒科指涨超1%，算力硬件反弹",
+        "summary": "A股三大股指集体涨超1%，物理AI掀涨停潮，算力硬件反弹，市场情绪回暖。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787558",
+        "publishedAt": "2026-12-09T03:47:07Z"
+      },
+      {
+        "id": "e7427f6cb737073e4a37",
+        "title": "国台办：决不允许把台湾变成“地狱”",
+        "summary": "国台办表态决不允许把台湾变成“地狱”，就两岸议题重申立场。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%EF%BC%9A%E5%86%B3%E4%B8%8D%E5%85%81%E8%AE%B8%E6%8A%8A%E5%8F%B0%E6%B9%BE%E5%8F%98%E6%88%90%E2%80%9C%E5%9C%B0%E7%8B%B1%E2%80%9D",
+        "publishedAt": "2026-12-09T03:47:07Z"
       }
     ]
   },
   "global": {
-    "overview": "国际新闻关注德国极右翼首夺州政权、美国政治与司法动向、俄乌局势及全球科技安全议题。",
+    "overview": "国际新闻聚焦地缘冲突与安全议题：胡塞袭击沙特利雅得地标、美国对伊朗新制裁、特朗普威胁削减对乌援助并撤军、德国极右翼首次执政州级政府、美最高法院审理选民公民身份要求等，均具跨来源确认与较高公共价值。",
     "items": [
       {
-        "id": "ffe8e69968c98957fb47",
-        "title": "Far-right politician elected as German state premier for first time since 1945",
-        "summary": "德国选择党候选人当选萨安州州长，系二战后极右翼首次掌权州政府。",
+        "id": "322051ea940d4e05e7f1",
+        "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+        "summary": "胡塞武装袭击沙特利雅得地标王国塔，致13人受伤，系一周内第三起针对摩天楼袭击。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-        "publishedAt": "2026-12-08T07:45:55Z"
+        "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+        "publishedAt": "2026-12-08T19:08:29Z"
       },
       {
-        "id": "b9923311c4768b41e815",
-        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-        "summary": "奥卡西奥-科尔特斯宣布竞选2028年美国参议员。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-08T07:59:24Z"
+        "id": "1987a998c2a5c2f49843",
+        "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+        "summary": "胡塞导弹袭击利雅得王国塔致13伤，胡塞称其为“合法目标”并警告疏散。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+        "publishedAt": "2026-12-08T18:02:32Z"
+      },
+      {
+        "id": "a66c981265fedf97bb40",
+        "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+        "summary": "美财长贝森特宣布对伊朗新制裁，针对航运公司、个人及两艘油轮，属“经济放逐”行动。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+        "publishedAt": "2026-12-08T18:02:52Z"
       },
       {
         "id": "fdaf59e1be746cbe43ae",
         "title": "Trump threatens Ukraine aid cuts if US government shuts down",
-        "summary": "特朗普威胁若政府停摆将削减对乌援助，两党支出谈判逼近期限。",
+        "summary": "特朗普威胁若美国政府停摆将削减对乌援助，两党支出谈判逼近期限。",
         "source": "DW Top Stories",
         "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-top-1022-rdf",
         "publishedAt": "2026-12-07T20:53:00Z"
       },
       {
-        "id": "850245564d59d6ffecf2",
-        "title": "Supreme court justices appear split over Trump-backed push for voters to prove citizenship – live",
-        "summary": "美最高法院就选民登记须证明公民身份展开辩论，大法官立场分裂。",
+        "id": "ffe8e69968c98957fb47",
+        "title": "Far-right politician elected as German state premier for first time since 1945",
+        "summary": "德国选择党候选人当选萨安州州长，系二战后极右翼首次掌权州政府，总理称“深刻转折点”。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-        "publishedAt": "2026-12-08T09:54:20Z"
+        "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+        "publishedAt": "2026-12-08T07:45:55Z"
       },
       {
-        "id": "182b3b6d492bcc6a5eca",
-        "title": "World on borrowed time with AI safety, Microsoft warns",
-        "summary": "微软警告全球AI安全治理滞后，不应等到灾难性事件才行动。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-08T09:47:05Z"
-      },
-      {
-        "id": "f9bab84bb0850dca9e9d",
-        "title": "France’s Macron announces major nuclear energy expansion",
-        "summary": "法国总统马克龙宣布大规模核能扩张计划，拟新建最多20座反应堆。",
+        "id": "842936a4560b24651cea",
+        "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+        "summary": "美最高法院审理亚利桑那州选民须证明公民身份要求，大法官立场分裂，或影响选举权。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
-        "publishedAt": "2026-12-08T08:08:45Z"
+        "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+        "publishedAt": "2026-12-08T18:08:01Z"
       },
       {
-        "id": "3b63cdd1454bc33462ff",
-        "title": "China and Russia pledge closer security ties at Beijing talks",
-        "summary": "中俄在北京会谈承诺加强安全合作，共同反对日本军事扩张。",
+        "id": "387cbb5e806a7a373516",
+        "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+        "summary": "微软高管警告AI正“滑出控制”，呼吁更 bold 的监管与全面联邦立法。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
-        "publishedAt": "2026-12-08T09:06:10Z"
+        "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+        "publishedAt": "2026-12-08T19:01:04Z"
       },
       {
-        "id": "af8981d23d0a6bccde42",
-        "title": "UK to enforce under-16 social media ban from May 2027",
-        "summary": "英国宣布自2027年5月起实施16岁以下社交媒体禁令，违者重罚。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
-        "publishedAt": "2026-12-07T19:26:32Z"
+        "id": "112d49cf1024e4da749f",
+        "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+        "summary": "Anthropic禁止使用Claude研究破解加密系统，引发政府对安全突破的担忧。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+        "publishedAt": "2026-12-08T14:37:46Z"
       }
     ]
   }
