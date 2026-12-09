@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T03:47:07Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T17:54:27Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内关注点集中在民生监管、宏观经济数据、科技产业动态与公共安全事件。多部门调查顺丰货到付款乱象、国家电网招聘泄题调查、人民日报厘清房市认识等议题影响面广；11月CPI与PPI数据、智驾险落地、字节组织调整等体现产业与政策动向。",
+    "overview": "国内候选聚焦反腐、资本市场与宏观数据；梁杰财案同一事件多源重复需去重，娱乐体育生活类已排除。",
     "items": [
       {
-        "id": "210ffa5b6154faa14312",
-        "title": "多部门介入调查顺丰货到付款乱象",
-        "summary": "多部门介入调查顺丰货到付款乱象，事关消费者权益与快递行业规范，监管动向受关注。",
+        "id": "a813c6669e5446a2afa4",
+        "title": "“22亿巨贪”杨有林被执行死刑",
+        "summary": "涉案超22亿元的杨有林被执行死刑，舆论关注对巨贪适用极刑、震慑腐败。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7716033886627201060/",
-        "publishedAt": "2026-12-09T03:47:07Z"
+        "url": "https://www.toutiao.com/trending/7717225967739011110/",
+        "publishedAt": "2026-12-09T17:54:27Z"
       },
       {
-        "id": "08739a420012461b7b22",
-        "title": "人民日报：厘清房市三大错误认识",
-        "summary": "人民日报发文厘清房市三大错误认识，释放房地产政策与舆论引导信号。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%8E%98%E6%B8%85%E6%88%BF%E5%B8%82%E4%B8%89%E5%A4%A7%E9%94%99%E8%AF%AF%E8%AE%A4%E8%AF%86",
-        "publishedAt": "2026-12-09T03:47:07Z"
-      },
-      {
-        "id": "d40071d9c5118d5ed2b3",
-        "title": "国家电网招聘笔试被指涉嫌泄题？公司总部纪委：相关部门已介入调查",
-        "summary": "国家电网招聘笔试被指涉嫌泄题，公司总部纪委称相关部门已介入调查。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34654865",
-        "publishedAt": "2026-12-09T03:47:07Z"
-      },
-      {
-        "id": "43aa9b1f8fd820208af1",
-        "title": "国家统计局：11月份CPI同比上涨0.6% PPI同比上涨5.3%",
-        "summary": "国家统计局：11月CPI同比上涨0.6%，PPI同比上涨5.3%，通胀数据反映经济走势。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2556833",
-        "publishedAt": "2026-12-09T03:47:07Z"
-      },
-      {
-        "id": "0c41d67f1bfcd76ea1bd",
-        "title": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
-        "summary": "国内首个智驾险落地，首批覆盖八家车企，智能驾驶责任与保险机制迈出关键一步。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2556804",
-        "publishedAt": "2026-12-09T03:47:07Z"
-      },
-      {
-        "id": "2eb8bcec17f17283bf4f",
-        "title": "字节跳动组织架构调整：CEO梁汝波兼任大模型部门负责人，整合抖音TikTok头条番茄红果等信息平台业务的算法、研发与产品战略团队",
-        "summary": "字节跳动组织调整：CEO梁汝波兼任大模型部门负责人，整合多平台算法与产品团队。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2556542",
-        "publishedAt": "2026-12-09T03:47:07Z"
-      },
-      {
-        "id": "205af26ea3ddb81f24ee",
-        "title": "A股三大股指集体涨超1%，物理AI掀涨停潮，海光信息午后一度涨9%，恒科指涨超1%，算力硬件反弹",
-        "summary": "A股三大股指集体涨超1%，物理AI掀涨停潮，算力硬件反弹，市场情绪回暖。",
+        "id": "6bfa2d18f0ddd3ca47d8",
+        "title": "中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%",
+        "summary": "11月CPI同比增长0.6%，PPI增长5.3%，数据存储设备价格同比涨40.3%。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787558",
-        "publishedAt": "2026-12-09T03:47:07Z"
+        "url": "https://wallstreetcn.com/articles/3787661",
+        "publishedAt": "2026-12-09T17:54:27Z"
       },
       {
-        "id": "e7427f6cb737073e4a37",
-        "title": "国台办：决不允许把台湾变成“地狱”",
-        "summary": "国台办表态决不允许把台湾变成“地狱”，就两岸议题重申立场。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%EF%BC%9A%E5%86%B3%E4%B8%8D%E5%85%81%E8%AE%B8%E6%8A%8A%E5%8F%B0%E6%B9%BE%E5%8F%98%E6%88%90%E2%80%9C%E5%9C%B0%E7%8B%B1%E2%80%9D",
-        "publishedAt": "2026-12-09T03:47:07Z"
+        "id": "5e5d3c6f1cadf9f8ee8f",
+        "title": "上交所召开市场专家座谈会",
+        "summary": "上交所召开市场专家座谈会，就市场运行与制度建设听取意见。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2557633",
+        "publishedAt": "2026-12-09T17:54:27Z"
+      },
+      {
+        "id": "7fbf3098d9b6b56d80db",
+        "title": "人民日报：读懂房地产政策信号，走出三个认识误区",
+        "summary": "人民日报解读房地产政策信号，提出应走出三个认识误区。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787672",
+        "publishedAt": "2026-12-09T17:54:27Z"
+      },
+      {
+        "id": "21510eee8a7e8caefa75",
+        "title": "央媒曝光阳谷县10多万人被延误供暖20多天，山东成立联合调查组",
+        "summary": "央媒曝光山东阳谷十余万人供暖延误20多天，山东成立联合调查组。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34659038",
+        "publishedAt": "2026-12-09T17:54:27Z"
+      },
+      {
+        "id": "fd58c0963792743a1504",
+        "title": "中纪委连打三“虎”",
+        "summary": "中纪委连打三“虎”，释放持续高压反腐信号。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7717241906559991851/",
+        "publishedAt": "2026-12-09T17:54:27Z"
+      },
+      {
+        "id": "9683652071427430a481",
+        "title": "美国会借法案夹带涉华内容，外交部：坚决反对",
+        "summary": "外交部就美国会法案夹带涉华内容表态，表示坚决反对。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yiTYxeeJSE",
+        "publishedAt": "2026-12-09T17:54:27Z"
+      },
+      {
+        "id": "d547bc6f519022c7b38b",
+        "title": "外交部：美方情报机构窃取别国商业机密，扰乱全球经贸秩序",
+        "summary": "外交部指美方情报机构窃取别国商业机密，扰乱全球经贸秩序。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yiSQJHycS1",
+        "publishedAt": "2026-12-09T17:54:27Z"
       }
     ]
   },
   "global": {
-    "overview": "国际新闻聚焦地缘冲突与安全议题：胡塞袭击沙特利雅得地标、美国对伊朗新制裁、特朗普威胁削减对乌援助并撤军、德国极右翼首次执政州级政府、美最高法院审理选民公民身份要求等，均具跨来源确认与较高公共价值。",
+    "overview": "全球候选以美联储加息、德国极右翼州长、中东冲突及AI监管为主，体育娱乐类已剔除。",
     "items": [
       {
-        "id": "322051ea940d4e05e7f1",
-        "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
-        "summary": "胡塞武装袭击沙特利雅得地标王国塔，致13人受伤，系一周内第三起针对摩天楼袭击。",
+        "id": "62d1c59478953c931d9b",
+        "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+        "summary": "美联储预计加息，特朗普公开施压要求降息，其助手曾致函联储官员。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-        "publishedAt": "2026-12-08T19:08:29Z"
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+        "publishedAt": "2026-12-09T09:41:00Z"
       },
       {
-        "id": "1987a998c2a5c2f49843",
-        "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-        "summary": "胡塞导弹袭击利雅得王国塔致13伤，胡塞称其为“合法目标”并警告疏散。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-        "publishedAt": "2026-12-08T18:02:32Z"
-      },
-      {
-        "id": "a66c981265fedf97bb40",
-        "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-        "summary": "美财长贝森特宣布对伊朗新制裁，针对航运公司、个人及两艘油轮，属“经济放逐”行动。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-        "publishedAt": "2026-12-08T18:02:52Z"
-      },
-      {
-        "id": "fdaf59e1be746cbe43ae",
-        "title": "Trump threatens Ukraine aid cuts if US government shuts down",
-        "summary": "特朗普威胁若美国政府停摆将削减对乌援助，两党支出谈判逼近期限。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-07T20:53:00Z"
+        "id": "8a4bffed4ab6351228d3",
+        "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+        "summary": "伦敦东部大型数据中心将由与特朗普关联的加密公司融资，投资预计147亿英镑。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+        "publishedAt": "2026-12-09T06:32:40Z"
       },
       {
         "id": "ffe8e69968c98957fb47",
         "title": "Far-right politician elected as German state premier for first time since 1945",
-        "summary": "德国选择党候选人当选萨安州州长，系二战后极右翼首次掌权州政府，总理称“深刻转折点”。",
+        "summary": "德国选择党候选人当选萨安州州长，为二战后极右翼首次执掌州政府。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
         "publishedAt": "2026-12-08T07:45:55Z"
       },
       {
-        "id": "842936a4560b24651cea",
-        "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
-        "summary": "美最高法院审理亚利桑那州选民须证明公民身份要求，大法官立场分裂，或影响选举权。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
-        "publishedAt": "2026-12-08T18:08:01Z"
-      },
-      {
-        "id": "387cbb5e806a7a373516",
-        "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-        "summary": "微软高管警告AI正“滑出控制”，呼吁更 bold 的监管与全面联邦立法。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-        "publishedAt": "2026-12-08T19:01:04Z"
-      },
-      {
-        "id": "112d49cf1024e4da749f",
-        "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-        "summary": "Anthropic禁止使用Claude研究破解加密系统，引发政府对安全突破的担忧。",
+        "id": "322051ea940d4e05e7f1",
+        "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+        "summary": "胡塞武装袭击利雅得王国塔致13人受伤，为一周内第三起针对摩天楼袭击。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-        "publishedAt": "2026-12-08T14:37:46Z"
+        "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+        "publishedAt": "2026-12-08T19:08:29Z"
+      },
+      {
+        "id": "6cd6c7a1f450a684ea39",
+        "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+        "summary": "沙特主导联盟与也门政府军在利雅得遇袭后攻击胡塞武装，空袭萨那等地。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+        "publishedAt": "2026-12-09T09:40:01Z"
+      },
+      {
+        "id": "56e26d300f4f0990967d",
+        "title": "UN rights chief renews call for tighter AI regulation",
+        "summary": "联合国人权高专再次呼吁加强对人工智能使用的监管。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
+        "publishedAt": "2026-12-09T08:59:44Z"
+      },
+      {
+        "id": "cf15a71248bfe8c1862c",
+        "title": "Meta loses appeal against EU's ban on targeted advertising",
+        "summary": "欧盟第二高法院驳回Meta上诉，维持对其定向广告限制的禁令。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/meta-loses-appeal-against-eu-s-ban-on-targeted-advertising/a-80179087?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-09T03:48:00Z"
+      },
+      {
+        "id": "bb454ee6c6e156b02287",
+        "title": "India boasts growth in 2026 report card, but who benefits?",
+        "summary": "印度发布2026年终经济报告强调增长，批评者称红利未惠及多数家庭。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-09T04:57:00Z"
       }
     ]
   }
