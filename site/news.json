@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-10",
-  "generatedAt": "2026-12-09T17:54:27Z",
+  "generatedAt": "2026-12-10T07:36:40Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内候选聚焦反腐、资本市场与宏观数据；梁杰财案同一事件多源重复需去重，娱乐体育生活类已排除。",
+    "overview": "国内焦点集中在美联储加息与梁杰财案双重议题，外贸韧性、反腐与AI产业动态亦受关注。",
     "items": [
       {
-        "id": "a813c6669e5446a2afa4",
-        "title": "“22亿巨贪”杨有林被执行死刑",
-        "summary": "涉案超22亿元的杨有林被执行死刑，舆论关注对巨贪适用极刑、震慑腐败。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7717225967739011110/",
-        "publishedAt": "2026-12-09T17:54:27Z"
-      },
-      {
-        "id": "6bfa2d18f0ddd3ca47d8",
-        "title": "中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%",
-        "summary": "11月CPI同比增长0.6%，PPI增长5.3%，数据存储设备价格同比涨40.3%。",
+        "id": "e6d4c79eff15b8c959a4",
+        "title": "美联储如期年内第二次加息25基点，暗示明年再加两三次，点阵图急剧转鹰",
+        "summary": "美联储年内第二次加息25基点，点阵图转鹰暗示明年或再加两三次。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787661",
-        "publishedAt": "2026-12-09T17:54:27Z"
+        "url": "https://wallstreetcn.com/articles/3787728",
+        "publishedAt": "2026-12-10T07:36:40Z"
       },
       {
-        "id": "5e5d3c6f1cadf9f8ee8f",
-        "title": "上交所召开市场专家座谈会",
-        "summary": "上交所召开市场专家座谈会，就市场运行与制度建设听取意见。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2557633",
-        "publishedAt": "2026-12-09T17:54:27Z"
-      },
-      {
-        "id": "7fbf3098d9b6b56d80db",
-        "title": "人民日报：读懂房地产政策信号，走出三个认识误区",
-        "summary": "人民日报解读房地产政策信号，提出应走出三个认识误区。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787672",
-        "publishedAt": "2026-12-09T17:54:27Z"
-      },
-      {
-        "id": "21510eee8a7e8caefa75",
-        "title": "央媒曝光阳谷县10多万人被延误供暖20多天，山东成立联合调查组",
-        "summary": "央媒曝光山东阳谷十余万人供暖延误20多天，山东成立联合调查组。",
+        "id": "526409a681848a093259",
+        "title": "马上评｜对巨贪适用死刑，击碎腐败侥幸",
+        "summary": "澎湃评对巨贪适用死刑，称击碎腐败侥幸心理。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34659038",
-        "publishedAt": "2026-12-09T17:54:27Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34661542",
+        "publishedAt": "2026-12-10T07:36:40Z"
       },
       {
-        "id": "fd58c0963792743a1504",
-        "title": "中纪委连打三“虎”",
-        "summary": "中纪委连打三“虎”，释放持续高压反腐信号。",
+        "id": "e4111d7a1afb85e45e9a",
+        "title": "梁杰财之死引发三重追问：地铁暴力、少年司法与亚裔安全",
+        "summary": "梁杰财之死引发三重追问：地铁暴力、少年司法与亚裔安全。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34660515",
+        "publishedAt": "2026-12-10T07:36:40Z"
+      },
+      {
+        "id": "732a61b4f1d968df3375",
+        "title": "前11月外贸数据韧性足亮点多潜力大",
+        "summary": "前11月外贸数据韧性足亮点多，潜力持续显现。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7717241906559991851/",
-        "publishedAt": "2026-12-09T17:54:27Z"
+        "url": "https://www.toutiao.com/trending/7717078200647843883/",
+        "publishedAt": "2026-12-10T07:36:40Z"
       },
       {
-        "id": "9683652071427430a481",
-        "title": "美国会借法案夹带涉华内容，外交部：坚决反对",
-        "summary": "外交部就美国会法案夹带涉华内容表态，表示坚决反对。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yiTYxeeJSE",
-        "publishedAt": "2026-12-09T17:54:27Z"
+        "id": "d48e3a86b0fd6dc9ec78",
+        "title": "英伟达压线提交季报：未重述报表，未将Megaspeed列入关联方，面临大额出口罚单",
+        "summary": "英伟达压线提交季报未重述报表，面临大额出口罚单。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787737",
+        "publishedAt": "2026-12-10T07:36:40Z"
       },
       {
-        "id": "d547bc6f519022c7b38b",
-        "title": "外交部：美方情报机构窃取别国商业机密，扰乱全球经贸秩序",
-        "summary": "外交部指美方情报机构窃取别国商业机密，扰乱全球经贸秩序。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yiSQJHycS1",
-        "publishedAt": "2026-12-09T17:54:27Z"
+        "id": "272aeb7c7d9f2a6463d5",
+        "title": "上交所召开市场专家座谈会：对A股市场前景充满信心",
+        "summary": "上交所召开市场专家座谈会，称对A股前景充满信心。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34662517",
+        "publishedAt": "2026-12-10T07:36:40Z"
+      },
+      {
+        "id": "968273e2389b0c0fee9e",
+        "title": "外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界，对此严重关切",
+        "summary": "外交部就CIA助美AI企业对华优势表态，称严重关切。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34660328",
+        "publishedAt": "2026-12-10T07:36:40Z"
+      },
+      {
+        "id": "0e854b27afce28440270",
+        "title": "SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成",
+        "summary": "机构大幅下调2028年AI算力需求预测，Meta资本开支或削减四成。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787681",
+        "publishedAt": "2026-12-10T07:36:40Z"
       }
     ]
   },
   "global": {
-    "overview": "全球候选以美联储加息、德国极右翼州长、中东冲突及AI监管为主，体育娱乐类已剔除。",
+    "overview": "全球关注欧洲极右翼崛起、中东冲突升级、澳洲网络安全危机及AI监管与劳动争议。",
     "items": [
-      {
-        "id": "62d1c59478953c931d9b",
-        "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-        "summary": "美联储预计加息，特朗普公开施压要求降息，其助手曾致函联储官员。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-        "publishedAt": "2026-12-09T09:41:00Z"
-      },
-      {
-        "id": "8a4bffed4ab6351228d3",
-        "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
-        "summary": "伦敦东部大型数据中心将由与特朗普关联的加密公司融资，投资预计147亿英镑。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
-        "publishedAt": "2026-12-09T06:32:40Z"
-      },
       {
         "id": "ffe8e69968c98957fb47",
         "title": "Far-right politician elected as German state premier for first time since 1945",
-        "summary": "德国选择党候选人当选萨安州州长，为二战后极右翼首次执掌州政府。",
+        "summary": "德国选择党候选人当选萨安州州长，二战后极右翼首次执掌州政府。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
         "publishedAt": "2026-12-08T07:45:55Z"
       },
       {
-        "id": "322051ea940d4e05e7f1",
-        "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
-        "summary": "胡塞武装袭击利雅得王国塔致13人受伤，为一周内第三起针对摩天楼袭击。",
+        "id": "37edd41fb4bee0a3b8ef",
+        "title": "Storms claim more victims as they batter Gaza’s displaced population",
+        "summary": "风暴袭击加沙流离失所者，至少15人死亡。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+        "publishedAt": "2026-12-09T23:25:54Z"
+      },
+      {
+        "id": "1898c67ba869159f967a",
+        "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+        "summary": "强风暴袭击巴拉圭首都亚松森，至少12人死亡、大部断电。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+        "publishedAt": "2026-12-09T23:06:52Z"
+      },
+      {
+        "id": "1259d23ec554c2e5eb6e",
+        "title": "At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat",
+        "summary": "澳洲至少14家企业遭网络攻击，Woolworths面临集体诉讼。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-        "publishedAt": "2026-12-08T19:08:29Z"
+        "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+        "publishedAt": "2026-12-09T21:49:13Z"
+      },
+      {
+        "id": "b1f8e9a44782d8ff66a2",
+        "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+        "summary": "美议员提出草案，或限制开放权重AI模型发布。",
+        "source": "Hacker News",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "publishedAt": "2026-12-09T20:24:35Z"
+      },
+      {
+        "id": "cd15334330a710d550ab",
+        "title": "Trump lashes out at Fed after US interest rate hike",
+        "summary": "美联储加息后特朗普猛烈抨击，称其过度反应扼杀经济。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-09T16:39:00Z"
       },
       {
         "id": "6cd6c7a1f450a684ea39",
         "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-        "summary": "沙特主导联盟与也门政府军在利雅得遇袭后攻击胡塞武装，空袭萨那等地。",
+        "summary": "利雅得遇袭后，沙特主导联盟与也门政府军空袭胡塞武装。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
         "publishedAt": "2026-12-09T09:40:01Z"
       },
       {
-        "id": "56e26d300f4f0990967d",
-        "title": "UN rights chief renews call for tighter AI regulation",
-        "summary": "联合国人权高专再次呼吁加强对人工智能使用的监管。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
-        "publishedAt": "2026-12-09T08:59:44Z"
-      },
-      {
-        "id": "cf15a71248bfe8c1862c",
-        "title": "Meta loses appeal against EU's ban on targeted advertising",
-        "summary": "欧盟第二高法院驳回Meta上诉，维持对其定向广告限制的禁令。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/meta-loses-appeal-against-eu-s-ban-on-targeted-advertising/a-80179087?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-09T03:48:00Z"
-      },
-      {
-        "id": "bb454ee6c6e156b02287",
-        "title": "India boasts growth in 2026 report card, but who benefits?",
-        "summary": "印度发布2026年终经济报告强调增长，批评者称红利未惠及多数家庭。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-09T04:57:00Z"
+        "id": "b9aae406c9d386777c34",
+        "title": "Why this super El Niño is raising new questions about our changing climate",
+        "summary": "超级厄尔尼诺引发对气候变化的新疑问。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-09T16:27:23Z"
       }
     ]
   }
