@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T07:36:40Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T01:31:45Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内焦点集中在美联储加息与梁杰财案双重议题，外贸韧性、反腐与AI产业动态亦受关注。",
+    "overview": "中央经济工作会议定调2027年政策，生育与养老金调整同步推进；以色列政局变天、美股重挫及AI债务风险成国际焦点，中国入世25周年受关注。",
     "items": [
       {
-        "id": "e6d4c79eff15b8c959a4",
-        "title": "美联储如期年内第二次加息25基点，暗示明年再加两三次，点阵图急剧转鹰",
-        "summary": "美联储年内第二次加息25基点，点阵图转鹰暗示明年或再加两三次。",
+        "id": "fe3509ceab4fc2de947f",
+        "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+        "summary": "中央经济工作会议在北京举行，习近平发表重要讲话，部署2027年经济工作。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787728",
-        "publishedAt": "2026-12-10T07:36:40Z"
+        "url": "https://wallstreetcn.com/articles/3787795",
+        "publishedAt": "2026-12-11T01:31:45Z"
       },
       {
-        "id": "526409a681848a093259",
-        "title": "马上评｜对巨贪适用死刑，击碎腐败侥幸",
-        "summary": "澎湃评对巨贪适用死刑，称击碎腐败侥幸心理。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34661542",
-        "publishedAt": "2026-12-10T07:36:40Z"
+        "id": "cff4efe2aa4cd50f67bd",
+        "title": "中央定调生育政策",
+        "summary": "中央定调生育政策，相关配套支持措施引发广泛关注。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23",
+        "publishedAt": "2026-12-11T01:31:45Z"
       },
       {
-        "id": "e4111d7a1afb85e45e9a",
-        "title": "梁杰财之死引发三重追问：地铁暴力、少年司法与亚裔安全",
-        "summary": "梁杰财之死引发三重追问：地铁暴力、少年司法与亚裔安全。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34660515",
-        "publishedAt": "2026-12-10T07:36:40Z"
-      },
-      {
-        "id": "732a61b4f1d968df3375",
-        "title": "前11月外贸数据韧性足亮点多潜力大",
-        "summary": "前11月外贸数据韧性足亮点多，潜力持续显现。",
+        "id": "34b5cb6686544d019312",
+        "title": "适当提高退休人员基本养老金",
+        "summary": "中央明确适当提高退休人员基本养老金，保障和改善民生。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7717078200647843883/",
-        "publishedAt": "2026-12-10T07:36:40Z"
+        "url": "https://www.toutiao.com/trending/7716920605758373930/",
+        "publishedAt": "2026-12-11T01:31:45Z"
       },
       {
-        "id": "d48e3a86b0fd6dc9ec78",
-        "title": "英伟达压线提交季报：未重述报表，未将Megaspeed列入关联方，面临大额出口罚单",
-        "summary": "英伟达压线提交季报未重述报表，面临大额出口罚单。",
+        "id": "ad220608d80249cb8072",
+        "title": "以新一届政府通过议会信任投票，埃森科特出任总理",
+        "summary": "以色列新一届政府通过议会信任投票，埃森科特出任总理，内塔尼亚胡下台。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yktqF5hJqA",
+        "publishedAt": "2026-12-11T01:31:45Z"
+      },
+      {
+        "id": "194910047839a6856ee7",
+        "title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
+        "summary": "鹰派美联储叠加算力债务危机，美股指重挫3%，英伟达跌超5%，美元创21个月新高。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787737",
-        "publishedAt": "2026-12-10T07:36:40Z"
+        "url": "https://wallstreetcn.com/articles/3787760",
+        "publishedAt": "2026-12-11T01:31:45Z"
       },
       {
-        "id": "272aeb7c7d9f2a6463d5",
-        "title": "上交所召开市场专家座谈会：对A股市场前景充满信心",
-        "summary": "上交所召开市场专家座谈会，称对A股前景充满信心。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34662517",
-        "publishedAt": "2026-12-10T07:36:40Z"
-      },
-      {
-        "id": "968273e2389b0c0fee9e",
-        "title": "外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界，对此严重关切",
-        "summary": "外交部就CIA助美AI企业对华优势表态，称严重关切。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34660328",
-        "publishedAt": "2026-12-10T07:36:40Z"
-      },
-      {
-        "id": "0e854b27afce28440270",
-        "title": "SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成",
-        "summary": "机构大幅下调2028年AI算力需求预测，Meta资本开支或削减四成。",
+        "id": "3f5f7f4255dfdf078e6a",
+        "title": "美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高",
+        "summary": "美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787681",
-        "publishedAt": "2026-12-10T07:36:40Z"
+        "url": "https://wallstreetcn.com/articles/3787821",
+        "publishedAt": "2026-12-11T01:31:45Z"
+      },
+      {
+        "id": "9b64353edd3be75a4710",
+        "title": "美众院通过禁止所有中国汽车进口的法案，外交部：损害的是美国消费者利益",
+        "summary": "美众院通过禁止所有中国汽车进口法案，外交部称损害美国消费者利益。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34668282",
+        "publishedAt": "2026-12-11T01:31:45Z"
+      },
+      {
+        "id": "0bdcecd981a24497738d",
+        "title": "中国加入世贸组织25年来，经济总量增长11倍多",
+        "summary": "中国加入世贸组织25年来，经济总量增长11倍多，开放合作持续深化。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34668395",
+        "publishedAt": "2026-12-11T01:31:45Z"
       }
     ]
   },
   "global": {
-    "overview": "全球关注欧洲极右翼崛起、中东冲突升级、澳洲网络安全危机及AI监管与劳动争议。",
+    "overview": "以色列新总理埃森科特宣誓就职，内塔尼亚胡下台；澳大利亚遭遇大规模网络攻击，美股因AI支出与加息担忧大跌，法国启动百亿欧元核电计划。",
     "items": [
       {
-        "id": "ffe8e69968c98957fb47",
-        "title": "Far-right politician elected as German state premier for first time since 1945",
-        "summary": "德国选择党候选人当选萨安州州长，二战后极右翼首次执掌州政府。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-        "publishedAt": "2026-12-08T07:45:55Z"
-      },
-      {
-        "id": "37edd41fb4bee0a3b8ef",
-        "title": "Storms claim more victims as they batter Gaza’s displaced population",
-        "summary": "风暴袭击加沙流离失所者，至少15人死亡。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
-        "publishedAt": "2026-12-09T23:25:54Z"
-      },
-      {
-        "id": "1898c67ba869159f967a",
-        "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-        "summary": "强风暴袭击巴拉圭首都亚松森，至少12人死亡、大部断电。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
-        "publishedAt": "2026-12-09T23:06:52Z"
-      },
-      {
-        "id": "1259d23ec554c2e5eb6e",
-        "title": "At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat",
-        "summary": "澳洲至少14家企业遭网络攻击，Woolworths面临集体诉讼。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-        "publishedAt": "2026-12-09T21:49:13Z"
-      },
-      {
-        "id": "b1f8e9a44782d8ff66a2",
-        "title": "US draft law that could restrict publication of open weights AI models [pdf]",
-        "summary": "美议员提出草案，或限制开放权重AI模型发布。",
-        "source": "Hacker News",
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "publishedAt": "2026-12-09T20:24:35Z"
-      },
-      {
-        "id": "cd15334330a710d550ab",
-        "title": "Trump lashes out at Fed after US interest rate hike",
-        "summary": "美联储加息后特朗普猛烈抨击，称其过度反应扼杀经济。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-09T16:39:00Z"
-      },
-      {
-        "id": "6cd6c7a1f450a684ea39",
-        "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-        "summary": "利雅得遇袭后，沙特主导联盟与也门政府军空袭胡塞武装。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
-        "publishedAt": "2026-12-09T09:40:01Z"
-      },
-      {
-        "id": "b9aae406c9d386777c34",
-        "title": "Why this super El Niño is raising new questions about our changing climate",
-        "summary": "超级厄尔尼诺引发对气候变化的新疑问。",
+        "id": "5b272c1b8b4d39306d7a",
+        "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+        "summary": "内塔尼亚胡下台，甘茨·埃森科特赢得议会信任投票出任以色列总理。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-09T16:27:23Z"
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-10T16:11:25Z"
+      },
+      {
+        "id": "57bfafc822edaffcb75d",
+        "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+        "summary": "美法英欧盟乌克兰等多国领导人欢迎埃森科特当选以色列总理。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+        "publishedAt": "2026-12-10T17:12:48Z"
+      },
+      {
+        "id": "62e340f91bdba222ed37",
+        "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+        "summary": "澳大利亚网络攻击危机蔓延至政府，总理将发表全国讲话。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+        "publishedAt": "2026-12-10T17:12:43Z"
+      },
+      {
+        "id": "1edca9dbbe507b9fd75e",
+        "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+        "summary": "澳大利亚总检察长部门遭网络攻击，Woolworths网站仍离线。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+        "publishedAt": "2026-12-10T15:56:09Z"
+      },
+      {
+        "id": "badd7ef4684bb2c60d95",
+        "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+        "summary": "美股因AI过度支出与利率上升担忧大跌，11月通胀率仍达3.7%。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+        "publishedAt": "2026-12-10T14:02:47Z"
+      },
+      {
+        "id": "4345793756e8d7834f48",
+        "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+        "summary": "法国将投入1000亿欧元发展核电，EDF获批建设六座核电站首期工程。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+        "publishedAt": "2026-12-10T10:59:41Z"
+      },
+      {
+        "id": "f01eda52b7a2dd22cf67",
+        "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+        "summary": "乌克兰袭击俄罗斯塔甘罗格市，造成至少14人死亡、9人失踪。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-10T11:23:11Z"
+      },
+      {
+        "id": "17d7af0afcd167f6f72d",
+        "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+        "summary": "加拿大宣布成立首个对外间谍机构，称旨在实现更大战略自主。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+        "publishedAt": "2026-12-10T12:12:34Z"
       }
     ]
   }
