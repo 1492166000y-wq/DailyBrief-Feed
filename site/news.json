@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T01:31:45Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T18:06:33Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "中央经济工作会议定调2027年政策，生育与养老金调整同步推进；以色列政局变天、美股重挫及AI债务风险成国际焦点，中国入世25周年受关注。",
+    "overview": "中央经济工作会议定调明年政策，央行释放宽松信号；湖北原省长被双开引发反腐关注；美股因AI泡沫与美联储鹰派立场重挫，波及全球市场；国内产业领域汽车出口首破千万辆，AI监管与版权争议升温。",
     "items": [
       {
-        "id": "fe3509ceab4fc2de947f",
-        "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
-        "summary": "中央经济工作会议在北京举行，习近平发表重要讲话，部署2027年经济工作。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787795",
-        "publishedAt": "2026-12-11T01:31:45Z"
-      },
-      {
-        "id": "cff4efe2aa4cd50f67bd",
-        "title": "中央定调生育政策",
-        "summary": "中央定调生育政策，相关配套支持措施引发广泛关注。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23",
-        "publishedAt": "2026-12-11T01:31:45Z"
-      },
-      {
-        "id": "34b5cb6686544d019312",
-        "title": "适当提高退休人员基本养老金",
-        "summary": "中央明确适当提高退休人员基本养老金，保障和改善民生。",
+        "id": "d6107b962410a3052435",
+        "title": "“数”读中央经济工作会议",
+        "summary": "中央经济工作会议部署明年经济工作，强调稳中求进、以进促稳。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7716920605758373930/",
-        "publishedAt": "2026-12-11T01:31:45Z"
+        "url": "https://www.toutiao.com/trending/7718023982955597362/",
+        "publishedAt": "2026-12-11T18:06:33Z"
       },
       {
-        "id": "ad220608d80249cb8072",
-        "title": "以新一届政府通过议会信任投票，埃森科特出任总理",
-        "summary": "以色列新一届政府通过议会信任投票，埃森科特出任总理，内塔尼亚胡下台。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yktqF5hJqA",
-        "publishedAt": "2026-12-11T01:31:45Z"
+        "id": "9647191d8d7df450bb8e",
+        "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+        "summary": "央行表示将综合运用降准降息等工具，保持流动性充裕，支持实体经济。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2560095",
+        "publishedAt": "2026-12-11T18:06:33Z"
       },
       {
         "id": "194910047839a6856ee7",
         "title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
-        "summary": "鹰派美联储叠加算力债务危机，美股指重挫3%，英伟达跌超5%，美元创21个月新高。",
+        "summary": "美联储鹰派立场与AI算力债务危机引发美股重挫，纳指跌3%，美元创21个月新高。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3787760",
-        "publishedAt": "2026-12-11T01:31:45Z"
+        "publishedAt": "2026-12-11T18:06:33Z"
       },
       {
-        "id": "3f5f7f4255dfdf078e6a",
-        "title": "美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高",
-        "summary": "美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787821",
-        "publishedAt": "2026-12-11T01:31:45Z"
+        "id": "9c6ddd9c45fb3d2a7a1c",
+        "title": "湖北原省长王晓东被双开",
+        "summary": "湖北原省长王晓东被开除党籍和公职，涉嫌严重违纪违法。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7717991644909764644/",
+        "publishedAt": "2026-12-11T18:06:33Z"
       },
       {
-        "id": "9b64353edd3be75a4710",
-        "title": "美众院通过禁止所有中国汽车进口的法案，外交部：损害的是美国消费者利益",
-        "summary": "美众院通过禁止所有中国汽车进口法案，外交部称损害美国消费者利益。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34668282",
-        "publishedAt": "2026-12-11T01:31:45Z"
+        "id": "f3333b79ce65472136d7",
+        "title": "我国汽车前11月出口首破千万辆",
+        "summary": "我国汽车前11月出口首次突破千万辆，创历史新高，展现外贸韧性。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%89%8D11%E6%9C%88%E5%87%BA%E5%8F%A3%E9%A6%96%E7%A0%B4%E5%8D%83%E4%B8%87%E8%BE%86%23",
+        "publishedAt": "2026-12-11T18:06:33Z"
       },
       {
-        "id": "0bdcecd981a24497738d",
-        "title": "中国加入世贸组织25年来，经济总量增长11倍多",
-        "summary": "中国加入世贸组织25年来，经济总量增长11倍多，开放合作持续深化。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34668395",
-        "publishedAt": "2026-12-11T01:31:45Z"
+        "id": "356bcddf66fc352aeee4",
+        "title": "首部保代规范出台，首次对AI使用划红线，明确五大从业禁止",
+        "summary": "首部保代规范出台，首次对AI使用划红线，明确五大从业禁止行为。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2560067",
+        "publishedAt": "2026-12-11T18:06:33Z"
+      },
+      {
+        "id": "3a0591d23cddf62e1704",
+        "title": "中国证监会出重拳 开出1.1亿元罚单",
+        "summary": "证监会开出1.1亿元罚单，严厉打击证券市场违法违规行为。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%87%8D%E6%8B%B3+%E5%BC%80%E5%87%BA1.1%E4%BA%BF%E5%85%83%E7%BD%9A%E5%8D%95",
+        "publishedAt": "2026-12-11T18:06:33Z"
+      },
+      {
+        "id": "25752bcc998834178c68",
+        "title": "筹款超1129万美元，梁杰财表弟回应“是否成立基金会”",
+        "summary": "梁杰财案筹款超1129万美元，其表弟回应是否成立基金会引发关注。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yljocmQ05A",
+        "publishedAt": "2026-12-11T18:06:33Z"
       }
     ]
   },
   "global": {
-    "overview": "以色列新总理埃森科特宣誓就职，内塔尼亚胡下台；澳大利亚遭遇大规模网络攻击，美股因AI支出与加息担忧大跌，法国启动百亿欧元核电计划。",
+    "overview": "以色列政坛更迭，内塔尼亚胡下台，埃森科特出任总理；俄乌冲突持续，基辅发生汽车炸弹袭击，俄军打击乌公交造成重大伤亡；美国参议院推进短期支出法案以避免政府停摆；欧洲多国政治动荡，德国社民党主席将卸任。",
     "items": [
       {
         "id": "5b272c1b8b4d39306d7a",
         "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-        "summary": "内塔尼亚胡下台，甘茨·埃森科特赢得议会信任投票出任以色列总理。",
+        "summary": "以色列议会信任投票通过，甘茨·埃森科特出任总理，内塔尼亚胡下台。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-10T16:11:25Z"
       },
       {
-        "id": "57bfafc822edaffcb75d",
-        "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
-        "summary": "美法英欧盟乌克兰等多国领导人欢迎埃森科特当选以色列总理。",
+        "id": "021577f7081798278cd8",
+        "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+        "summary": "俄军袭击扎波罗热公交车致25人死亡，乌军高级将领在基辅汽车炸弹中身亡。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-        "publishedAt": "2026-12-10T17:12:48Z"
+        "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+        "publishedAt": "2026-12-11T08:40:42Z"
       },
       {
-        "id": "62e340f91bdba222ed37",
-        "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
-        "summary": "澳大利亚网络攻击危机蔓延至政府，总理将发表全国讲话。",
+        "id": "a935420cdf9372ccd218",
+        "title": "US Senate advances short-term funding bill to avert government shutdown",
+        "summary": "美国参议院推进短期支出法案，以避免政府于午夜停摆，最终投票待进行。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-        "publishedAt": "2026-12-10T17:12:43Z"
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+        "publishedAt": "2026-12-11T09:42:50Z"
       },
       {
-        "id": "1edca9dbbe507b9fd75e",
-        "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
-        "summary": "澳大利亚总检察长部门遭网络攻击，Woolworths网站仍离线。",
+        "id": "af1d0901fa06de8269ed",
+        "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+        "summary": "特朗普与普京讨论乌克兰停火，称俄总统同意“假日停火”，参议院推进支出法案。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-        "publishedAt": "2026-12-10T15:56:09Z"
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+        "publishedAt": "2026-12-11T09:49:48Z"
       },
       {
-        "id": "badd7ef4684bb2c60d95",
-        "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
-        "summary": "美股因AI过度支出与利率上升担忧大跌，11月通胀率仍达3.7%。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-        "publishedAt": "2026-12-10T14:02:47Z"
+        "id": "dc78b012836527a00ae7",
+        "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
+        "summary": "德国社民党主席克林贝尔宣布不再竞选连任，将留任副总理兼财长。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-11T08:41:00Z"
       },
       {
-        "id": "4345793756e8d7834f48",
-        "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
-        "summary": "法国将投入1000亿欧元发展核电，EDF获批建设六座核电站首期工程。",
+        "id": "fbc29f8bf3277709f4b3",
+        "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+        "summary": "俄军袭击乌克兰公交车致20人死亡，乌高级将领在基辅汽车炸弹中丧生。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-        "publishedAt": "2026-12-10T10:59:41Z"
+        "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+        "publishedAt": "2026-12-11T07:48:47Z"
       },
       {
-        "id": "f01eda52b7a2dd22cf67",
-        "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-        "summary": "乌克兰袭击俄罗斯塔甘罗格市，造成至少14人死亡、9人失踪。",
+        "id": "0a13f99e1801fabe53be",
+        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "summary": "气旋“卡尼”袭击马尔代夫，该国宣布国家灾难状态，斯里兰卡此前已遭洪水。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-10T11:23:11Z"
+        "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-11T09:03:26Z"
       },
       {
-        "id": "17d7af0afcd167f6f72d",
-        "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-        "summary": "加拿大宣布成立首个对外间谍机构，称旨在实现更大战略自主。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-        "publishedAt": "2026-12-10T12:12:34Z"
+        "id": "abbeb52881dedba44a67",
+        "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+        "summary": "刚果（金）埃博拉确诊病例超1.3万例，武装冲突与疫苗短缺阻碍防控。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+        "publishedAt": "2026-12-11T07:02:33Z"
       }
     ]
   }
