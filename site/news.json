@@ -1,80 +1,88 @@
 {
   "version": 1,
   "date": "2026-12-12",
-  "generatedAt": "2026-12-11T18:06:33Z",
+  "generatedAt": "2026-12-12T09:29:40Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "中央经济工作会议定调明年政策，央行释放宽松信号；湖北原省长被双开引发反腐关注；美股因AI泡沫与美联储鹰派立场重挫，波及全球市场；国内产业领域汽车出口首破千万辆，AI监管与版权争议升温。",
+    "overview": "国内聚焦宏观政策与产业科技：央行强调运用降准降息保持流动性，并发挥两项货币政策工具支持资本市场；中央定调2027年经济工作，国资国企改革新方案将实施；华为预计年收入超万亿、昇腾发货破百万，OpenAI在华设供应链实体，AI算力与模型竞争升温；医保局追回基金312亿元，公安部门通报剧组冒用名义骗用警力。",
     "items": [
-      {
-        "id": "d6107b962410a3052435",
-        "title": "“数”读中央经济工作会议",
-        "summary": "中央经济工作会议部署明年经济工作，强调稳中求进、以进促稳。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7718023982955597362/",
-        "publishedAt": "2026-12-11T18:06:33Z"
-      },
       {
         "id": "9647191d8d7df450bb8e",
         "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
-        "summary": "央行表示将综合运用降准降息等工具，保持流动性充裕，支持实体经济。",
+        "summary": "央行提出综合运用降准降息等多种工具，保持流动性充裕。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2560095",
-        "publishedAt": "2026-12-11T18:06:33Z"
+        "publishedAt": "2026-12-12T09:29:40Z"
       },
       {
-        "id": "194910047839a6856ee7",
-        "title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
-        "summary": "美联储鹰派立场与AI算力债务危机引发美股重挫，纳指跌3%，美元创21个月新高。",
+        "id": "737919dbfa90a801c610",
+        "title": "中国央行：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准基金”功能",
+        "summary": "央行称发挥两项货币政策工具作用，支持中央汇金“类平准基金”功能。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787760",
-        "publishedAt": "2026-12-11T18:06:33Z"
+        "url": "https://wallstreetcn.com/articles/3787908",
+        "publishedAt": "2026-12-12T09:29:40Z"
       },
       {
-        "id": "9c6ddd9c45fb3d2a7a1c",
-        "title": "湖北原省长王晓东被双开",
-        "summary": "湖北原省长王晓东被开除党籍和公职，涉嫌严重违纪违法。",
+        "id": "6f796dc0e5e978b7b88e",
+        "title": "定调2027 中国经济这样干",
+        "summary": "中央定调2027年中国经济，明确宏观政策与重点任务方向。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7717991644909764644/",
-        "publishedAt": "2026-12-11T18:06:33Z"
+        "url": "https://www.toutiao.com/trending/7717872048001794586/",
+        "publishedAt": "2026-12-12T09:29:40Z"
       },
       {
-        "id": "f3333b79ce65472136d7",
-        "title": "我国汽车前11月出口首破千万辆",
-        "summary": "我国汽车前11月出口首次突破千万辆，创历史新高，展现外贸韧性。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%89%8D11%E6%9C%88%E5%87%BA%E5%8F%A3%E9%A6%96%E7%A0%B4%E5%8D%83%E4%B8%87%E8%BE%86%23",
-        "publishedAt": "2026-12-11T18:06:33Z"
-      },
-      {
-        "id": "356bcddf66fc352aeee4",
-        "title": "首部保代规范出台，首次对AI使用划红线，明确五大从业禁止",
-        "summary": "首部保代规范出台，首次对AI使用划红线，明确五大从业禁止行为。",
+        "id": "39c783ca075d477c5491",
+        "title": "国务院国资委：抓好新一轮国资国企改革方案实施",
+        "summary": "国务院国资委部署抓好新一轮国资国企改革方案实施。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2560067",
-        "publishedAt": "2026-12-11T18:06:33Z"
+        "url": "https://www.cls.cn/detail/2560415",
+        "publishedAt": "2026-12-12T09:29:40Z"
       },
       {
-        "id": "3a0591d23cddf62e1704",
-        "title": "中国证监会出重拳 开出1.1亿元罚单",
-        "summary": "证监会开出1.1亿元罚单，严厉打击证券市场违法违规行为。",
+        "id": "d29917414fe3b946d900",
+        "title": "华为徐直军：今年收入有望超万亿元 昇腾发货量突破百万",
+        "summary": "华为徐直军称今年收入有望超万亿元，昇腾发货量突破百万。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2560412",
+        "publishedAt": "2026-12-12T09:29:40Z"
+      },
+      {
+        "id": "10a3f99c51fd93f2f1fe",
+        "title": "OpenAI 在中国开公司了，瞄准苹果供应链",
+        "summary": "OpenAI在中国设立首家实体公司，瞄准苹果供应链，不做大模型。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3787900",
+        "publishedAt": "2026-12-12T09:29:40Z"
+      },
+      {
+        "id": "a0ec2f041684ce366f55",
+        "title": "国家医保局：追回医保基金312亿元",
+        "summary": "国家医保局通报已追回医保基金312亿元。",
         "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%87%8D%E6%8B%B3+%E5%BC%80%E5%87%BA1.1%E4%BA%BF%E5%85%83%E7%BD%9A%E5%8D%95",
-        "publishedAt": "2026-12-11T18:06:33Z"
+        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%8C%BB%E4%BF%9D%E5%B1%80%EF%BC%9A%E8%BF%BD%E5%9B%9E%E5%8C%BB%E4%BF%9D%E5%9F%BA%E9%87%91312%E4%BA%BF%E5%85%83",
+        "publishedAt": "2026-12-12T09:29:40Z"
       },
       {
-        "id": "25752bcc998834178c68",
-        "title": "筹款超1129万美元，梁杰财表弟回应“是否成立基金会”",
-        "summary": "梁杰财案筹款超1129万美元，其表弟回应是否成立基金会引发关注。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yljocmQ05A",
-        "publishedAt": "2026-12-11T18:06:33Z"
+        "id": "f8fc33eb0e8e2d8a64d2",
+        "title": "公安部新闻传媒中心：电影《狂徒末路》剧组冒用该中心名义，持虚假文件骗用警务资源",
+        "summary": "公安部新闻传媒中心指《狂徒末路》剧组冒用名义、持虚假文件骗用警务资源。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34677961",
+        "publishedAt": "2026-12-12T09:29:40Z"
       }
     ]
   },
   "global": {
-    "overview": "以色列政坛更迭，内塔尼亚胡下台，埃森科特出任总理；俄乌冲突持续，基辅发生汽车炸弹袭击，俄军打击乌公交造成重大伤亡；美国参议院推进短期支出法案以避免政府停摆；欧洲多国政治动荡，德国社民党主席将卸任。",
+    "overview": "国际关注地缘与安全：塞尔维亚炸药厂大爆炸致数百人伤亡，多源确认；以色列内塔尼亚胡下台、埃森科特出任总理，加沙局势仍紧张；俄乌在特朗普斡旋下同意节日停火，但扎波罗热公交遇袭致重大伤亡；美国参议院通过短期支出法案避免政府停摆；马里兰州因网络攻击宣布紧急状态；瑞安航空等欧洲航司数据泄露影响数十万乘客。",
     "items": [
+      {
+        "id": "19ec6dd8464953ceaa63",
+        "title": "Several killed, hundreds hurt by blast at Serbian explosives factory",
+        "summary": "塞尔维亚炸药厂爆炸致数人死亡、数百人受伤，含一名消防员，居民疏散。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-12T00:30:00Z"
+      },
       {
         "id": "5b272c1b8b4d39306d7a",
         "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
@@ -82,6 +90,14 @@
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-10T16:11:25Z"
+      },
+      {
+        "id": "bd4d569a144a7059e349",
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "summary": "俄乌分别与特朗普通话，表示支持其推动的圣诞及新年停火方案。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-11T22:02:14Z"
       },
       {
         "id": "021577f7081798278cd8",
@@ -92,52 +108,36 @@
         "publishedAt": "2026-12-11T08:40:42Z"
       },
       {
-        "id": "a935420cdf9372ccd218",
-        "title": "US Senate advances short-term funding bill to avert government shutdown",
-        "summary": "美国参议院推进短期支出法案，以避免政府于午夜停摆，最终投票待进行。",
+        "id": "fd1f15c6776f1131664f",
+        "title": "US Senate passes short-term measure to avoid government shutdown",
+        "summary": "美国参议院以82比14通过短期支出法案，避免政府停摆至明年3月。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
-        "publishedAt": "2026-12-11T09:42:50Z"
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+        "publishedAt": "2026-12-11T18:00:15Z"
       },
       {
-        "id": "af1d0901fa06de8269ed",
-        "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-        "summary": "特朗普与普京讨论乌克兰停火，称俄总统同意“假日停火”，参议院推进支出法案。",
+        "id": "3df847cd8ce811b1c426",
+        "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+        "summary": "马里兰州因网络攻击宣布紧急状态，多州政府网站受影响关闭。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-        "publishedAt": "2026-12-11T09:49:48Z"
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+        "publishedAt": "2026-12-11T19:13:27Z"
       },
       {
-        "id": "dc78b012836527a00ae7",
-        "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
-        "summary": "德国社民党主席克林贝尔宣布不再竞选连任，将留任副总理兼财长。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-11T08:41:00Z"
-      },
-      {
-        "id": "fbc29f8bf3277709f4b3",
-        "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-        "summary": "俄军袭击乌克兰公交车致20人死亡，乌高级将领在基辅汽车炸弹中丧生。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-        "publishedAt": "2026-12-11T07:48:47Z"
-      },
-      {
-        "id": "0a13f99e1801fabe53be",
-        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-        "summary": "气旋“卡尼”袭击马尔代夫，该国宣布国家灾难状态，斯里兰卡此前已遭洪水。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-11T09:03:26Z"
-      },
-      {
-        "id": "abbeb52881dedba44a67",
-        "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
-        "summary": "刚果（金）埃博拉确诊病例超1.3万例，武装冲突与疫苗短缺阻碍防控。",
+        "id": "b8c4f8c7d1742dae8435",
+        "title": "Ryanair confirms data breach affecting 500,000 customers",
+        "summary": "瑞安航空确认数据泄露影响50万客户，称未暴露支付信息。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
-        "publishedAt": "2026-12-11T07:02:33Z"
+        "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+        "publishedAt": "2026-12-11T18:05:27Z"
+      },
+      {
+        "id": "718abfba7d763b6a71b2",
+        "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+        "summary": "加泰罗尼亚分离主义领袖普伊格德蒙特返回西班牙，马德里权力格局生变。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-12T01:13:00Z"
       }
     ]
   }
