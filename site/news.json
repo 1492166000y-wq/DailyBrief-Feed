@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T06:24:51Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T05:02:22Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内重点关注甘肃会宁5.8级地震及救援进展、习近平出席G20峰会、中央经济政策与存款利率调整，以及AI产业动态。",
+    "overview": "境内要闻聚焦习近平出席G20峰会并抵达海湖庄园，甘肃会宁地震救援与中央经济工作会议、资本市场及货币政策动态同受高度关注。",
     "items": [
       {
-        "id": "f247dc6fc91a7391443c",
-        "title": "习近平对甘肃5.8级地震作重要指示",
-        "summary": "习近平对甘肃5.8级地震作重要指示，要求全力救援。",
+        "id": "28e1ef424f3c7e3c2598",
+        "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
+        "summary": "习近平抵达海湖庄园，特朗普夫妇到场迎接，中美元首再聚首受关注。",
         "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA",
-        "publishedAt": "2026-12-14T06:24:51Z"
+        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A6%87%E8%BF%8E%E6%8E%A5",
+        "publishedAt": "2026-12-15T05:02:22Z"
       },
       {
-        "id": "0caeac74bab24a1f080c",
-        "title": "甘肃宁夏各预拨2000万应对抗震救灾",
-        "summary": "甘肃宁夏各预拨2000万元用于抗震救灾。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7718976160037634098/",
-        "publishedAt": "2026-12-14T06:24:51Z"
-      },
-      {
-        "id": "0871be227ca3efeb48cd",
-        "title": "会宁5.8级地震61遇难121伤",
-        "summary": "甘肃会宁5.8级地震已致61人遇难、121人受伤。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%8761%E9%81%87%E9%9A%BE121%E4%BC%A4%23",
-        "publishedAt": "2026-12-14T06:24:51Z"
-      },
-      {
-        "id": "7278ca29c634a047712d",
-        "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
-        "summary": "习近平抵达迈阿密出席G20领导人第二十一次峰会。",
+        "id": "d38d7b02322316a507b4",
+        "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+        "summary": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话，阐述中方主张。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34692341",
-        "publishedAt": "2026-12-14T06:24:51Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34698553",
+        "publishedAt": "2026-12-15T05:02:22Z"
       },
       {
-        "id": "a9beae92282efcfb3b00",
-        "title": "中央经济工作会议全新部署，八大首席联合找“增量”",
-        "summary": "中央经济工作会议部署新举措，八大首席解读政策增量。",
+        "id": "5a37a8a8a6aea4e31f00",
+        "title": "甘肃会宁5.8级地震已致61人遇难、百余人受伤",
+        "summary": "甘肃会宁5.8级地震已致61人遇难、百余人受伤，习近平作出重要指示。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34694621",
+        "publishedAt": "2026-12-15T05:02:22Z"
+      },
+      {
+        "id": "7d72562de7fd34bb5718",
+        "title": "1.3万件中央救灾物资运抵灾区",
+        "summary": "1.3万件中央救灾物资运抵甘肃地震灾区，低温下救援持续推进。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%231.3%E4%B8%87%E4%BB%B6%E4%B8%AD%E5%A4%AE%E6%95%91%E7%81%BE%E7%89%A9%E8%B5%84%E8%BF%90%E6%8A%B5%E7%81%BE%E5%8C%BA%23",
+        "publishedAt": "2026-12-15T05:02:22Z"
+      },
+      {
+        "id": "dfdab96fcf2b28ce76b9",
+        "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
+        "summary": "芯片股领跌拖累美股，标普、道指进入调整区间，英伟达创年内新低。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788013",
+        "publishedAt": "2026-12-15T05:02:22Z"
+      },
+      {
+        "id": "0b65f4439cf24f5368d7",
+        "title": "普京G20重磅表态：俄罗斯并没有入侵乌克兰",
+        "summary": "普京在G20表态称俄罗斯并未入侵乌克兰，峰会乌战议题紧张升温。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yrs1HvgrWF",
+        "publishedAt": "2026-12-15T05:02:22Z"
+      },
+      {
+        "id": "b932737441cfee1b9068",
+        "title": "5000亿元买断式逆回购来袭 央行缩量续作避免中期流动性投放过量 年末资金面整体乐观",
+        "summary": "央行开展5000亿元买断式逆回购，缩量续作避免中期流动性投放过量。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2560865",
-        "publishedAt": "2026-12-14T06:24:51Z"
+        "url": "https://www.cls.cn/detail/2561930",
+        "publishedAt": "2026-12-15T05:02:22Z"
       },
       {
-        "id": "d508eae6f0eaca88cf17",
-        "title": "3年期和5年期银行定期存款利率降了",
-        "summary": "3年期和5年期银行定期存款利率下调。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=3%E5%B9%B4%E6%9C%9F%E5%92%8C5%E5%B9%B4%E6%9C%9F%E9%93%B6%E8%A1%8C%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E9%99%8D%E4%BA%86",
-        "publishedAt": "2026-12-14T06:24:51Z"
-      },
-      {
-        "id": "3d6390950f467deb2653",
-        "title": "OpenAI，炸场！看完GPT-6.3实测，冯骥用“惨绝人寰”概括其感受，但他劝人别焦虑，靠AI获得竞争力基本是幻觉",
-        "summary": "OpenAI发布GPT-6.3，业界热议AI能力与竞争影响。",
+        "id": "a6cfadb614e21b310962",
+        "title": "财政部主管媒体：消费税部分品目征收环节后移，稳妥推进消费税收下划地方",
+        "summary": "部分消费税目征收环节后移，稳妥推进消费税收下划地方。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787978",
-        "publishedAt": "2026-12-14T06:24:51Z"
-      },
-      {
-        "id": "5bd8f6d6ce0db73a98e1",
-        "title": "华为昇腾年出货超100万卡，其他国产芯片产能也在提升",
-        "summary": "华为昇腾年出货超100万卡，国产芯片产能提升。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3787985",
-        "publishedAt": "2026-12-14T06:24:51Z"
+        "url": "https://wallstreetcn.com/articles/3788044",
+        "publishedAt": "2026-12-15T05:02:22Z"
       }
     ]
   },
   "global": {
-    "overview": "国际焦点集中于迈阿密G20峰会、甘肃地震外媒报道、以色列政局变动、伊朗对科威特美军基地袭击及全球科技与经济动态。",
+    "overview": "国际要闻围绕G20迈阿密峰会展开，涉及俄乌战事表态、美印越贸易协议、以色列新政府动向及OpenAI发布电脑操控新功能。",
     "items": [
       {
-        "id": "0effecca178de60b78d4",
-        "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
-        "summary": "迈阿密G20峰会开幕，聚焦贸易、战争与和平议题。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
-        "publishedAt": "2026-12-13T21:31:51Z"
-      },
-      {
-        "id": "b26841d955303b45c8a5",
-        "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
-        "summary": "甘肃地震死亡升至61人，救援人员在低温中搜寻幸存者。",
+        "id": "1e79a2c6ff7c3be5d8d8",
+        "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
+        "summary": "G20峰会在特朗普位于迈阿密的度假村开幕，乌克兰战事成首日焦点。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-        "publishedAt": "2026-12-13T20:56:11Z"
+        "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+        "publishedAt": "2026-12-14T20:40:47Z"
       },
       {
-        "id": "3b0b3af118339df98439",
-        "title": "Death tolls rises after earthquake hits northwest China",
-        "summary": "中国西北地震致60余人遇难，国际媒体持续关注。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-        "publishedAt": "2026-12-13T21:17:33Z"
-      },
-      {
-        "id": "e2f5053c290c71c2c900",
-        "title": "Iran claims drone attack on Kuwaiti airbase",
-        "summary": "伊朗称袭击科威特美军基地无人机通信中心。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-        "publishedAt": "2026-12-13T21:35:32Z"
-      },
-      {
-        "id": "d8d2af4b0bb27cafb6ae",
-        "title": "World leaders prepare for G20 summit in Miami",
-        "summary": "G20峰会聚焦经济，但伊朗、乌克兰战争与贸易紧张难回避。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-13T17:51:00Z"
-      },
-      {
-        "id": "f554c01b8c9e3cf34793",
-        "title": "Burnham will call out Putin if he joins G20 via video",
-        "summary": "英国首相称若普京视频参会，将当面要求乌克兰停火。",
+        "id": "9442d1e762f42f7a11db",
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "summary": "普京G20发言后，特朗普称结束乌克兰战争“需要双方配合”。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-13T17:18:38Z"
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-14T20:15:13Z"
+      },
+      {
+        "id": "9eb0c49456e95344f797",
+        "title": "US signs trade deals with Vietnam and India at G20",
+        "summary": "美国在G20与越南、印度签署贸易协议，称将降低关税并提振农业与国防。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-14T20:05:57Z"
+      },
+      {
+        "id": "177e98e4da051c22c32a",
+        "title": "US and India announce trade deal at G20 summit",
+        "summary": "美印宣布贸易协议，印度未来五年将采购约5000亿美元美国商品。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+        "publishedAt": "2026-12-14T13:47:25Z"
+      },
+      {
+        "id": "d097c31e0c5026c5b06e",
+        "title": "OpenAI launches AI interface for controlling computer by voice",
+        "summary": "OpenAI推出语音操控电脑的Skydive接口，称速度超过现有能力十倍。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+        "publishedAt": "2026-12-14T18:58:24Z"
+      },
+      {
+        "id": "c7627ce20947008fb3a2",
+        "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+        "summary": "哥伦比亚宣布与古巴、尼加拉瓜断交，并下令两国外交官离境。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+        "publishedAt": "2026-12-14T20:33:19Z"
       },
       {
         "id": "5b272c1b8b4d39306d7a",
         "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-        "summary": "以色列议会信任投票通过，内塔尼亚胡下台，埃森科特任总理。",
+        "summary": "以色列议会通过信任投票，内塔尼亚胡下台，埃森科特出任总理。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-10T16:11:25Z"
       },
       {
-        "id": "dccefff75bcd013ba8ce",
-        "title": "Is Meta down? Instagram, Facebook, WhatsApp outage reported by users in US and Australia",
-        "summary": "Meta旗下Facebook、Instagram和WhatsApp在美国、澳大利亚出现大规模宕机。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-        "publishedAt": "2026-12-13T22:19:29Z"
+        "id": "5531f0c9736c9d34eacf",
+        "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+        "summary": "朝鲜设定核计划目标，无视无核化呼吁，朝美韩谈判背景受关注。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+        "publishedAt": "2026-12-14T17:00:39Z"
       }
     ]
   }
