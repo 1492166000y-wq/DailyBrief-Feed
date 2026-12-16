@@ -1,42 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T13:30:14Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T22:11:16Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内重要新闻已按影响范围、时效与来源权重整理。",
+    "overview": "中美元首密集互动引关注，国内聚焦美股波动、芯片产业、民航新规与反腐动态。",
     "items": [
       {
         "id": "50ac4e165bc109c14457",
         "title": "习近平同美国总统特朗普举行会晤",
-        "summary": "习近平同美国总统特朗普举行会晤，双方就双边关系及共同关切交换意见。",
+        "summary": "习近平同美国总统特朗普在迈阿密举行会晤，备受关注。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34708632",
-        "publishedAt": "2026-12-16T13:30:14Z"
-      },
-      {
-        "id": "7ea5a8dbe64221796224",
-        "title": "中美是否就关税、稀土等问题的休战延长达成协议？外交部回应",
-        "summary": "外交部回应中美是否就关税、稀土等问题延长休战达成协议。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2563725",
-        "publishedAt": "2026-12-16T13:30:14Z"
-      },
-      {
-        "id": "a8b5105381c75377872e",
-        "title": "上交所最新发声：全力维护市场稳定运行",
-        "summary": "上交所最新发声，表示将全力维护市场稳定运行，回应近期市场波动。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2563690",
-        "publishedAt": "2026-12-16T13:30:14Z"
-      },
-      {
-        "id": "3df7919e2bd05efd750b",
-        "title": "通胀韧性犹存！美国11月PPI同比涨幅放缓至5.7%，核心PPI环比涨幅超预期一倍",
-        "summary": "美国11月PPI同比涨幅放缓至5.7%，但核心PPI环比超预期一倍，通胀韧性犹存。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788170",
-        "publishedAt": "2026-12-16T13:30:14Z"
+        "publishedAt": "2026-12-16T22:11:16Z"
       },
       {
         "id": "4c145791e584bcbfa085",
@@ -44,89 +20,105 @@
         "summary": "通胀与信贷压力夹击，道指年内首次转跌，纳指100现死叉，黄金美债齐涨。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788130",
-        "publishedAt": "2026-12-16T13:30:14Z"
+        "publishedAt": "2026-12-16T22:11:16Z"
       },
       {
-        "id": "c5d10352f01477223426",
-        "title": "南方多地为何齐迎暴雪，还要警惕冻雨",
-        "summary": "南方多地齐迎暴雪，气象部门提醒还需警惕冻雨对交通和电力的影响。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34704038",
-        "publishedAt": "2026-12-16T13:30:14Z"
+        "id": "c37e52a9305183d7fbbc",
+        "title": "中美元首迈阿密会晤，为何“规格特殊”？",
+        "summary": "中美元首迈阿密会晤规格特殊，引发外界解读。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yuN8KJJ33g",
+        "publishedAt": "2026-12-16T22:11:16Z"
       },
       {
-        "id": "1e993ac15cea4e7b8bad",
-        "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
-        "summary": "民航局回应充电宝新国标，称将考虑存量因素广泛听取意见并预留合理过渡期。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34713404",
-        "publishedAt": "2026-12-16T13:30:14Z"
+        "id": "3c440aa0f484d27c848b",
+        "title": "民航局回应充电宝新规",
+        "summary": "民航局回应充电宝新规，称将广泛听取意见并预留合理过渡期。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%23",
+        "publishedAt": "2026-12-16T22:11:16Z"
       },
       {
         "id": "27ca3b36001a3f092cee",
         "title": "吉林省委常委、统战部部长邱江被查",
-        "summary": "吉林省委常委、统战部部长邱江涉嫌严重违纪违法接受审查调查。",
+        "summary": "吉林省委常委、统战部部长邱江被查。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34709974",
-        "publishedAt": "2026-12-16T13:30:14Z"
+        "publishedAt": "2026-12-16T22:11:16Z"
+      },
+      {
+        "id": "1e993ac15cea4e7b8bad",
+        "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
+        "summary": "民航局回应充电宝新国标，将考虑存量因素并预留合理过渡期。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34713404",
+        "publishedAt": "2026-12-16T22:11:16Z"
+      },
+      {
+        "id": "82689beb1c504200086c",
+        "title": "不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”",
+        "summary": "英伟达股价不到50天腰斩，华尔街建议耐心持有。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788206",
+        "publishedAt": "2026-12-16T22:11:16Z"
+      },
+      {
+        "id": "febf602f191d5fd75fe3",
+        "title": "武汉暴雪后又有暴雪",
+        "summary": "武汉暴雪后预计再遇暴雪天气。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA%E5%90%8E%E5%8F%88%E6%9C%89%E6%9A%B4%E9%9B%AA",
+        "publishedAt": "2026-12-16T22:11:16Z"
       }
     ]
   },
   "global": {
-    "overview": "国际重要新闻已按公共影响、时效与来源权重整理。",
+    "overview": "国际焦点包括美最高法院审理特朗普诽谤案、谷歌AI诉讼和解、联合国驻叙利亚维和人员遇袭及澳大利亚网络攻击。",
     "items": [
       {
-        "id": "99b36eef9d83a386b5ce",
-        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "summary": "俄乌启动冲突以来最大规模战俘交换，美特使库什纳与威特科夫到场。",
+        "id": "84b965f8b3badd2e954e",
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+        "summary": "美最高法院同意审理特朗普就E·让·卡罗尔诽谤案判决的上诉。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-16T05:16:43Z"
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-16T13:50:42Z"
       },
       {
-        "id": "a65f6e1cc76cf058d58e",
-        "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
-        "summary": "G20峰会宣言未提乌克兰，拉夫罗夫合影引发盟友批评，峰会分歧凸显。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
-        "publishedAt": "2026-12-16T04:52:22Z"
+        "id": "8e3785a0bb281b8c8b9f",
+        "title": "Google agrees to $1bn settlement over AI use in schools",
+        "summary": "谷歌就学校中使用AI的诉讼达成10亿美元和解，监管机构称家长控制获胜利。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+        "publishedAt": "2026-12-16T13:48:39Z"
       },
       {
-        "id": "60eb457a42d8d38626c8",
-        "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
-        "summary": "马克龙回击特朗普称乌克兰才配得上和平，并接待泽连斯基。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-        "publishedAt": "2026-12-16T05:12:21Z"
-      },
-      {
-        "id": "521abee6d69940ef4728",
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "summary": "特朗普结束G20峰会称普京愿谈而泽连斯基不愿，AI监管进展甚微。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-16T02:02:36Z"
-      },
-      {
-        "id": "f8a5c433eedd5eac5695",
-        "title": "Four states sue major tech companies in effort to block AI systems that could threaten public safety – live",
-        "summary": "美国四州起诉OpenAI、谷歌、Meta及阿里、DeepSeek等，要求阻止威胁公共安全的AI系统。",
+        "id": "ccfd6a3facf690e792b2",
+        "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+        "summary": "美司法部指控多家大型银行对特朗普及其关联企业进行“去银行化”。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-        "publishedAt": "2026-12-16T05:10:53Z"
+        "publishedAt": "2026-12-16T13:51:57Z"
       },
       {
-        "id": "8fdcf6df0b0dea2358ce",
-        "title": "EU seeks ban on AI use to discipline, fire employees",
-        "summary": "欧盟拟禁止用AI对员工进行纪律处分或解雇，并提议赋予劳动者离线权。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
-        "publishedAt": "2026-12-15T15:29:56Z"
+        "id": "b3121059dfdea27de045",
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "summary": "以军炮击叙利亚南部联合国阵地，致4名尼泊尔维和人员死亡。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-16T12:46:34Z"
+      },
+      {
+        "id": "ce1499d704b97f00ba76",
+        "title": "European Union and India sign 'landmark' trade deal",
+        "summary": "欧盟与印度签署自由贸易协定，覆盖约20亿人口和全球25%的GDP。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-16T08:12:00Z"
       },
       {
         "id": "516267df007f788a9268",
         "title": "Japan’s yen continues slide, nearing low that triggered intervention",
-        "summary": "日元兑美元跌穿162，逼近曾触发联合干预的40年低点。",
+        "summary": "日元兑美元跌破162，逼近曾触发联合干预的40年低点。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
         "publishedAt": "2026-12-16T01:44:09Z"
@@ -134,10 +126,18 @@
       {
         "id": "e6a3934c5875ddd7a542",
         "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-        "summary": "研究称美国为AI数据中心新建至少130座燃气电厂，年排放或相当于德国。",
+        "summary": "研究称美国为AI数据中心新建燃气电厂，年排放或相当于德国。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
         "publishedAt": "2026-12-16T03:01:36Z"
+      },
+      {
+        "id": "99b36eef9d83a386b5ce",
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "summary": "俄乌启动冲突以来最大规模战俘交换，美特使库什纳与威特科夫到场。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-16T05:16:43Z"
       }
     ]
   }
