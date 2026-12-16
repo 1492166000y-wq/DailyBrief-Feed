@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T05:02:22Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T02:16:29Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "境内要闻聚焦习近平出席G20峰会并抵达海湖庄园，甘肃会宁地震救援与中央经济工作会议、资本市场及货币政策动态同受高度关注。",
+    "overview": "中美元首迈阿密会晤及G20峰会成为今日外交主线，多源确认；国内关注通胀与信贷压力下的美股波动、AI硬件与芯片产业动态，以及消费税新政和“十五五”开局信号。",
     "items": [
       {
-        "id": "28e1ef424f3c7e3c2598",
-        "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
-        "summary": "习近平抵达海湖庄园，特朗普夫妇到场迎接，中美元首再聚首受关注。",
+        "id": "50ac4e165bc109c14457",
+        "title": "习近平同美国总统特朗普举行会晤",
+        "summary": "习近平同美国总统特朗普在迈阿密举行会晤，多源报道聚焦中美关系重要性及G20框架下互动。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34708632",
+        "publishedAt": "2026-12-16T02:16:29Z"
+      },
+      {
+        "id": "4c145791e584bcbfa085",
+        "title": "通胀与信贷压力夹击，道指年内首次转跌！纳指100“死叉”，黄金美债齐涨，原油下挫",
+        "summary": "美国通胀与信贷压力夹击，道指年内首次转跌，纳指100现“死叉”，黄金美债齐涨、原油下挫。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788130",
+        "publishedAt": "2026-12-16T02:16:29Z"
+      },
+      {
+        "id": "3df7919e2bd05efd750b",
+        "title": "通胀韧性犹存！美国11月PPI同比涨幅放缓至5.7%，核心PPI环比涨幅超预期一倍",
+        "summary": "美国11月PPI同比涨幅放缓至5.7%，但核心PPI环比涨幅超预期一倍，显示通胀韧性犹存。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788170",
+        "publishedAt": "2026-12-16T02:16:29Z"
+      },
+      {
+        "id": "1f1e34c05bf4545b2d39",
+        "title": "消费税新政落地带来哪些变化",
+        "summary": "消费税新政落地，涉及征收范围与税率调整，市场关注对消费、企业成本及地方财政的影响。",
         "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A6%87%E8%BF%8E%E6%8E%A5",
-        "publishedAt": "2026-12-15T05:02:22Z"
+        "url": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96",
+        "publishedAt": "2026-12-16T02:16:29Z"
       },
       {
-        "id": "d38d7b02322316a507b4",
-        "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-        "summary": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话，阐述中方主张。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34698553",
-        "publishedAt": "2026-12-15T05:02:22Z"
-      },
-      {
-        "id": "5a37a8a8a6aea4e31f00",
-        "title": "甘肃会宁5.8级地震已致61人遇难、百余人受伤",
-        "summary": "甘肃会宁5.8级地震已致61人遇难、百余人受伤，习近平作出重要指示。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34694621",
-        "publishedAt": "2026-12-15T05:02:22Z"
-      },
-      {
-        "id": "7d72562de7fd34bb5718",
-        "title": "1.3万件中央救灾物资运抵灾区",
-        "summary": "1.3万件中央救灾物资运抵甘肃地震灾区，低温下救援持续推进。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%231.3%E4%B8%87%E4%BB%B6%E4%B8%AD%E5%A4%AE%E6%95%91%E7%81%BE%E7%89%A9%E8%B5%84%E8%BF%90%E6%8A%B5%E7%81%BE%E5%8C%BA%23",
-        "publishedAt": "2026-12-15T05:02:22Z"
-      },
-      {
-        "id": "dfdab96fcf2b28ce76b9",
-        "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
-        "summary": "芯片股领跌拖累美股，标普、道指进入调整区间，英伟达创年内新低。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788013",
-        "publishedAt": "2026-12-15T05:02:22Z"
-      },
-      {
-        "id": "0b65f4439cf24f5368d7",
-        "title": "普京G20重磅表态：俄罗斯并没有入侵乌克兰",
-        "summary": "普京在G20表态称俄罗斯并未入侵乌克兰，峰会乌战议题紧张升温。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yrs1HvgrWF",
-        "publishedAt": "2026-12-15T05:02:22Z"
-      },
-      {
-        "id": "b932737441cfee1b9068",
-        "title": "5000亿元买断式逆回购来袭 央行缩量续作避免中期流动性投放过量 年末资金面整体乐观",
-        "summary": "央行开展5000亿元买断式逆回购，缩量续作避免中期流动性投放过量。",
+        "id": "bc5ee9e94506de0ba9e4",
+        "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点",
+        "summary": "郭明錤预计OpenAI首款AI硬件明年出货达700万台，或成其IPO关键卖点，产业链关注度升温。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2561930",
-        "publishedAt": "2026-12-15T05:02:22Z"
+        "url": "https://www.cls.cn/detail/2562931",
+        "publishedAt": "2026-12-16T02:16:29Z"
       },
       {
-        "id": "a6cfadb614e21b310962",
-        "title": "财政部主管媒体：消费税部分品目征收环节后移，稳妥推进消费税收下划地方",
-        "summary": "部分消费税目征收环节后移，稳妥推进消费税收下划地方。",
+        "id": "59a6ce95161125ad2e0b",
+        "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
+        "summary": "习近平在G20迈阿密峰会第三阶段会议就“创新”议题发表讲话，全文发布聚焦创新合作。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2563213",
+        "publishedAt": "2026-12-16T02:16:29Z"
+      },
+      {
+        "id": "ad827d60e2038f3b1c8a",
+        "title": "中国11月社零同比增0.5%，线上及服务消费持续发力，汽车仍是最大拖累",
+        "summary": "中国11月社零同比增0.5%，线上及服务消费持续发力，汽车仍是最大拖累项。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788044",
-        "publishedAt": "2026-12-15T05:02:22Z"
+        "url": "https://wallstreetcn.com/articles/3788108",
+        "publishedAt": "2026-12-16T02:16:29Z"
+      },
+      {
+        "id": "02605c0e0afaf8695323",
+        "title": "“十五五”开局动能向新 结构向优",
+        "summary": "“十五五”开局动能向新、结构向优，政策聚焦新质生产力与产业升级，释放高质量发展信号。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7718574362487734310/",
+        "publishedAt": "2026-12-16T02:16:29Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻围绕G20迈阿密峰会展开，涉及俄乌战事表态、美印越贸易协议、以色列新政府动向及OpenAI发布电脑操控新功能。",
+    "overview": "G20峰会聚焦乌克兰问题分歧与美俄互动，俄乌启动冲突以来最大规模换俘；美国防法案众议院遇阻、新西兰发布网络安全储备建议，AI治理与欧洲防务亦受关注。",
     "items": [
       {
-        "id": "1e79a2c6ff7c3be5d8d8",
-        "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
-        "summary": "G20峰会在特朗普位于迈阿密的度假村开幕，乌克兰战事成首日焦点。",
+        "id": "50d36c6caf00b56bc60f",
+        "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
+        "summary": "特朗普称普京比泽连斯基更愿达成俄乌和平协议，并称中美将讨论AI是否设立共同护栏。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-        "publishedAt": "2026-12-14T20:40:47Z"
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+        "publishedAt": "2026-12-15T18:04:54Z"
       },
       {
-        "id": "9442d1e762f42f7a11db",
-        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "summary": "普京G20发言后，特朗普称结束乌克兰战争“需要双方配合”。",
+        "id": "fcc9bbe13e5f6be9decb",
+        "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+        "summary": "新西兰政府首次建议民众储备三天食物、卫生纸和现金，以应对全球网络攻击浪潮。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+        "publishedAt": "2026-12-15T17:50:29Z"
+      },
+      {
+        "id": "8f2f161ae6e935839730",
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "summary": "G20峰会暴露特朗普与盟友在俄罗斯问题上的分歧，美方立场与最亲密伙伴出现不一致。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-14T20:15:13Z"
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-15T17:44:27Z"
       },
       {
-        "id": "9eb0c49456e95344f797",
-        "title": "US signs trade deals with Vietnam and India at G20",
-        "summary": "美国在G20与越南、印度签署贸易协议，称将降低关税并提振农业与国防。",
+        "id": "bb8ba4d0fb07a24f364b",
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "summary": "俄乌启动冲突以来最大规模战俘交换，首批在 Belarus 进行，此前于阿布扎比谈判达成协议。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-14T20:05:57Z"
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-15T13:32:38Z"
       },
       {
-        "id": "177e98e4da051c22c32a",
-        "title": "US and India announce trade deal at G20 summit",
-        "summary": "美印宣布贸易协议，印度未来五年将采购约5000亿美元美国商品。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-        "publishedAt": "2026-12-14T13:47:25Z"
+        "id": "8afbf525dbeac54447cd",
+        "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+        "summary": "1.14万亿美元国防法案在众议院未获通过，部分共和党人拒签，或致65年来首次未通过。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+        "publishedAt": "2026-12-15T15:23:42Z"
       },
       {
-        "id": "d097c31e0c5026c5b06e",
-        "title": "OpenAI launches AI interface for controlling computer by voice",
-        "summary": "OpenAI推出语音操控电脑的Skydive接口，称速度超过现有能力十倍。",
+        "id": "8fdcf6df0b0dea2358ce",
+        "title": "EU seeks ban on AI use to discipline, fire employees",
+        "summary": "欧盟拟禁止用AI对员工进行纪律处分或解雇，并提议赋予劳动者“离线权”。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
-        "publishedAt": "2026-12-14T18:58:24Z"
+        "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+        "publishedAt": "2026-12-15T15:29:56Z"
       },
       {
         "id": "c7627ce20947008fb3a2",
         "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
-        "summary": "哥伦比亚宣布与古巴、尼加拉瓜断交，并下令两国外交官离境。",
+        "summary": "哥伦比亚宣布与古巴、尼加拉瓜断交，并下令两国外交官离境，拉美外交格局生变。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
         "publishedAt": "2026-12-14T20:33:19Z"
       },
       {
-        "id": "5b272c1b8b4d39306d7a",
-        "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-        "summary": "以色列议会通过信任投票，内塔尼亚胡下台，埃森科特出任总理。",
+        "id": "d7431d035176f64c910a",
+        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "summary": "Anthropic联合创始人称人类无法跟上AI步伐的“奇点”已经开始，引发对AI治理与就业冲击关注。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-10T16:11:25Z"
-      },
-      {
-        "id": "5531f0c9736c9d34eacf",
-        "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
-        "summary": "朝鲜设定核计划目标，无视无核化呼吁，朝美韩谈判背景受关注。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
-        "publishedAt": "2026-12-14T17:00:39Z"
+        "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-15T10:02:43Z"
       }
     ]
   }
