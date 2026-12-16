@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T02:16:29Z",
+  "generatedAt": "2026-12-16T13:30:14Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "中美元首迈阿密会晤及G20峰会成为今日外交主线，多源确认；国内关注通胀与信贷压力下的美股波动、AI硬件与芯片产业动态，以及消费税新政和“十五五”开局信号。",
+    "overview": "国内重要新闻已按影响范围、时效与来源权重整理。",
     "items": [
       {
         "id": "50ac4e165bc109c14457",
         "title": "习近平同美国总统特朗普举行会晤",
-        "summary": "习近平同美国总统特朗普在迈阿密举行会晤，多源报道聚焦中美关系重要性及G20框架下互动。",
+        "summary": "习近平同美国总统特朗普举行会晤，双方就双边关系及共同关切交换意见。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34708632",
-        "publishedAt": "2026-12-16T02:16:29Z"
+        "publishedAt": "2026-12-16T13:30:14Z"
       },
       {
-        "id": "4c145791e584bcbfa085",
-        "title": "通胀与信贷压力夹击，道指年内首次转跌！纳指100“死叉”，黄金美债齐涨，原油下挫",
-        "summary": "美国通胀与信贷压力夹击，道指年内首次转跌，纳指100现“死叉”，黄金美债齐涨、原油下挫。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788130",
-        "publishedAt": "2026-12-16T02:16:29Z"
+        "id": "7ea5a8dbe64221796224",
+        "title": "中美是否就关税、稀土等问题的休战延长达成协议？外交部回应",
+        "summary": "外交部回应中美是否就关税、稀土等问题延长休战达成协议。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2563725",
+        "publishedAt": "2026-12-16T13:30:14Z"
+      },
+      {
+        "id": "a8b5105381c75377872e",
+        "title": "上交所最新发声：全力维护市场稳定运行",
+        "summary": "上交所最新发声，表示将全力维护市场稳定运行，回应近期市场波动。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2563690",
+        "publishedAt": "2026-12-16T13:30:14Z"
       },
       {
         "id": "3df7919e2bd05efd750b",
         "title": "通胀韧性犹存！美国11月PPI同比涨幅放缓至5.7%，核心PPI环比涨幅超预期一倍",
-        "summary": "美国11月PPI同比涨幅放缓至5.7%，但核心PPI环比涨幅超预期一倍，显示通胀韧性犹存。",
+        "summary": "美国11月PPI同比涨幅放缓至5.7%，但核心PPI环比超预期一倍，通胀韧性犹存。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788170",
-        "publishedAt": "2026-12-16T02:16:29Z"
+        "publishedAt": "2026-12-16T13:30:14Z"
       },
       {
-        "id": "1f1e34c05bf4545b2d39",
-        "title": "消费税新政落地带来哪些变化",
-        "summary": "消费税新政落地，涉及征收范围与税率调整，市场关注对消费、企业成本及地方财政的影响。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96",
-        "publishedAt": "2026-12-16T02:16:29Z"
-      },
-      {
-        "id": "bc5ee9e94506de0ba9e4",
-        "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点",
-        "summary": "郭明錤预计OpenAI首款AI硬件明年出货达700万台，或成其IPO关键卖点，产业链关注度升温。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2562931",
-        "publishedAt": "2026-12-16T02:16:29Z"
-      },
-      {
-        "id": "59a6ce95161125ad2e0b",
-        "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
-        "summary": "习近平在G20迈阿密峰会第三阶段会议就“创新”议题发表讲话，全文发布聚焦创新合作。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2563213",
-        "publishedAt": "2026-12-16T02:16:29Z"
-      },
-      {
-        "id": "ad827d60e2038f3b1c8a",
-        "title": "中国11月社零同比增0.5%，线上及服务消费持续发力，汽车仍是最大拖累",
-        "summary": "中国11月社零同比增0.5%，线上及服务消费持续发力，汽车仍是最大拖累项。",
+        "id": "4c145791e584bcbfa085",
+        "title": "通胀与信贷压力夹击，道指年内首次转跌！纳指100“死叉”，黄金美债齐涨，原油下挫",
+        "summary": "通胀与信贷压力夹击，道指年内首次转跌，纳指100现死叉，黄金美债齐涨。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788108",
-        "publishedAt": "2026-12-16T02:16:29Z"
+        "url": "https://wallstreetcn.com/articles/3788130",
+        "publishedAt": "2026-12-16T13:30:14Z"
       },
       {
-        "id": "02605c0e0afaf8695323",
-        "title": "“十五五”开局动能向新 结构向优",
-        "summary": "“十五五”开局动能向新、结构向优，政策聚焦新质生产力与产业升级，释放高质量发展信号。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7718574362487734310/",
-        "publishedAt": "2026-12-16T02:16:29Z"
+        "id": "c5d10352f01477223426",
+        "title": "南方多地为何齐迎暴雪，还要警惕冻雨",
+        "summary": "南方多地齐迎暴雪，气象部门提醒还需警惕冻雨对交通和电力的影响。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34704038",
+        "publishedAt": "2026-12-16T13:30:14Z"
+      },
+      {
+        "id": "1e993ac15cea4e7b8bad",
+        "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
+        "summary": "民航局回应充电宝新国标，称将考虑存量因素广泛听取意见并预留合理过渡期。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34713404",
+        "publishedAt": "2026-12-16T13:30:14Z"
+      },
+      {
+        "id": "27ca3b36001a3f092cee",
+        "title": "吉林省委常委、统战部部长邱江被查",
+        "summary": "吉林省委常委、统战部部长邱江涉嫌严重违纪违法接受审查调查。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34709974",
+        "publishedAt": "2026-12-16T13:30:14Z"
       }
     ]
   },
   "global": {
-    "overview": "G20峰会聚焦乌克兰问题分歧与美俄互动，俄乌启动冲突以来最大规模换俘；美国防法案众议院遇阻、新西兰发布网络安全储备建议，AI治理与欧洲防务亦受关注。",
+    "overview": "国际重要新闻已按公共影响、时效与来源权重整理。",
     "items": [
       {
-        "id": "50d36c6caf00b56bc60f",
-        "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-        "summary": "特朗普称普京比泽连斯基更愿达成俄乌和平协议，并称中美将讨论AI是否设立共同护栏。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-        "publishedAt": "2026-12-15T18:04:54Z"
-      },
-      {
-        "id": "fcc9bbe13e5f6be9decb",
-        "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-        "summary": "新西兰政府首次建议民众储备三天食物、卫生纸和现金，以应对全球网络攻击浪潮。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-        "publishedAt": "2026-12-15T17:50:29Z"
-      },
-      {
-        "id": "8f2f161ae6e935839730",
-        "title": "G20 exposes rifts between Trump and allies on Russia",
-        "summary": "G20峰会暴露特朗普与盟友在俄罗斯问题上的分歧，美方立场与最亲密伙伴出现不一致。",
+        "id": "99b36eef9d83a386b5ce",
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "summary": "俄乌启动冲突以来最大规模战俘交换，美特使库什纳与威特科夫到场。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-15T17:44:27Z"
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-16T05:16:43Z"
       },
       {
-        "id": "bb8ba4d0fb07a24f364b",
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "summary": "俄乌启动冲突以来最大规模战俘交换，首批在 Belarus 进行，此前于阿布扎比谈判达成协议。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-15T13:32:38Z"
-      },
-      {
-        "id": "8afbf525dbeac54447cd",
-        "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
-        "summary": "1.14万亿美元国防法案在众议院未获通过，部分共和党人拒签，或致65年来首次未通过。",
+        "id": "a65f6e1cc76cf058d58e",
+        "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
+        "summary": "G20峰会宣言未提乌克兰，拉夫罗夫合影引发盟友批评，峰会分歧凸显。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-        "publishedAt": "2026-12-15T15:23:42Z"
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
+        "publishedAt": "2026-12-16T04:52:22Z"
+      },
+      {
+        "id": "60eb457a42d8d38626c8",
+        "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+        "summary": "马克龙回击特朗普称乌克兰才配得上和平，并接待泽连斯基。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+        "publishedAt": "2026-12-16T05:12:21Z"
+      },
+      {
+        "id": "521abee6d69940ef4728",
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "summary": "特朗普结束G20峰会称普京愿谈而泽连斯基不愿，AI监管进展甚微。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-16T02:02:36Z"
+      },
+      {
+        "id": "f8a5c433eedd5eac5695",
+        "title": "Four states sue major tech companies in effort to block AI systems that could threaten public safety – live",
+        "summary": "美国四州起诉OpenAI、谷歌、Meta及阿里、DeepSeek等，要求阻止威胁公共安全的AI系统。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+        "publishedAt": "2026-12-16T05:10:53Z"
       },
       {
         "id": "8fdcf6df0b0dea2358ce",
         "title": "EU seeks ban on AI use to discipline, fire employees",
-        "summary": "欧盟拟禁止用AI对员工进行纪律处分或解雇，并提议赋予劳动者“离线权”。",
+        "summary": "欧盟拟禁止用AI对员工进行纪律处分或解雇，并提议赋予劳动者离线权。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
         "publishedAt": "2026-12-15T15:29:56Z"
       },
       {
-        "id": "c7627ce20947008fb3a2",
-        "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
-        "summary": "哥伦比亚宣布与古巴、尼加拉瓜断交，并下令两国外交官离境，拉美外交格局生变。",
+        "id": "516267df007f788a9268",
+        "title": "Japan’s yen continues slide, nearing low that triggered intervention",
+        "summary": "日元兑美元跌穿162，逼近曾触发联合干预的40年低点。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
-        "publishedAt": "2026-12-14T20:33:19Z"
+        "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+        "publishedAt": "2026-12-16T01:44:09Z"
       },
       {
-        "id": "d7431d035176f64c910a",
-        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-        "summary": "Anthropic联合创始人称人类无法跟上AI步伐的“奇点”已经开始，引发对AI治理与就业冲击关注。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-15T10:02:43Z"
+        "id": "e6a3934c5875ddd7a542",
+        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+        "summary": "研究称美国为AI数据中心新建至少130座燃气电厂，年排放或相当于德国。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+        "publishedAt": "2026-12-16T03:01:36Z"
       }
     ]
   }
