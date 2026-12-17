@@ -1,100 +1,92 @@
 {
   "version": 1,
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T02:21:46Z",
+  "generatedAt": "2026-12-17T10:56:36Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦中美高层互动、宏观经济与产业科技政策，涵盖个人养老金、芯片市场、充电宝新国标及半导体ETF动态，同时关注反腐、学术诚信与民生消费。",
+    "overview": "今日国内聚焦快手因幽灵外卖被重罚4.17亿元、英伟达价值2亿美元芯片被盗、复旦副教授论文造假被查，以及中美经贸磋商延期、上海推动AI终端融合等。",
     "items": [
       {
-        "id": "dbd0b334a9795b143c70",
-        "title": "今年中美元首四次会晤后形势更明确：“台独”是绝路",
-        "summary": "中美元首年内四次会晤，明确反对“台独”立场，台海局势走向更趋清晰。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yvFl3fEIz1",
-        "publishedAt": "2026-12-17T02:21:46Z"
-      },
-      {
-        "id": "90e96aaaee1ec6ebd5e6",
-        "title": "中央多部门集中增设省部级新闻发言人",
-        "summary": "中央多部门集中增设省部级新闻发言人，推进政务公开与舆论回应机制建设。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7720053576671694390/",
-        "publishedAt": "2026-12-17T02:21:46Z"
-      },
-      {
-        "id": "ff82c532b71d62b603e6",
-        "title": "个人养老金1.2万元额度将清零",
-        "summary": "个人养老金1.2万元年度额度将清零，提醒参与人及时缴存以享受税收优惠。",
+        "id": "7a12b1ad65e4da15aef9",
+        "title": "涉幽灵外卖 快手被罚没4.17亿元",
+        "summary": "快手因涉“幽灵外卖”被罚没4.17亿元，系今日多源确认的监管重罚。",
         "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6",
-        "publishedAt": "2026-12-17T02:21:46Z"
+        "url": "https://www.baidu.com/s?wd=%E6%B6%89%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96+%E5%BF%AB%E6%89%8B%E8%A2%AB%E7%BD%9A%E6%B2%A14.17%E4%BA%BF%E5%85%83",
+        "publishedAt": "2026-12-17T10:56:36Z"
       },
       {
-        "id": "6e4d6182ed95e47271cd",
-        "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
-        "summary": "芯片利好推升美股纳指涨1.5%，美元创21个月新高，原油反弹金价下挫。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788231",
-        "publishedAt": "2026-12-17T02:21:46Z"
-      },
-      {
-        "id": "1e993ac15cea4e7b8bad",
-        "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
-        "summary": "民航局就充电宝新国标回应，称将广泛听取意见并预留合理过渡期。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34713404",
-        "publishedAt": "2026-12-17T02:21:46Z"
-      },
-      {
-        "id": "08d96a2fe96b16884b03",
-        "title": "规模增长促成六次举牌，科创半导体ETF华夏规模已破700亿，谁在借道布局？",
-        "summary": "科创半导体ETF华夏规模破700亿，六次举牌背后谁在借道布局引关注。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2564081",
-        "publishedAt": "2026-12-17T02:21:46Z"
-      },
-      {
-        "id": "27ca3b36001a3f092cee",
-        "title": "吉林省委常委、统战部部长邱江被查",
-        "summary": "吉林省委常委、统战部部长邱江被查，反腐高压态势持续。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34709974",
-        "publishedAt": "2026-12-17T02:21:46Z"
+        "id": "7efbea5c61a83c7bbe43",
+        "title": "英伟达价值2亿美元芯片被盗",
+        "summary": "英伟达价值2亿美元芯片被盗，美加州警方经高速追车查获赃物。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7720070517621768714/",
+        "publishedAt": "2026-12-17T10:56:36Z"
       },
       {
         "id": "321321f2f86a03c91d4c",
         "title": "复旦大学回应副教授李某论文数据造假：举报属实，依法依规严肃处理",
-        "summary": "复旦大学认定副教授李某论文数据造假属实，将依法依规严肃处理。",
+        "summary": "复旦大学回应副教授李某论文数据造假，认定举报属实并严肃处理。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34715316",
-        "publishedAt": "2026-12-17T02:21:46Z"
+        "publishedAt": "2026-12-17T10:56:36Z"
+      },
+      {
+        "id": "a2254bf10fd044f68f6a",
+        "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
+        "summary": "商务部称中美将落实吉隆坡经贸磋商联合安排并进一步延期。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yvj4kfrmrf",
+        "publishedAt": "2026-12-17T10:56:36Z"
+      },
+      {
+        "id": "72081316dfa367375edc",
+        "title": "特朗普对赖清德发出严重警告",
+        "summary": "特朗普对赖清德发出严重警告，涉台表态受关注。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E8%B5%96%E6%B8%85%E5%BE%B7%E5%8F%91%E5%87%BA%E4%B8%A5%E9%87%8D%E8%AD%A6%E5%91%8A",
+        "publishedAt": "2026-12-17T10:56:36Z"
+      },
+      {
+        "id": "41598bddb7b99de7d16a",
+        "title": "美参议院法案拟禁中国汽车输美至2042年，中方发声",
+        "summary": "美参议院法案拟禁中国汽车输美至2042年，中方就此发声。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yvlZvF28f2",
+        "publishedAt": "2026-12-17T10:56:36Z"
+      },
+      {
+        "id": "b472ccf489b8ba2da6a1",
+        "title": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用",
+        "summary": "上海推动多模态智能体与AI手机、服务器、机器人、眼镜等终端深度融合。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2564712",
+        "publishedAt": "2026-12-17T10:56:36Z"
+      },
+      {
+        "id": "55a5937f3407b441847a",
+        "title": "十三部门发文！核技术应用迎来政策指引 半导体、量子等赛道有望获得赋能",
+        "summary": "十三部门发文指引核技术应用，半导体、量子等赛道有望获赋能。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2564833",
+        "publishedAt": "2026-12-17T10:56:36Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻围绕澳大利亚大规模网络攻击、中东冲突升级、欧美货币政策转向及重大贸易协定签署，兼顾司法裁决与科技监管动向。",
+    "overview": "国际方面，菲律宾副总统莎拉·杜特尔特被参议院定罪免职，以色列炮击叙利亚南部致联合国维和人员死亡，欧盟与印度签署贸易协定，特朗普否决爱泼斯坦文件法案。",
     "items": [
       {
-        "id": "bbb1f040383c30ddc29b",
-        "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-        "summary": "澳大利亚Woolworths遭网络攻击，市值蒸发超70亿澳元，在线购物停摆至2027年。",
+        "id": "a713d4b1585ee5b7cee5",
+        "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+        "summary": "菲参议院认定副总统莎拉·杜特尔特存不明财富，罢免其职并禁参选2028年总统。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-        "publishedAt": "2026-12-16T17:52:18Z"
-      },
-      {
-        "id": "99fbe79636f10f2844e7",
-        "title": "EU appoints de Cos new head of European Central Bank",
-        "summary": "欧盟任命西班牙经济学家德科斯为欧洲央行新行长，明年2月接替拉加德。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-16T16:38:00Z"
+        "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+        "publishedAt": "2026-12-17T02:38:15Z"
       },
       {
         "id": "b3121059dfdea27de045",
         "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-        "summary": "以色列炮击叙利亚南部联合国阵地，致四名尼泊尔维和人员死亡，以军称系误击。",
+        "summary": "以色列炮击叙利亚南部联合国阵地，致四名尼泊尔维和人员死亡，以军称误击。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-16T17:00:52Z"
@@ -108,36 +100,44 @@
         "publishedAt": "2026-12-16T08:12:00Z"
       },
       {
-        "id": "516267df007f788a9268",
-        "title": "Japan’s yen continues slide, nearing low that triggered intervention",
-        "summary": "日元兑美元跌破162，逼近曾触发联合干预的40年低点，市场警惕当局出手。",
+        "id": "25b2d9d1f4f58812dea8",
+        "title": "Trump vetoes Epstein files bill minutes before deadline",
+        "summary": "特朗普在截止前数分钟否决要求公开更多爱泼斯坦文件法案，国会或推翻。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-17T01:31:08Z"
+      },
+      {
+        "id": "692083c86f1d13b84e1b",
+        "title": "US House rejects $1.15 trillion defence bill for third time",
+        "summary": "美众议院第三次否决1.15万亿美元国防授权法案，系65年来首次面临失败。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
-        "publishedAt": "2026-12-16T01:44:09Z"
+        "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+        "publishedAt": "2026-12-17T00:28:33Z"
       },
       {
-        "id": "c24247b84d6628fbecaf",
-        "title": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
-        "summary": "菲律宾参议院将就副总统莎拉·杜特尔特弹劾案投票，结果或影响其总统竞选。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-        "publishedAt": "2026-12-16T15:58:38Z"
+        "id": "60fe0ade11c0239280bd",
+        "title": "Nigeria hit by nationwide blackout after power grid collapse",
+        "summary": "尼日利亚全国电网崩溃致大范围停电，暴露电力行业长期困境。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-17T01:33:39Z"
       },
       {
-        "id": "d1dcb0d5f8d021b7df26",
-        "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-        "summary": "加拿大情报主管称伊朗政府很可能幕后支持多伦多犹太教堂及美领馆袭击。",
+        "id": "bbb1f040383c30ddc29b",
+        "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+        "summary": "澳大利亚Woolworths遭网络攻击，市值蒸发超70亿澳元，线上购物停摆。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-        "publishedAt": "2026-12-16T12:48:09Z"
+        "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+        "publishedAt": "2026-12-16T17:52:18Z"
       },
       {
-        "id": "e6a3934c5875ddd7a542",
-        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-        "summary": "研究称美国为AI数据中心新建燃气电厂，年排放或相当于德国全年水平。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-        "publishedAt": "2026-12-16T03:01:36Z"
+        "id": "99fbe79636f10f2844e7",
+        "title": "EU appoints de Cos new head of European Central Bank",
+        "summary": "欧盟任命西班牙经济学家德科斯为欧洲央行新行长，明年2月接替拉加德。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-16T16:38:00Z"
       }
     ]
   }
