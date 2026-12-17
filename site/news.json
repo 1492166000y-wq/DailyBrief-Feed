@@ -1,111 +1,103 @@
 {
   "version": 1,
   "date": "2026-12-17",
-  "generatedAt": "2026-12-16T22:11:16Z",
+  "generatedAt": "2026-12-17T02:21:46Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "中美元首密集互动引关注，国内聚焦美股波动、芯片产业、民航新规与反腐动态。",
+    "overview": "国内要闻聚焦中美高层互动、宏观经济与产业科技政策，涵盖个人养老金、芯片市场、充电宝新国标及半导体ETF动态，同时关注反腐、学术诚信与民生消费。",
     "items": [
       {
-        "id": "50ac4e165bc109c14457",
-        "title": "习近平同美国总统特朗普举行会晤",
-        "summary": "习近平同美国总统特朗普在迈阿密举行会晤，备受关注。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34708632",
-        "publishedAt": "2026-12-16T22:11:16Z"
-      },
-      {
-        "id": "4c145791e584bcbfa085",
-        "title": "通胀与信贷压力夹击，道指年内首次转跌！纳指100“死叉”，黄金美债齐涨，原油下挫",
-        "summary": "通胀与信贷压力夹击，道指年内首次转跌，纳指100现死叉，黄金美债齐涨。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788130",
-        "publishedAt": "2026-12-16T22:11:16Z"
-      },
-      {
-        "id": "c37e52a9305183d7fbbc",
-        "title": "中美元首迈阿密会晤，为何“规格特殊”？",
-        "summary": "中美元首迈阿密会晤规格特殊，引发外界解读。",
+        "id": "dbd0b334a9795b143c70",
+        "title": "今年中美元首四次会晤后形势更明确：“台独”是绝路",
+        "summary": "中美元首年内四次会晤，明确反对“台独”立场，台海局势走向更趋清晰。",
         "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yuN8KJJ33g",
-        "publishedAt": "2026-12-16T22:11:16Z"
+        "url": "https://news.ifeng.com/c/8yvFl3fEIz1",
+        "publishedAt": "2026-12-17T02:21:46Z"
       },
       {
-        "id": "3c440aa0f484d27c848b",
-        "title": "民航局回应充电宝新规",
-        "summary": "民航局回应充电宝新规，称将广泛听取意见并预留合理过渡期。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84%23",
-        "publishedAt": "2026-12-16T22:11:16Z"
+        "id": "90e96aaaee1ec6ebd5e6",
+        "title": "中央多部门集中增设省部级新闻发言人",
+        "summary": "中央多部门集中增设省部级新闻发言人，推进政务公开与舆论回应机制建设。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7720053576671694390/",
+        "publishedAt": "2026-12-17T02:21:46Z"
       },
       {
-        "id": "27ca3b36001a3f092cee",
-        "title": "吉林省委常委、统战部部长邱江被查",
-        "summary": "吉林省委常委、统战部部长邱江被查。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34709974",
-        "publishedAt": "2026-12-16T22:11:16Z"
+        "id": "ff82c532b71d62b603e6",
+        "title": "个人养老金1.2万元额度将清零",
+        "summary": "个人养老金1.2万元年度额度将清零，提醒参与人及时缴存以享受税收优惠。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6",
+        "publishedAt": "2026-12-17T02:21:46Z"
+      },
+      {
+        "id": "6e4d6182ed95e47271cd",
+        "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
+        "summary": "芯片利好推升美股纳指涨1.5%，美元创21个月新高，原油反弹金价下挫。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788231",
+        "publishedAt": "2026-12-17T02:21:46Z"
       },
       {
         "id": "1e993ac15cea4e7b8bad",
         "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
-        "summary": "民航局回应充电宝新国标，将考虑存量因素并预留合理过渡期。",
+        "summary": "民航局就充电宝新国标回应，称将广泛听取意见并预留合理过渡期。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34713404",
-        "publishedAt": "2026-12-16T22:11:16Z"
+        "publishedAt": "2026-12-17T02:21:46Z"
       },
       {
-        "id": "82689beb1c504200086c",
-        "title": "不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”",
-        "summary": "英伟达股价不到50天腰斩，华尔街建议耐心持有。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788206",
-        "publishedAt": "2026-12-16T22:11:16Z"
+        "id": "08d96a2fe96b16884b03",
+        "title": "规模增长促成六次举牌，科创半导体ETF华夏规模已破700亿，谁在借道布局？",
+        "summary": "科创半导体ETF华夏规模破700亿，六次举牌背后谁在借道布局引关注。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2564081",
+        "publishedAt": "2026-12-17T02:21:46Z"
       },
       {
-        "id": "febf602f191d5fd75fe3",
-        "title": "武汉暴雪后又有暴雪",
-        "summary": "武汉暴雪后预计再遇暴雪天气。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA%E5%90%8E%E5%8F%88%E6%9C%89%E6%9A%B4%E9%9B%AA",
-        "publishedAt": "2026-12-16T22:11:16Z"
+        "id": "27ca3b36001a3f092cee",
+        "title": "吉林省委常委、统战部部长邱江被查",
+        "summary": "吉林省委常委、统战部部长邱江被查，反腐高压态势持续。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34709974",
+        "publishedAt": "2026-12-17T02:21:46Z"
+      },
+      {
+        "id": "321321f2f86a03c91d4c",
+        "title": "复旦大学回应副教授李某论文数据造假：举报属实，依法依规严肃处理",
+        "summary": "复旦大学认定副教授李某论文数据造假属实，将依法依规严肃处理。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34715316",
+        "publishedAt": "2026-12-17T02:21:46Z"
       }
     ]
   },
   "global": {
-    "overview": "国际焦点包括美最高法院审理特朗普诽谤案、谷歌AI诉讼和解、联合国驻叙利亚维和人员遇袭及澳大利亚网络攻击。",
+    "overview": "国际要闻围绕澳大利亚大规模网络攻击、中东冲突升级、欧美货币政策转向及重大贸易协定签署，兼顾司法裁决与科技监管动向。",
     "items": [
       {
-        "id": "84b965f8b3badd2e954e",
-        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-        "summary": "美最高法院同意审理特朗普就E·让·卡罗尔诽谤案判决的上诉。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-16T13:50:42Z"
-      },
-      {
-        "id": "8e3785a0bb281b8c8b9f",
-        "title": "Google agrees to $1bn settlement over AI use in schools",
-        "summary": "谷歌就学校中使用AI的诉讼达成10亿美元和解，监管机构称家长控制获胜利。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
-        "publishedAt": "2026-12-16T13:48:39Z"
-      },
-      {
-        "id": "ccfd6a3facf690e792b2",
-        "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-        "summary": "美司法部指控多家大型银行对特朗普及其关联企业进行“去银行化”。",
+        "id": "bbb1f040383c30ddc29b",
+        "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+        "summary": "澳大利亚Woolworths遭网络攻击，市值蒸发超70亿澳元，在线购物停摆至2027年。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-        "publishedAt": "2026-12-16T13:51:57Z"
+        "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+        "publishedAt": "2026-12-16T17:52:18Z"
+      },
+      {
+        "id": "99fbe79636f10f2844e7",
+        "title": "EU appoints de Cos new head of European Central Bank",
+        "summary": "欧盟任命西班牙经济学家德科斯为欧洲央行新行长，明年2月接替拉加德。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-16T16:38:00Z"
       },
       {
         "id": "b3121059dfdea27de045",
         "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-        "summary": "以军炮击叙利亚南部联合国阵地，致4名尼泊尔维和人员死亡。",
+        "summary": "以色列炮击叙利亚南部联合国阵地，致四名尼泊尔维和人员死亡，以军称系误击。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-16T12:46:34Z"
+        "publishedAt": "2026-12-16T17:00:52Z"
       },
       {
         "id": "ce1499d704b97f00ba76",
@@ -118,26 +110,34 @@
       {
         "id": "516267df007f788a9268",
         "title": "Japan’s yen continues slide, nearing low that triggered intervention",
-        "summary": "日元兑美元跌破162，逼近曾触发联合干预的40年低点。",
+        "summary": "日元兑美元跌破162，逼近曾触发联合干预的40年低点，市场警惕当局出手。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
         "publishedAt": "2026-12-16T01:44:09Z"
       },
       {
+        "id": "c24247b84d6628fbecaf",
+        "title": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
+        "summary": "菲律宾参议院将就副总统莎拉·杜特尔特弹劾案投票，结果或影响其总统竞选。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+        "publishedAt": "2026-12-16T15:58:38Z"
+      },
+      {
+        "id": "d1dcb0d5f8d021b7df26",
+        "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+        "summary": "加拿大情报主管称伊朗政府很可能幕后支持多伦多犹太教堂及美领馆袭击。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+        "publishedAt": "2026-12-16T12:48:09Z"
+      },
+      {
         "id": "e6a3934c5875ddd7a542",
         "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-        "summary": "研究称美国为AI数据中心新建燃气电厂，年排放或相当于德国。",
+        "summary": "研究称美国为AI数据中心新建燃气电厂，年排放或相当于德国全年水平。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
         "publishedAt": "2026-12-16T03:01:36Z"
-      },
-      {
-        "id": "99b36eef9d83a386b5ce",
-        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "summary": "俄乌启动冲突以来最大规模战俘交换，美特使库什纳与威特科夫到场。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-16T05:16:43Z"
       }
     ]
   }
