@@ -1,95 +1,119 @@
 {
   "version": 1,
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T10:56:36Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T17:54:39Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "今日国内聚焦快手因幽灵外卖被重罚4.17亿元、英伟达价值2亿美元芯片被盗、复旦副教授论文造假被查，以及中美经贸磋商延期、上海推动AI终端融合等。",
+    "overview": "国内聚焦食品安全督办、货币政策分化与科技产业动态：国务院挂牌督办哈尔滨濒死猪肉事件，美联储官员释放鸽派信号，算力与AI芯片仍是市场主线。",
     "items": [
       {
-        "id": "7a12b1ad65e4da15aef9",
-        "title": "涉幽灵外卖 快手被罚没4.17亿元",
-        "summary": "快手因涉“幽灵外卖”被罚没4.17亿元，系今日多源确认的监管重罚。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E6%B6%89%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96+%E5%BF%AB%E6%89%8B%E8%A2%AB%E7%BD%9A%E6%B2%A14.17%E4%BA%BF%E5%85%83",
-        "publishedAt": "2026-12-17T10:56:36Z"
-      },
-      {
-        "id": "7efbea5c61a83c7bbe43",
-        "title": "英伟达价值2亿美元芯片被盗",
-        "summary": "英伟达价值2亿美元芯片被盗，美加州警方经高速追车查获赃物。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7720070517621768714/",
-        "publishedAt": "2026-12-17T10:56:36Z"
-      },
-      {
-        "id": "321321f2f86a03c91d4c",
-        "title": "复旦大学回应副教授李某论文数据造假：举报属实，依法依规严肃处理",
-        "summary": "复旦大学回应副教授李某论文数据造假，认定举报属实并严肃处理。",
+        "id": "dea183aad8f5ea62b8ab",
+        "title": "澎湃回声｜国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
+        "summary": "国务院食安办对哈尔滨屠宰销售濒死猪肉事件查处挂牌督办，要求彻查到底。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34715316",
-        "publishedAt": "2026-12-17T10:56:36Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34724003",
+        "publishedAt": "2026-12-17T17:54:39Z"
       },
       {
-        "id": "a2254bf10fd044f68f6a",
-        "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
-        "summary": "商务部称中美将落实吉隆坡经贸磋商联合安排并进一步延期。",
+        "id": "18c787e01af153472706",
+        "title": "鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变",
+        "summary": "美联储副主席称紧盯能源跌势与AI基建放缓，明年利率路径或生变。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788292",
+        "publishedAt": "2026-12-17T17:54:39Z"
+      },
+      {
+        "id": "599e5d898ae874dd7960",
+        "title": "国家统计局：11月全国城镇不包含在校生16-24岁劳动力失业率为16.7%，连续三个月下降",
+        "summary": "国家统计局：11月16-24岁劳动力失业率16.7%，连续三个月下降。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34723182",
+        "publishedAt": "2026-12-17T17:54:39Z"
+      },
+      {
+        "id": "ccf98a852d0fd5d452fc",
+        "title": "圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？",
+        "summary": "圆桌讨论：2030年全国算力耗电相当于8个三峡大坝，电从哪来、账怎么算。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34715063",
+        "publishedAt": "2026-12-17T17:54:39Z"
+      },
+      {
+        "id": "3f7d1edf44fad1727a3f",
+        "title": "TikTok回应欧盟委员会罚款19.1亿欧元",
+        "summary": "TikTok回应欧盟委员会19.1亿欧元罚款，称将提起上诉。",
         "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yvj4kfrmrf",
-        "publishedAt": "2026-12-17T10:56:36Z"
+        "url": "https://news.ifeng.com/c/8yw7HQQY7lt",
+        "publishedAt": "2026-12-17T17:54:39Z"
       },
       {
-        "id": "72081316dfa367375edc",
-        "title": "特朗普对赖清德发出严重警告",
-        "summary": "特朗普对赖清德发出严重警告，涉台表态受关注。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E8%B5%96%E6%B8%85%E5%BE%B7%E5%8F%91%E5%87%BA%E4%B8%A5%E9%87%8D%E8%AD%A6%E5%91%8A",
-        "publishedAt": "2026-12-17T10:56:36Z"
+        "id": "b7b04e08c10cedd598da",
+        "title": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化",
+        "summary": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788279",
+        "publishedAt": "2026-12-17T17:54:39Z"
       },
       {
-        "id": "41598bddb7b99de7d16a",
-        "title": "美参议院法案拟禁中国汽车输美至2042年，中方发声",
-        "summary": "美参议院法案拟禁中国汽车输美至2042年，中方就此发声。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yvlZvF28f2",
-        "publishedAt": "2026-12-17T10:56:36Z"
-      },
-      {
-        "id": "b472ccf489b8ba2da6a1",
-        "title": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用",
-        "summary": "上海推动多模态智能体与AI手机、服务器、机器人、眼镜等终端深度融合。",
+        "id": "e31818aed5f107b29e48",
+        "title": "不止黑色素瘤！莫德纳mRNA癌症疫苗再传捷报",
+        "summary": "莫德纳mRNA癌症疫苗再传捷报，适应症不止黑色素瘤。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2564712",
-        "publishedAt": "2026-12-17T10:56:36Z"
+        "url": "https://www.cls.cn/detail/2565310",
+        "publishedAt": "2026-12-17T17:54:39Z"
       },
       {
-        "id": "55a5937f3407b441847a",
-        "title": "十三部门发文！核技术应用迎来政策指引 半导体、量子等赛道有望获得赋能",
-        "summary": "十三部门发文指引核技术应用，半导体、量子等赛道有望获赋能。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2564833",
-        "publishedAt": "2026-12-17T10:56:36Z"
+        "id": "6e4d6182ed95e47271cd",
+        "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
+        "summary": "芯片利好推动纳指涨1.5%，美元创21个月新高，黄金比特币双挫。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788231",
+        "publishedAt": "2026-12-17T17:54:39Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，菲律宾副总统莎拉·杜特尔特被参议院定罪免职，以色列炮击叙利亚南部致联合国维和人员死亡，欧盟与印度签署贸易协定，特朗普否决爱泼斯坦文件法案。",
+    "overview": "国际关注菲律宾副总统被罢免、欧盟对TikTok开出创纪录罚单、美国会推翻特朗普对爱泼斯坦案文件法案的否决，以及尼日利亚全国大停电。",
     "items": [
       {
         "id": "a713d4b1585ee5b7cee5",
         "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-        "summary": "菲参议院认定副总统莎拉·杜特尔特存不明财富，罢免其职并禁参选2028年总统。",
+        "summary": "菲律宾参议院裁定副总统莎拉·杜特尔特非法积累财富罪名成立，罢免并取消其2028年参选资格。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-        "publishedAt": "2026-12-17T02:38:15Z"
+        "publishedAt": "2026-12-17T07:09:39Z"
       },
       {
-        "id": "b3121059dfdea27de045",
-        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-        "summary": "以色列炮击叙利亚南部联合国阵地，致四名尼泊尔维和人员死亡，以军称误击。",
+        "id": "8a31957cef33731a4b09",
+        "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+        "summary": "尼日利亚电网两天内两度崩溃，全国陷入大停电，暴露电力基础设施长期困境。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-16T17:00:52Z"
+        "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-17T09:46:04Z"
+      },
+      {
+        "id": "3604b0b723f560985328",
+        "title": "House overrides Trump’s veto of Epstein bill – live",
+        "summary": "美国众议院以415票对5票推翻特朗普对爱泼斯坦案文件法案的否决，法案送交参议院。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+        "publishedAt": "2026-12-17T09:40:45Z"
+      },
+      {
+        "id": "3150cd7e38dfa16b14f3",
+        "title": "EU hits TikTok with record fine over addictive design",
+        "summary": "欧盟对TikTok开出创纪录19.1亿欧元罚单，指其“成瘾性设计”危害用户。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-17T05:38:00Z"
+      },
+      {
+        "id": "bbb4e35f28af69897e4d",
+        "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+        "summary": "以色列炮击叙利亚南部联合国阵地致四名尼泊尔维和人员死亡，以军称系误击。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+        "publishedAt": "2026-12-17T09:37:09Z"
       },
       {
         "id": "ce1499d704b97f00ba76",
@@ -100,44 +124,20 @@
         "publishedAt": "2026-12-16T08:12:00Z"
       },
       {
-        "id": "25b2d9d1f4f58812dea8",
-        "title": "Trump vetoes Epstein files bill minutes before deadline",
-        "summary": "特朗普在截止前数分钟否决要求公开更多爱泼斯坦文件法案，国会或推翻。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-17T01:31:08Z"
-      },
-      {
-        "id": "692083c86f1d13b84e1b",
-        "title": "US House rejects $1.15 trillion defence bill for third time",
-        "summary": "美众议院第三次否决1.15万亿美元国防授权法案，系65年来首次面临失败。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
-        "publishedAt": "2026-12-17T00:28:33Z"
-      },
-      {
-        "id": "60fe0ade11c0239280bd",
-        "title": "Nigeria hit by nationwide blackout after power grid collapse",
-        "summary": "尼日利亚全国电网崩溃致大范围停电，暴露电力行业长期困境。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-17T01:33:39Z"
-      },
-      {
-        "id": "bbb1f040383c30ddc29b",
-        "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-        "summary": "澳大利亚Woolworths遭网络攻击，市值蒸发超70亿澳元，线上购物停摆。",
+        "id": "030ebd934f5c8a035062",
+        "title": "Bank of England leaves interest rates on hold at 4%",
+        "summary": "英国央行维持利率在4%不变，投票结果出乎市场预期，凸显对经济疲弱的担忧。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-        "publishedAt": "2026-12-16T17:52:18Z"
+        "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+        "publishedAt": "2026-12-17T08:19:44Z"
       },
       {
-        "id": "99fbe79636f10f2844e7",
-        "title": "EU appoints de Cos new head of European Central Bank",
-        "summary": "欧盟任命西班牙经济学家德科斯为欧洲央行新行长，明年2月接替拉加德。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-16T16:38:00Z"
+        "id": "4e297ecf01e9dae7bca7",
+        "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
+        "summary": "美商务部长称，涉嫌英伟达芯片走私案的中国高管黄某预计将很快被起诉。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+        "publishedAt": "2026-12-17T08:36:45Z"
       }
     ]
   }
