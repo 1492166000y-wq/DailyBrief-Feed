@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T14:59:26Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T20:30:38Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦中央经济工作会议精神落实、证监会座谈会、国务院常务会议及中央农村工作会议，同时关注存储芯片、人形机器人和火箭回收等技术产业进展；日本新版安保文件引发中方强烈回应，北海道强震进展受关注。",
+    "overview": "国内时政聚焦中央农村工作会议、国常会部署与证监会座谈会，产业科技方面关注人形机器人政策、存储芯片与航天验证，日本强震及外事回应亦受关注。",
     "items": [
       {
-        "id": "b2dda416ad50e74067d2",
-        "title": "证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
-        "summary": "证监会召开专家企业家座谈会，部署贯彻中央经济工作会议精神，稳定市场预期。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566409",
-        "publishedAt": "2026-12-18T14:59:26Z"
+        "id": "9f134fb5a2c29806f833",
+        "title": "中央农村工作会议在京召开，习近平对做好“三农”工作作出重要指示",
+        "summary": "中央农村工作会议在京召开，习近平对做好“三农”工作作出重要指示。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34729447",
+        "publishedAt": "2026-12-18T20:30:38Z"
       },
       {
         "id": "3e35d88ed699e8c2fa73",
         "title": "李强主持召开国务院常务会议",
-        "summary": "李强主持召开国务院常务会议，研究部署有关重点工作。",
+        "summary": "李强主持召开国务院常务会议，部署近期重点工作。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566450",
-        "publishedAt": "2026-12-18T14:59:26Z"
+        "publishedAt": "2026-12-18T20:30:38Z"
       },
       {
-        "id": "09978c8db469c39f9be2",
-        "title": "中方回应日本新版“安保三文件”，用了4个“严重”",
-        "summary": "中方回应日本新版安保三文件，连用四个“严重”表达强烈关切。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yxsXSrIdql",
-        "publishedAt": "2026-12-18T14:59:26Z"
-      },
-      {
-        "id": "1a5c1f840c313eb8e9e6",
-        "title": "日本北海道发生7.2级地震",
-        "summary": "日本北海道发生7.2级地震，多地有明显震感，相关灾情持续更新。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%93%E5%8F%91%E7%94%9F7.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
-        "publishedAt": "2026-12-18T14:59:26Z"
-      },
-      {
-        "id": "ce0b94a44a1cb3654799",
-        "title": "三张图读懂中央农村工作会议",
-        "summary": "三张图读懂中央农村工作会议，聚焦粮食安全与乡村振兴重点部署。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7720170047288659497/",
-        "publishedAt": "2026-12-18T14:59:26Z"
+        "id": "b2dda416ad50e74067d2",
+        "title": "证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
+        "summary": "证监会贯彻中央经济工作会议精神，召开专家企业家座谈会。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566409",
+        "publishedAt": "2026-12-18T20:30:38Z"
       },
       {
         "id": "6fcdfe99eb772e8e7b1b",
         "title": "中纪委连打两“虎”",
-        "summary": "中纪委同日通报两名中管干部被查，释放持续从严反腐信号。",
+        "summary": "中纪委同日通报两名中管干部被查，持续释放从严信号。",
         "source": "今日头条",
         "url": "https://www.toutiao.com/trending/7720606975880970778/",
-        "publishedAt": "2026-12-18T14:59:26Z"
+        "publishedAt": "2026-12-18T20:30:38Z"
       },
       {
-        "id": "095722ce757bd4550869",
-        "title": "全球存储芯片市场规模今年料首破万亿美元 三星有望重返DRAM王座",
-        "summary": "机构预计全球存储芯片市场规模今年首破万亿美元，三星有望重返DRAM第一。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566157",
-        "publishedAt": "2026-12-18T14:59:26Z"
+        "id": "09978c8db469c39f9be2",
+        "title": "中方回应日本新版“安保三文件”，用了4个“严重”",
+        "summary": "中方回应日本新版“安保三文件”，连用四个“严重”表达关切。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yxsXSrIdql",
+        "publishedAt": "2026-12-18T20:30:38Z"
       },
       {
         "id": "63dac9e731de7db555e3",
         "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
-        "summary": "九部门联合发文推动人形机器人产业，放量前夜仍面临技术与成本挑战。",
+        "summary": "工信部等九部门联合发文推动人形机器人产业发展。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566458",
-        "publishedAt": "2026-12-18T14:59:26Z"
+        "publishedAt": "2026-12-18T20:30:38Z"
+      },
+      {
+        "id": "1a5c1f840c313eb8e9e6",
+        "title": "日本北海道发生7.2级地震",
+        "summary": "日本北海道发生7.2级地震，震感强烈。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%93%E5%8F%91%E7%94%9F7.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
+        "publishedAt": "2026-12-18T20:30:38Z"
+      },
+      {
+        "id": "efab6655e89dced4de67",
+        "title": "智神星一号火箭垂直起降技术验证飞行试验成功，飞行高度5公里",
+        "summary": "智神星一号火箭完成5公里垂直起降试验，技术验证成功。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34730721",
+        "publishedAt": "2026-12-18T20:30:38Z"
       }
     ]
   },
   "global": {
-    "overview": "国际重点包括美众院推翻特朗普否决、强制公开爱泼斯坦文件；乌克兰袭击克里米亚大桥；德国多州启动评估AfD禁令；英国拟废除上议院；中日在涉台贸易协议上摩擦升级。",
+    "overview": "国际要闻包括以色列加沙驻军表态、黎巴嫩维和撤离决议、乌克兰袭击刻赤铁路桥、英国上议院改革争议，以及AI研究员辞职、美欧多起司法与安全事件。",
     "items": [
       {
-        "id": "041ad3aebf6698110112",
-        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-        "summary": "美众议院推翻特朗普否决，爱泼斯坦文件公开法案自动成法，特朗普称无可隐瞒。",
+        "id": "4478a10cd7292538f51a",
+        "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+        "summary": "以色列总理称军队将留驻加沙，直至“瓦解”哈马斯。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+        "publishedAt": "2026-12-18T12:06:49Z"
+      },
+      {
+        "id": "656fd66cdacf44794c62",
+        "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+        "summary": "安理会通过决议，联合国驻黎巴嫩维和部队将在一年内分阶段撤出。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-17T21:44:39Z"
+        "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T11:57:35Z"
       },
       {
         "id": "81b2d3d171f11b8d0c47",
         "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-        "summary": "乌克兰无人机袭击连接克里米亚的刻赤铁路桥，俄方称拦截341架无人机。",
+        "summary": "乌克兰无人机袭击刻赤铁路桥，俄方称拦截341架无人机。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
         "publishedAt": "2026-12-18T05:22:23Z"
       },
       {
-        "id": "20c056a1d33a7ae5423b",
-        "title": "German states back commission to assess possible AfD ban",
-        "summary": "德国16州中12州支持成立委员会，评估宪法上禁止极右翼AfD的可能性。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T06:01:45Z"
-      },
-      {
-        "id": "396510c450542f6398e4",
-        "title": "UK PM Burnham says half-size senate to replace House of Lords",
-        "summary": "英国首相伯纳姆提出以“国家与地区参议院”取代上议院，拟缩减一半规模。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-18T02:53:00Z"
-      },
-      {
-        "id": "9aeaec15cd06018151c2",
-        "title": "China-Japan row escalating over Tokyo-Taipei trade deal",
-        "summary": "中日因东京与台北贸易协议再度交恶，高市早苗涉台言论后摩擦持续升级。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-18T06:51:00Z"
-      },
-      {
-        "id": "bb3f0b02d0a5f6f94ff1",
-        "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
-        "summary": "菲律宾副总统莎拉·杜特尔特接受弹劾裁决，被取消2028年总统参选资格。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-17T23:05:36Z"
-      },
-      {
-        "id": "27fa044ce8e2ef26ae50",
-        "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
-        "summary": "美国国会通过法案，若特朗普签署，将禁止中国汽车在美销售至至少2042年。",
+        "id": "10ab91c30f306782252d",
+        "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+        "summary": "英国首相伯纳姆坚持废除上议院计划，称英国不能成为“博物馆国家”。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
-        "publishedAt": "2026-12-17T16:44:03Z"
+        "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+        "publishedAt": "2026-12-18T09:47:02Z"
       },
       {
-        "id": "44e3793f4334d3f3e28e",
-        "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-        "summary": "Anthropic公布数百项潜在AI生物发现，并提供最高1亿美元资助相关研究。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-17T23:06:04Z"
+        "id": "8ded105ca668fdc26faf",
+        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "summary": "谷歌DeepMind顶尖AI研究员辞职，警告行业可能引发“AI切尔诺贝利”。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "publishedAt": "2026-12-18T11:37:05Z"
+      },
+      {
+        "id": "f32c5c4a3b1f0c541e13",
+        "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+        "summary": "联合国警告，赤道几内亚可能将美国驱逐出境的厄立特里亚男子遣返。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+        "publishedAt": "2026-12-18T12:06:26Z"
+      },
+      {
+        "id": "216d26f3cba7a08cadba",
+        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+        "summary": "秘鲁山体滑坡致21人死亡，厄尔尼诺引发拉美多地洪灾。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+        "publishedAt": "2026-12-18T11:23:13Z"
+      },
+      {
+        "id": "8757cb14562b881f1361",
+        "title": "Serbia raises death toll from arms factory explosions to 16 people",
+        "summary": "塞尔维亚军工厂爆炸死亡人数升至16人，欧洲专家参与安全评估。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+        "publishedAt": "2026-12-18T11:47:42Z"
       }
     ]
   }
