@@ -1,84 +1,92 @@
 {
   "version": 1,
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T14:06:57Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T18:22:38Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "今日国内时政聚焦国务院常务会议与中央农村工作会议信号，证监会座谈会及大行出资互联网基金、人形机器人产业政策等宏观经济与产业动向受关注；科技领域涉及英伟达芯片交付审查、Anthropic安全举措及芯片地缘表态。",
+    "overview": "国内聚焦金融监管、产业政策与民生动向，证监会座谈会、九部门机器人新政及三部门尊界调查结果受关注；日本防务议题与中领馆地震提醒构成周边焦点。",
     "items": [
-      {
-        "id": "3e35d88ed699e8c2fa73",
-        "title": "李强主持召开国务院常务会议",
-        "summary": "李强主持召开国务院常务会议，部署近期重点工作，释放稳增长政策信号。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566450",
-        "publishedAt": "2026-12-19T14:06:57Z"
-      },
-      {
-        "id": "bd64c5cf3d0013c534a0",
-        "title": "中央农村工作会议三大信号",
-        "summary": "中央农村工作会议释放三大信号，聚焦粮食安全与乡村振兴。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E4%B8%89%E5%A4%A7%E4%BF%A1%E5%8F%B7%23",
-        "publishedAt": "2026-12-19T14:06:57Z"
-      },
       {
         "id": "81822f5489b423f5cb18",
         "title": "【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资",
-        "summary": "证监会召开座谈会，吴清发声；工行、农行拟向中国互联网投资基金合计出资150亿元。",
+        "summary": "证监会召开座谈会，吴清就资本市场发声；工行、农行拟合计出资150亿元投向中国互联网投资基金。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566703",
-        "publishedAt": "2026-12-19T14:06:57Z"
+        "publishedAt": "2026-12-19T18:22:38Z"
       },
       {
         "id": "63dac9e731de7db555e3",
         "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
-        "summary": "工信部等九部门联合发文推进人形机器人产业，产业放量前夜仍面临多重挑战。",
+        "summary": "工信部等九部门联合发文推动人形机器人产业，产业放量前夜仍面临技术、成本与场景落地多重门槛。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566458",
-        "publishedAt": "2026-12-19T14:06:57Z"
-      },
-      {
-        "id": "b3cf39d0be437b602041",
-        "title": "俄军编制总人数超244万，普京称扩军为回应北约威胁",
-        "summary": "俄军编制总人数超244万，普京称扩军旨在回应北约威胁。",
-        "source": "凤凰网",
-        "url": "https://original.ifeng.com/c/8yyvwQ9fEDW",
-        "publishedAt": "2026-12-19T14:06:57Z"
+        "publishedAt": "2026-12-19T18:22:38Z"
       },
       {
         "id": "b38d4e7d883313b420f2",
         "title": "三部门联合调查组发布“尊界V800事件”调查结果",
-        "summary": "三部门联合调查组发布“尊界V800事件”调查结果，认定刹车设计存在问题。",
+        "summary": "三部门联合调查组公布“尊界V800事件”调查结果，确认相关车型刹车设计存在问题。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566715",
-        "publishedAt": "2026-12-19T14:06:57Z"
+        "publishedAt": "2026-12-19T18:22:38Z"
       },
       {
-        "id": "9b96767a181389a5b676",
-        "title": "特朗普：芯片是中国制造的，确切来说是中国台湾",
-        "summary": "特朗普称芯片产自中国台湾，并称不卖给中国芯片相当荒唐，涉华科技表态引发关注。",
+        "id": "d8bd81cce19538f8c88c",
+        "title": "2027年硕士研究生考试今日开考，这些新变化值得关注",
+        "summary": "2027年全国硕士研究生招生考试今日开考，报名规模与考试规则出现多项新变化。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34732981",
+        "publishedAt": "2026-12-19T18:22:38Z"
+      },
+      {
+        "id": "a3dfef513775c71d6a54",
+        "title": "多数985高校已出现本研倒挂现象",
+        "summary": "调查显示多数985高校出现本研倒挂，研究生规模超过本科生，折射高教结构与就业压力变化。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7720818658071364147/",
+        "publishedAt": "2026-12-19T18:22:38Z"
+      },
+      {
+        "id": "cacef740a9814e8d6980",
+        "title": "日本拟在广岛建大型军事基地，规模“前所未有”",
+        "summary": "日本拟在广岛建设规模“前所未有”的大型军事基地，引发外界对其防务扩张方向关注。",
         "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yyoM7CS8iK",
-        "publishedAt": "2026-12-19T14:06:57Z"
+        "url": "https://original.ifeng.com/c/8yzMrDsZEl7",
+        "publishedAt": "2026-12-19T18:22:38Z"
       },
       {
-        "id": "31a22d446c3a8364460a",
-        "title": "严控RSI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始",
-        "summary": "Anthropic宣布从下一代Opus起封锁大模型预训练研究，严控RSI风险。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788487",
-        "publishedAt": "2026-12-19T14:06:57Z"
+        "id": "6da41d444291075e41b5",
+        "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
+        "summary": "中国驻日领馆提醒，未来一周日本发生8级及以上大地震概率提高，请当地中国公民做好防范。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34741308",
+        "publishedAt": "2026-12-19T18:22:38Z"
+      },
+      {
+        "id": "23e6c6b99854c1b87b62",
+        "title": "前11月证券交易印花税攀高，距离全年历史峰值仅差84亿",
+        "summary": "前11月证券交易印花税收入攀升，距全年历史峰值仅差84亿元，反映市场交投活跃度提升。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566739",
+        "publishedAt": "2026-12-19T18:22:38Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，日本通过新版国家安全战略大幅增加防务开支并引发地区关注；特朗普对韩施压撤军威胁、对台芯片言论持续发酵；联合国批准联黎部队撤出、美国扩大贸易黑名单等事件影响广泛。",
+    "overview": "国际方面，欧洲对俄黑海袭船警惕升级，中东局势持续紧张；日本防务扩张、特朗普涉韩贸易与撤军言论引发关注，AI安全与芯片管制成科技主线。",
     "items": [
+      {
+        "id": "2e022e60a7052c07dd0b",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "summary": "罗马尼亚指控俄罗斯在黑海袭击三艘货船，一国领水内商船遇袭令欧洲安全警戒升级。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T09:22:40Z"
+      },
       {
         "id": "5bde6ac43b7b3f6daaa5",
         "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-        "summary": "日本通过新版国家安全战略，大幅增加防务开支，引发地区关注。",
+        "summary": "日本通过新版国家安全战略，大幅增加防务开支，官方称基于“强烈危机感”，引发地区关注。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-18T19:10:23Z"
@@ -86,23 +94,31 @@
       {
         "id": "8ec670f34244f97a29b3",
         "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-        "summary": "特朗普警告韩国若不消除对美贸易顺差将撤军，并称预计明年会晤金正恩。",
+        "summary": "特朗普警告韩国若不消除对美贸易顺差，美国将撤出驻韩美军，并称预计明年会晤金正恩。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
         "publishedAt": "2026-12-19T00:55:02Z"
       },
       {
-        "id": "2d5a9f68871d917bc7b7",
-        "title": "Trump calls Taiwan-made chips 'made in China'",
-        "summary": "特朗普称台湾制造芯片为“中国制造”，偏离美国长期立场，引发争议。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-18T16:08:00Z"
+        "id": "53cdfb19dd0726a62672",
+        "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+        "summary": "AI驱动的新型攻击令网络安全公司“满负荷运转”，业界预警企业将面临“非常艰难的一年”。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+        "publishedAt": "2026-12-19T09:00:41Z"
+      },
+      {
+        "id": "b484f404dfa9e346aa0c",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+        "summary": "特朗普政府据报推进向以色列提供近70亿美元进攻性武器，并向阿联酋、萨尔瓦多和格鲁吉亚军售。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+        "publishedAt": "2026-12-19T07:55:16Z"
       },
       {
         "id": "58e2dba9afcf66f77e56",
         "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-        "summary": "联合国安理会批准驻黎巴嫩维和部队明年分阶段撤出，结束近50年部署。",
+        "summary": "联合国安理会批准驻黎巴嫩维和部队明年分阶段撤出，结束近50年的部署任务。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
         "publishedAt": "2026-12-18T13:34:12Z"
@@ -110,34 +126,18 @@
       {
         "id": "7bdd0186402f48f5aa3f",
         "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-        "summary": "美国将47个实体列入贸易黑名单，包括Megaspeed印尼子公司。",
+        "summary": "美国将47个实体列入贸易黑名单，其中包括Megaspeed印尼子公司，出口管制继续扩大。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
         "publishedAt": "2026-12-18T12:53:31Z"
       },
       {
-        "id": "290a27a6884189b9076c",
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "summary": "乌克兰无人机袭击刻赤铁路桥，俄方称拦截341架，冲突持续升级。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T21:13:33Z"
-      },
-      {
-        "id": "9924e7bf14686efa557a",
-        "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-        "summary": "以色列在约旦河西岸发动大规模军事行动，关闭50个检查站并限制通行。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-        "publishedAt": "2026-12-19T00:41:21Z"
-      },
-      {
-        "id": "ed49a7afc8fb62c0d1bf",
-        "title": "France deploys police nationwide ahead of cost-of-living protests",
-        "summary": "法国在多地部署警察应对生活成本抗议，内政部禁止关键城市示威。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-        "publishedAt": "2026-12-19T05:26:57Z"
+        "id": "2d5a9f68871d917bc7b7",
+        "title": "Trump calls Taiwan-made chips 'made in China'",
+        "summary": "特朗普称台湾制造芯片为“中国制造”，偏离美国长期立场，在芯片产业引发争议。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-18T16:08:00Z"
       }
     ]
   }
