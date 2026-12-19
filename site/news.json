@@ -1,79 +1,79 @@
 {
   "version": 1,
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T07:51:26Z",
+  "generatedAt": "2026-12-19T14:06:57Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦国务院常务会议、证监会座谈会及金融支持政策，同时关注产业政策与安全事故问责。",
+    "overview": "今日国内时政聚焦国务院常务会议与中央农村工作会议信号，证监会座谈会及大行出资互联网基金、人形机器人产业政策等宏观经济与产业动向受关注；科技领域涉及英伟达芯片交付审查、Anthropic安全举措及芯片地缘表态。",
     "items": [
       {
         "id": "3e35d88ed699e8c2fa73",
         "title": "李强主持召开国务院常务会议",
-        "summary": "李强主持召开国务院常务会议，部署近期经济工作与政策落实。",
+        "summary": "李强主持召开国务院常务会议，部署近期重点工作，释放稳增长政策信号。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566450",
-        "publishedAt": "2026-12-19T07:51:26Z"
+        "publishedAt": "2026-12-19T14:06:57Z"
       },
       {
-        "id": "dd4782e4b89fbebe7df0",
-        "title": "证监会贯彻中央经济工作会议精神，召开专家企业家座谈会",
-        "summary": "证监会召开专家企业家座谈会，贯彻中央经济工作会议精神。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34732706",
-        "publishedAt": "2026-12-19T07:51:26Z"
+        "id": "bd64c5cf3d0013c534a0",
+        "title": "中央农村工作会议三大信号",
+        "summary": "中央农村工作会议释放三大信号，聚焦粮食安全与乡村振兴。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E4%B8%89%E5%A4%A7%E4%BF%A1%E5%8F%B7%23",
+        "publishedAt": "2026-12-19T14:06:57Z"
       },
       {
         "id": "81822f5489b423f5cb18",
         "title": "【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资",
-        "summary": "证监会座谈会召开，工行、农行拟合计出资150亿元支持互联网投资基金。",
+        "summary": "证监会召开座谈会，吴清发声；工行、农行拟向中国互联网投资基金合计出资150亿元。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566703",
-        "publishedAt": "2026-12-19T07:51:26Z"
+        "publishedAt": "2026-12-19T14:06:57Z"
       },
       {
         "id": "63dac9e731de7db555e3",
         "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
-        "summary": "工信部等九部门联合发文，推动人形机器人产业放量发展。",
+        "summary": "工信部等九部门联合发文推进人形机器人产业，产业放量前夜仍面临多重挑战。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566458",
-        "publishedAt": "2026-12-19T07:51:26Z"
+        "publishedAt": "2026-12-19T14:06:57Z"
       },
       {
-        "id": "5a20ee56110b25f1db4d",
-        "title": "吉林：发生重大事故县党政一把手停职",
-        "summary": "吉林规定发生重大事故县党政一把手停职，强化安全生产问责。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7720598236725346842/",
-        "publishedAt": "2026-12-19T07:51:26Z"
-      },
-      {
-        "id": "e5b2fec86cb4d7473583",
-        "title": "官方调查：尊界V800刹车设计有问题！",
-        "summary": "官方调查认定尊界V800刹车设计存在问题，三部门联合发布结果。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788482",
-        "publishedAt": "2026-12-19T07:51:26Z"
-      },
-      {
-        "id": "7e7242b314f42679c6c5",
-        "title": "本月首发45亿元熊猫债，巴西：目标是每年都在中国发行",
-        "summary": "巴西本月首发45亿元熊猫债，目标每年在中国发行。",
+        "id": "b3cf39d0be437b602041",
+        "title": "俄军编制总人数超244万，普京称扩军为回应北约威胁",
+        "summary": "俄军编制总人数超244万，普京称扩军旨在回应北约威胁。",
         "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yyvwQ9fE8r",
-        "publishedAt": "2026-12-19T07:51:26Z"
+        "url": "https://original.ifeng.com/c/8yyvwQ9fEDW",
+        "publishedAt": "2026-12-19T14:06:57Z"
       },
       {
-        "id": "23e6c6b99854c1b87b62",
-        "title": "前11月证券交易印花税攀高，距离全年历史峰值仅差84亿",
-        "summary": "前11月证券交易印花税攀高，距全年历史峰值仅差84亿元。",
+        "id": "b38d4e7d883313b420f2",
+        "title": "三部门联合调查组发布“尊界V800事件”调查结果",
+        "summary": "三部门联合调查组发布“尊界V800事件”调查结果，认定刹车设计存在问题。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566739",
-        "publishedAt": "2026-12-19T07:51:26Z"
+        "url": "https://www.cls.cn/detail/2566715",
+        "publishedAt": "2026-12-19T14:06:57Z"
+      },
+      {
+        "id": "9b96767a181389a5b676",
+        "title": "特朗普：芯片是中国制造的，确切来说是中国台湾",
+        "summary": "特朗普称芯片产自中国台湾，并称不卖给中国芯片相当荒唐，涉华科技表态引发关注。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yyoM7CS8iK",
+        "publishedAt": "2026-12-19T14:06:57Z"
+      },
+      {
+        "id": "31a22d446c3a8364460a",
+        "title": "严控RSI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始",
+        "summary": "Anthropic宣布从下一代Opus起封锁大模型预训练研究，严控RSI风险。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788487",
+        "publishedAt": "2026-12-19T14:06:57Z"
       }
     ]
   },
   "global": {
-    "overview": "国际关注日本防务政策调整、俄乌冲突升级、中东局势及美国移民与贸易政策动向。",
+    "overview": "国际方面，日本通过新版国家安全战略大幅增加防务开支并引发地区关注；特朗普对韩施压撤军威胁、对台芯片言论持续发酵；联合国批准联黎部队撤出、美国扩大贸易黑名单等事件影响广泛。",
     "items": [
       {
         "id": "5bde6ac43b7b3f6daaa5",
@@ -84,20 +84,20 @@
         "publishedAt": "2026-12-18T19:10:23Z"
       },
       {
-        "id": "44ed1713cded07593af5",
-        "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-        "summary": "日本新安全战略纳入无人机发展与装备出口，引发地区安全关注。",
+        "id": "8ec670f34244f97a29b3",
+        "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+        "summary": "特朗普警告韩国若不消除对美贸易顺差将撤军，并称预计明年会晤金正恩。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-        "publishedAt": "2026-12-18T12:47:45Z"
+        "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+        "publishedAt": "2026-12-19T00:55:02Z"
       },
       {
-        "id": "81b2d3d171f11b8d0c47",
-        "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-        "summary": "乌克兰无人机袭击刻赤铁路桥，俄方称拦截341架，冲突持续升级。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-        "publishedAt": "2026-12-18T05:22:23Z"
+        "id": "2d5a9f68871d917bc7b7",
+        "title": "Trump calls Taiwan-made chips 'made in China'",
+        "summary": "特朗普称台湾制造芯片为“中国制造”，偏离美国长期立场，引发争议。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-18T16:08:00Z"
       },
       {
         "id": "58e2dba9afcf66f77e56",
@@ -108,14 +108,6 @@
         "publishedAt": "2026-12-18T13:34:12Z"
       },
       {
-        "id": "4265bd50a1b72ef866b5",
-        "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
-        "summary": "联合国未能选出新秘书长，将任命临时负责人，古特雷斯任期将满。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-        "publishedAt": "2026-12-18T19:28:14Z"
-      },
-      {
         "id": "7bdd0186402f48f5aa3f",
         "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
         "summary": "美国将47个实体列入贸易黑名单，包括Megaspeed印尼子公司。",
@@ -124,20 +116,28 @@
         "publishedAt": "2026-12-18T12:53:31Z"
       },
       {
-        "id": "95da7ee4b94936f1a773",
-        "title": "Trump administration moves to deport 4,400 Somali refugees",
-        "summary": "特朗普政府推进驱逐4400名索马里难民，引发人权争议。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-18T23:00:00Z"
+        "id": "290a27a6884189b9076c",
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "summary": "乌克兰无人机袭击刻赤铁路桥，俄方称拦截341架，冲突持续升级。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T21:13:33Z"
       },
       {
-        "id": "2d5a9f68871d917bc7b7",
-        "title": "Trump calls Taiwan-made chips 'made in China'",
-        "summary": "特朗普称台湾制造芯片为“中国制造”，偏离美国长期立场。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-18T16:08:00Z"
+        "id": "9924e7bf14686efa557a",
+        "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+        "summary": "以色列在约旦河西岸发动大规模军事行动，关闭50个检查站并限制通行。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+        "publishedAt": "2026-12-19T00:41:21Z"
+      },
+      {
+        "id": "ed49a7afc8fb62c0d1bf",
+        "title": "France deploys police nationwide ahead of cost-of-living protests",
+        "summary": "法国在多地部署警察应对生活成本抗议，内政部禁止关键城市示威。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+        "publishedAt": "2026-12-19T05:26:57Z"
       }
     ]
   }
