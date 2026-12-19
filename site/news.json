@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T01:15:35Z",
+  "generatedAt": "2026-12-19T07:51:26Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国务院部署经济工作，证监会推动资本市场改革；日本安保文件调整引发中方强烈回应，日本央行加息。国内聚焦三农政策、产业科技进展与市场资金动向。",
+    "overview": "国内聚焦国务院常务会议、证监会座谈会及金融支持政策，同时关注产业政策与安全事故问责。",
     "items": [
       {
         "id": "3e35d88ed699e8c2fa73",
         "title": "李强主持召开国务院常务会议",
-        "summary": "李强主持召开国务院常务会议，部署落实中央经济工作会议精神，研究扩大内需、促进经济回升等举措。",
+        "summary": "李强主持召开国务院常务会议，部署近期经济工作与政策落实。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566450",
-        "publishedAt": "2026-12-19T01:15:35Z"
+        "publishedAt": "2026-12-19T07:51:26Z"
       },
       {
         "id": "dd4782e4b89fbebe7df0",
         "title": "证监会贯彻中央经济工作会议精神，召开专家企业家座谈会",
-        "summary": "证监会召开专家企业家座谈会，强调贯彻中央经济工作会议部署，提升资本市场服务实体经济质效，稳定市场预期。",
+        "summary": "证监会召开专家企业家座谈会，贯彻中央经济工作会议精神。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34732706",
-        "publishedAt": "2026-12-19T01:15:35Z"
-      },
-      {
-        "id": "09978c8db469c39f9be2",
-        "title": "中方回应日本新版“安保三文件”，用了4个“严重”",
-        "summary": "中方就日本新版“安保三文件”明确表态，连用四个“严重”，指其突破和平宪法约束、损害地区互信。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8yxsXSrIdql",
-        "publishedAt": "2026-12-19T01:15:35Z"
-      },
-      {
-        "id": "ce0b94a44a1cb3654799",
-        "title": "三张图读懂中央农村工作会议",
-        "summary": "中央农村工作会议部署明年“三农”重点任务，图解聚焦粮食安全、乡村全面振兴与农民增收。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7720170047288659497/",
-        "publishedAt": "2026-12-19T01:15:35Z"
-      },
-      {
-        "id": "63dac9e731de7db555e3",
-        "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
-        "summary": "工信部等九部门联合发文，规范人形机器人产业与应用，明确技术攻关、场景落地和安全准入方向。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566458",
-        "publishedAt": "2026-12-19T01:15:35Z"
-      },
-      {
-        "id": "6434a34cad430827fc95",
-        "title": "投票比例为7-2！日本央行加息25个基点至1.5%，创1989年泡沫经济时期以来最快的货币收紧步伐",
-        "summary": "日本央行以7比2投票加息25个基点至1.5%，为1989年泡沫时期以来最快紧缩步伐，汇率成关键考量。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788405",
-        "publishedAt": "2026-12-19T01:15:35Z"
-      },
-      {
-        "id": "efab6655e89dced4de67",
-        "title": "智神星一号火箭垂直起降技术验证飞行试验成功，飞行高度5公里",
-        "summary": "智神星一号火箭完成5公里级垂直起降飞行验证，标志可重复使用火箭技术取得新进展。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34730721",
-        "publishedAt": "2026-12-19T01:15:35Z"
+        "publishedAt": "2026-12-19T07:51:26Z"
       },
       {
         "id": "81822f5489b423f5cb18",
         "title": "【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资",
-        "summary": "证监会座谈会释放稳市场信号；工行、农行拟合计出资150亿元投向中国互联网投资基金。",
+        "summary": "证监会座谈会召开，工行、农行拟合计出资150亿元支持互联网投资基金。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566703",
-        "publishedAt": "2026-12-19T01:15:35Z"
+        "publishedAt": "2026-12-19T07:51:26Z"
+      },
+      {
+        "id": "63dac9e731de7db555e3",
+        "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
+        "summary": "工信部等九部门联合发文，推动人形机器人产业放量发展。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566458",
+        "publishedAt": "2026-12-19T07:51:26Z"
+      },
+      {
+        "id": "5a20ee56110b25f1db4d",
+        "title": "吉林：发生重大事故县党政一把手停职",
+        "summary": "吉林规定发生重大事故县党政一把手停职，强化安全生产问责。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7720598236725346842/",
+        "publishedAt": "2026-12-19T07:51:26Z"
+      },
+      {
+        "id": "e5b2fec86cb4d7473583",
+        "title": "官方调查：尊界V800刹车设计有问题！",
+        "summary": "官方调查认定尊界V800刹车设计存在问题，三部门联合发布结果。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788482",
+        "publishedAt": "2026-12-19T07:51:26Z"
+      },
+      {
+        "id": "7e7242b314f42679c6c5",
+        "title": "本月首发45亿元熊猫债，巴西：目标是每年都在中国发行",
+        "summary": "巴西本月首发45亿元熊猫债，目标每年在中国发行。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yyvwQ9fE8r",
+        "publishedAt": "2026-12-19T07:51:26Z"
+      },
+      {
+        "id": "23e6c6b99854c1b87b62",
+        "title": "前11月证券交易印花税攀高，距离全年历史峰值仅差84亿",
+        "summary": "前11月证券交易印花税攀高，距全年历史峰值仅差84亿元。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566739",
+        "publishedAt": "2026-12-19T07:51:26Z"
       }
     ]
   },
   "global": {
-    "overview": "日本通过新版安保战略并大幅增防务开支，引发地区关注；联合国批准驻黎巴嫩维和部队分阶段撤出，加沙军事态势持续。美国医疗高管遇害案宣判，欧洲安全与经贸摩擦交织。",
+    "overview": "国际关注日本防务政策调整、俄乌冲突升级、中东局势及美国移民与贸易政策动向。",
     "items": [
+      {
+        "id": "5bde6ac43b7b3f6daaa5",
+        "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+        "summary": "日本通过新版国家安全战略，大幅增加防务开支，引发地区关注。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-18T19:10:23Z"
+      },
       {
         "id": "44ed1713cded07593af5",
         "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-        "summary": "日本通过新版国家安全战略，大幅增加防务开支，纳入无人机发展与装备出口，引发地区安全关注。",
+        "summary": "日本新安全战略纳入无人机发展与装备出口，引发地区安全关注。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
         "publishedAt": "2026-12-18T12:47:45Z"
       },
       {
-        "id": "58e2dba9afcf66f77e56",
-        "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-        "summary": "联合国安理会通过决议，批准驻黎巴嫩维和部队在明年内分阶段撤出，终结近50年部署。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-        "publishedAt": "2026-12-18T13:34:12Z"
-      },
-      {
-        "id": "4478a10cd7292538f51a",
-        "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-        "summary": "以色列总理称军队将留驻加沙直至瓦解哈马斯，加沙军事态势与战后安排仍存高度不确定。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-        "publishedAt": "2026-12-18T12:06:49Z"
-      },
-      {
         "id": "81b2d3d171f11b8d0c47",
         "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-        "summary": "乌克兰无人机袭击刻赤铁路桥，俄方称拦截341架无人机，交通短暂中断，双方冲突持续升级。",
+        "summary": "乌克兰无人机袭击刻赤铁路桥，俄方称拦截341架，冲突持续升级。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
         "publishedAt": "2026-12-18T05:22:23Z"
       },
       {
-        "id": "fe4235a85995c358c6d2",
-        "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-        "summary": "枪杀联合健康保险高管的路易吉·曼吉奥内被判逾35年监禁，案件折射美国医疗体系争议。",
+        "id": "58e2dba9afcf66f77e56",
+        "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+        "summary": "联合国安理会批准驻黎巴嫩维和部队明年分阶段撤出，结束近50年部署。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-        "publishedAt": "2026-12-18T16:22:17Z"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+        "publishedAt": "2026-12-18T13:34:12Z"
+      },
+      {
+        "id": "4265bd50a1b72ef866b5",
+        "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+        "summary": "联合国未能选出新秘书长，将任命临时负责人，古特雷斯任期将满。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+        "publishedAt": "2026-12-18T19:28:14Z"
       },
       {
         "id": "7bdd0186402f48f5aa3f",
         "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-        "summary": "美国将47个实体列入贸易黑名单，包括Megaspeed印尼子公司，限制其获取先进美国技术。",
+        "summary": "美国将47个实体列入贸易黑名单，包括Megaspeed印尼子公司。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
         "publishedAt": "2026-12-18T12:53:31Z"
       },
       {
-        "id": "1ec2a4ce9331512e91fe",
-        "title": "US government to extend Trump tariff refunds to small importers",
-        "summary": "美国政府将关税退款系统扩展至小进口商，此前此类企业被排除在电子退款机制之外。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-        "publishedAt": "2026-12-18T14:14:40Z"
+        "id": "95da7ee4b94936f1a773",
+        "title": "Trump administration moves to deport 4,400 Somali refugees",
+        "summary": "特朗普政府推进驱逐4400名索马里难民，引发人权争议。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-18T23:00:00Z"
       },
       {
-        "id": "10ab91c30f306782252d",
-        "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-        "summary": "英国首相伯纳姆坚持废除上议院计划，拟设间接选举的“国家参议院”，国王曾介入表达关注。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-        "publishedAt": "2026-12-18T09:47:02Z"
+        "id": "2d5a9f68871d917bc7b7",
+        "title": "Trump calls Taiwan-made chips 'made in China'",
+        "summary": "特朗普称台湾制造芯片为“中国制造”，偏离美国长期立场。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-18T16:08:00Z"
       }
     ]
   }
