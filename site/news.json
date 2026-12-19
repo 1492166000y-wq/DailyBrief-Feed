@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-19",
-  "generatedAt": "2026-12-18T20:30:38Z",
+  "generatedAt": "2026-12-19T01:15:35Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内时政聚焦中央农村工作会议、国常会部署与证监会座谈会，产业科技方面关注人形机器人政策、存储芯片与航天验证，日本强震及外事回应亦受关注。",
+    "overview": "国务院部署经济工作，证监会推动资本市场改革；日本安保文件调整引发中方强烈回应，日本央行加息。国内聚焦三农政策、产业科技进展与市场资金动向。",
     "items": [
-      {
-        "id": "9f134fb5a2c29806f833",
-        "title": "中央农村工作会议在京召开，习近平对做好“三农”工作作出重要指示",
-        "summary": "中央农村工作会议在京召开，习近平对做好“三农”工作作出重要指示。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34729447",
-        "publishedAt": "2026-12-18T20:30:38Z"
-      },
       {
         "id": "3e35d88ed699e8c2fa73",
         "title": "李强主持召开国务院常务会议",
-        "summary": "李强主持召开国务院常务会议，部署近期重点工作。",
+        "summary": "李强主持召开国务院常务会议，部署落实中央经济工作会议精神，研究扩大内需、促进经济回升等举措。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566450",
-        "publishedAt": "2026-12-18T20:30:38Z"
+        "publishedAt": "2026-12-19T01:15:35Z"
       },
       {
-        "id": "b2dda416ad50e74067d2",
-        "title": "证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
-        "summary": "证监会贯彻中央经济工作会议精神，召开专家企业家座谈会。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566409",
-        "publishedAt": "2026-12-18T20:30:38Z"
-      },
-      {
-        "id": "6fcdfe99eb772e8e7b1b",
-        "title": "中纪委连打两“虎”",
-        "summary": "中纪委同日通报两名中管干部被查，持续释放从严信号。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7720606975880970778/",
-        "publishedAt": "2026-12-18T20:30:38Z"
+        "id": "dd4782e4b89fbebe7df0",
+        "title": "证监会贯彻中央经济工作会议精神，召开专家企业家座谈会",
+        "summary": "证监会召开专家企业家座谈会，强调贯彻中央经济工作会议部署，提升资本市场服务实体经济质效，稳定市场预期。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34732706",
+        "publishedAt": "2026-12-19T01:15:35Z"
       },
       {
         "id": "09978c8db469c39f9be2",
         "title": "中方回应日本新版“安保三文件”，用了4个“严重”",
-        "summary": "中方回应日本新版“安保三文件”，连用四个“严重”表达关切。",
+        "summary": "中方就日本新版“安保三文件”明确表态，连用四个“严重”，指其突破和平宪法约束、损害地区互信。",
         "source": "凤凰网",
         "url": "https://news.ifeng.com/c/8yxsXSrIdql",
-        "publishedAt": "2026-12-18T20:30:38Z"
+        "publishedAt": "2026-12-19T01:15:35Z"
+      },
+      {
+        "id": "ce0b94a44a1cb3654799",
+        "title": "三张图读懂中央农村工作会议",
+        "summary": "中央农村工作会议部署明年“三农”重点任务，图解聚焦粮食安全、乡村全面振兴与农民增收。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7720170047288659497/",
+        "publishedAt": "2026-12-19T01:15:35Z"
       },
       {
         "id": "63dac9e731de7db555e3",
         "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
-        "summary": "工信部等九部门联合发文推动人形机器人产业发展。",
+        "summary": "工信部等九部门联合发文，规范人形机器人产业与应用，明确技术攻关、场景落地和安全准入方向。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566458",
-        "publishedAt": "2026-12-18T20:30:38Z"
+        "publishedAt": "2026-12-19T01:15:35Z"
       },
       {
-        "id": "1a5c1f840c313eb8e9e6",
-        "title": "日本北海道发生7.2级地震",
-        "summary": "日本北海道发生7.2级地震，震感强烈。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%93%E5%8F%91%E7%94%9F7.2%E7%BA%A7%E5%9C%B0%E9%9C%87",
-        "publishedAt": "2026-12-18T20:30:38Z"
+        "id": "6434a34cad430827fc95",
+        "title": "投票比例为7-2！日本央行加息25个基点至1.5%，创1989年泡沫经济时期以来最快的货币收紧步伐",
+        "summary": "日本央行以7比2投票加息25个基点至1.5%，为1989年泡沫时期以来最快紧缩步伐，汇率成关键考量。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788405",
+        "publishedAt": "2026-12-19T01:15:35Z"
       },
       {
         "id": "efab6655e89dced4de67",
         "title": "智神星一号火箭垂直起降技术验证飞行试验成功，飞行高度5公里",
-        "summary": "智神星一号火箭完成5公里垂直起降试验，技术验证成功。",
+        "summary": "智神星一号火箭完成5公里级垂直起降飞行验证，标志可重复使用火箭技术取得新进展。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34730721",
-        "publishedAt": "2026-12-18T20:30:38Z"
+        "publishedAt": "2026-12-19T01:15:35Z"
+      },
+      {
+        "id": "81822f5489b423f5cb18",
+        "title": "【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资",
+        "summary": "证监会座谈会释放稳市场信号；工行、农行拟合计出资150亿元投向中国互联网投资基金。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566703",
+        "publishedAt": "2026-12-19T01:15:35Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻包括以色列加沙驻军表态、黎巴嫩维和撤离决议、乌克兰袭击刻赤铁路桥、英国上议院改革争议，以及AI研究员辞职、美欧多起司法与安全事件。",
+    "overview": "日本通过新版安保战略并大幅增防务开支，引发地区关注；联合国批准驻黎巴嫩维和部队分阶段撤出，加沙军事态势持续。美国医疗高管遇害案宣判，欧洲安全与经贸摩擦交织。",
     "items": [
+      {
+        "id": "44ed1713cded07593af5",
+        "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+        "summary": "日本通过新版国家安全战略，大幅增加防务开支，纳入无人机发展与装备出口，引发地区安全关注。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+        "publishedAt": "2026-12-18T12:47:45Z"
+      },
+      {
+        "id": "58e2dba9afcf66f77e56",
+        "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+        "summary": "联合国安理会通过决议，批准驻黎巴嫩维和部队在明年内分阶段撤出，终结近50年部署。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+        "publishedAt": "2026-12-18T13:34:12Z"
+      },
       {
         "id": "4478a10cd7292538f51a",
         "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-        "summary": "以色列总理称军队将留驻加沙，直至“瓦解”哈马斯。",
+        "summary": "以色列总理称军队将留驻加沙直至瓦解哈马斯，加沙军事态势与战后安排仍存高度不确定。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
         "publishedAt": "2026-12-18T12:06:49Z"
       },
       {
-        "id": "656fd66cdacf44794c62",
-        "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-        "summary": "安理会通过决议，联合国驻黎巴嫩维和部队将在一年内分阶段撤出。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T11:57:35Z"
-      },
-      {
         "id": "81b2d3d171f11b8d0c47",
         "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-        "summary": "乌克兰无人机袭击刻赤铁路桥，俄方称拦截341架无人机。",
+        "summary": "乌克兰无人机袭击刻赤铁路桥，俄方称拦截341架无人机，交通短暂中断，双方冲突持续升级。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
         "publishedAt": "2026-12-18T05:22:23Z"
       },
       {
+        "id": "fe4235a85995c358c6d2",
+        "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+        "summary": "枪杀联合健康保险高管的路易吉·曼吉奥内被判逾35年监禁，案件折射美国医疗体系争议。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+        "publishedAt": "2026-12-18T16:22:17Z"
+      },
+      {
+        "id": "7bdd0186402f48f5aa3f",
+        "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+        "summary": "美国将47个实体列入贸易黑名单，包括Megaspeed印尼子公司，限制其获取先进美国技术。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+        "publishedAt": "2026-12-18T12:53:31Z"
+      },
+      {
+        "id": "1ec2a4ce9331512e91fe",
+        "title": "US government to extend Trump tariff refunds to small importers",
+        "summary": "美国政府将关税退款系统扩展至小进口商，此前此类企业被排除在电子退款机制之外。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+        "publishedAt": "2026-12-18T14:14:40Z"
+      },
+      {
         "id": "10ab91c30f306782252d",
         "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-        "summary": "英国首相伯纳姆坚持废除上议院计划，称英国不能成为“博物馆国家”。",
+        "summary": "英国首相伯纳姆坚持废除上议院计划，拟设间接选举的“国家参议院”，国王曾介入表达关注。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
         "publishedAt": "2026-12-18T09:47:02Z"
-      },
-      {
-        "id": "8ded105ca668fdc26faf",
-        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-        "summary": "谷歌DeepMind顶尖AI研究员辞职，警告行业可能引发“AI切尔诺贝利”。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-        "publishedAt": "2026-12-18T11:37:05Z"
-      },
-      {
-        "id": "f32c5c4a3b1f0c541e13",
-        "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-        "summary": "联合国警告，赤道几内亚可能将美国驱逐出境的厄立特里亚男子遣返。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-        "publishedAt": "2026-12-18T12:06:26Z"
-      },
-      {
-        "id": "216d26f3cba7a08cadba",
-        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-        "summary": "秘鲁山体滑坡致21人死亡，厄尔尼诺引发拉美多地洪灾。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-        "publishedAt": "2026-12-18T11:23:13Z"
-      },
-      {
-        "id": "8757cb14562b881f1361",
-        "title": "Serbia raises death toll from arms factory explosions to 16 people",
-        "summary": "塞尔维亚军工厂爆炸死亡人数升至16人，欧洲专家参与安全评估。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-        "publishedAt": "2026-12-18T11:47:42Z"
       }
     ]
   }
