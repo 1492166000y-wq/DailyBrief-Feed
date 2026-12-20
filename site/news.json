@@ -1,84 +1,92 @@
 {
   "version": 1,
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T04:55:21Z",
+  "generatedAt": "2026-12-20T12:07:57Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦金融监管、中央考核巡查、司法纠错与农业建设，特朗普涉台芯片言论持续发酵，科技与产业动态受关注。",
+    "overview": "男子涉宰销病猪被采取刑事强制措施；中央考核巡查组在四川遂宁发现领导不在岗；证监会座谈与银行出资互联网投资基金；养老金将适当提高；特朗普谈美中关系；区块链等科技动态。",
     "items": [
       {
-        "id": "81822f5489b423f5cb18",
-        "title": "【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资",
-        "summary": "证监会召开座谈会，吴清发声；工行、农行合计拟向中国互联网投资基金出资150亿元。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566703",
-        "publishedAt": "2026-12-20T04:55:21Z"
+        "id": "d6bde5f58f1ef21acd5e",
+        "title": "60人涉宰销病猪被采取强制措施",
+        "summary": "黑龙江对宰销病猪问题提级调查，60人已被采取刑事强制措施。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7721304624396766730/",
+        "publishedAt": "2026-12-20T12:07:57Z"
       },
       {
         "id": "cbe3495cad8cec7791b6",
         "title": "中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报",
-        "summary": "中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报相关情况。",
+        "summary": "中央考核巡查组在四川遂宁发现领导不在岗，当地通报整改。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34742772",
-        "publishedAt": "2026-12-20T04:55:21Z"
+        "publishedAt": "2026-12-20T12:07:57Z"
       },
       {
-        "id": "007b31000663fba43a8e",
-        "title": "四人共有资产被按一人独有拍卖：三级法院不纠错，检察院介入后重审",
-        "summary": "四人共有资产被按一人独有拍卖，三级法院不纠错，检察院介入后案件获重审。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34739057",
-        "publishedAt": "2026-12-20T04:55:21Z"
-      },
-      {
-        "id": "9ce5836e9230518510dd",
-        "title": "特朗普：美国不生产芯片，芯片是中国造，来自中国台湾",
-        "summary": "特朗普称美国不生产芯片，芯片是中国造并来自中国台湾，相关言论引发关注。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34741715",
-        "publishedAt": "2026-12-20T04:55:21Z"
-      },
-      {
-        "id": "8ec300db473156c716c5",
-        "title": "一组数据感受中国经济稳健前行的底气",
-        "summary": "一组数据展现中国经济稳健前行的底气，宏观运行态势受关注。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7720170047288806953/",
-        "publishedAt": "2026-12-20T04:55:21Z"
-      },
-      {
-        "id": "07a797284450cb615daf",
-        "title": "全国高标准农田超10亿亩",
-        "summary": "全国高标准农田面积超过10亿亩，粮食安全基础进一步夯实。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E8%B6%8510%E4%BA%BF%E4%BA%A9%23",
-        "publishedAt": "2026-12-20T04:55:21Z"
-      },
-      {
-        "id": "a3515202390bf3557495",
-        "title": "99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同",
-        "summary": "硅谷大佬长文预测2027年AI十倍加速引刷屏，马斯克表示赞同。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788519",
-        "publishedAt": "2026-12-20T04:55:21Z"
-      },
-      {
-        "id": "b38d4e7d883313b420f2",
-        "title": "三部门联合调查组发布“尊界V800事件”调查结果",
-        "summary": "三部门联合调查组发布“尊界V800事件”调查结果，回应社会关切。",
+        "id": "81822f5489b423f5cb18",
+        "title": "【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资",
+        "summary": "证监会召开座谈会，吴清发声；工行、农行拟合计150亿元出资互联网投资基金。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566715",
-        "publishedAt": "2026-12-20T04:55:21Z"
+        "url": "https://www.cls.cn/detail/2566703",
+        "publishedAt": "2026-12-20T12:07:57Z"
+      },
+      {
+        "id": "3f93c0c58785b4772fdb",
+        "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+        "summary": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
+        "publishedAt": "2026-12-20T12:07:57Z"
+      },
+      {
+        "id": "576ba963d7ca55b0e362",
+        "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
+        "summary": "特朗普称不把芯片卖给生产地很荒唐，并称美中关系有史以来最好。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788518",
+        "publishedAt": "2026-12-20T12:07:57Z"
+      },
+      {
+        "id": "39acfb0ac945df11e112",
+        "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
+        "summary": "Anthropic与OpenAI力推，特朗普态度软化，美国AI监管呼之欲出。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788521",
+        "publishedAt": "2026-12-20T12:07:57Z"
+      },
+      {
+        "id": "c5e64148931b4dc71994",
+        "title": "韩文秀最新发声：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对",
+        "summary": "韩文秀称慎重出台收缩性政策，明年实施更积极财政政策，加强AI就业监测。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788526",
+        "publishedAt": "2026-12-20T12:07:57Z"
+      },
+      {
+        "id": "5db3ae30af8c94b9fb0b",
+        "title": "地方政府隐性债务于2028年底前清零",
+        "summary": "地方政府隐性债务将于2028年底前清零。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%9C%B0%E6%96%B9%E6%94%BF%E5%BA%9C%E9%9A%90%E6%80%A7%E5%80%BA%E5%8A%A1%E4%BA%8E2028%E5%B9%B4%E5%BA%95%E5%89%8D%E6%B8%85%E9%9B%B6",
+        "publishedAt": "2026-12-20T12:07:57Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻以以色列大规模抗议、美国军售与地区安全风险为主，澳大利亚网络安全事件频发，多国社会动荡与自然灾害引关注。",
+    "overview": "澳大利亚内政部遭网络攻击；以色列爆发大规模反政府抗议；黎巴嫩真主党集会；美国副总统万斯在保守派会议遭嘘；美国拟向以色列提供军售；约旦处决教堂枪击案凶手。",
     "items": [
+      {
+        "id": "76b278bbbeb4adb5af17",
+        "title": "Australia’s Department of Home Affairs hit by cyberattack",
+        "summary": "澳大利亚内政部遭网络攻击，部分在线服务下线。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+        "publishedAt": "2026-12-19T19:55:02Z"
+      },
       {
         "id": "2aa04b74fde44a6e936f",
         "title": "Thousands join Israel’s biggest protest yet against new government",
-        "summary": "以色列爆发迄今最大规模反政府抗议，警方称29名警察受伤、20多人被捕。",
+        "summary": "以色列爆发迄今最大规模反政府抗议，警方称29名警察受伤。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
         "publishedAt": "2026-12-19T18:13:56Z"
@@ -86,58 +94,50 @@
       {
         "id": "b484f404dfa9e346aa0c",
         "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-        "summary": "特朗普政府据报推进向以色列提供近70亿美元进攻性武器，并批准多国军售。",
+        "summary": "特朗普政府据报推进向以色列提供近70亿美元进攻性武器。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
         "publishedAt": "2026-12-19T07:55:16Z"
       },
       {
-        "id": "76b278bbbeb4adb5af17",
-        "title": "Australia’s Department of Home Affairs hit by cyberattack",
-        "summary": "澳大利亚内政部遭网络攻击，作为负责网络安全的政府部门部分在线服务下线。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-        "publishedAt": "2026-12-19T19:55:02Z"
-      },
-      {
-        "id": "d70f58aafebf4eb1b941",
-        "title": "Chile suspends Anglo American copper mine after pollution spill",
-        "summary": "智利因污染泄漏暂停英美资源集团洛斯布隆塞斯铜矿作业10天并启动刑事调查。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-19T13:30:00Z"
-      },
-      {
-        "id": "5261070f5a7a3d208362",
-        "title": "Serbia seeks international help to investigate factory explosion",
-        "summary": "塞尔维亚就造成16人死亡的工厂爆炸寻求国际协助调查，未排除任何原因。",
+        "id": "b1d80e9f9d687035874e",
+        "title": "Jordan executes three men over deadly church shooting",
+        "summary": "约旦就教堂枪击案处决三名男子，系近十年来最大规模处决。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T18:00:53Z"
+        "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T03:32:25Z"
       },
       {
-        "id": "418af03c8b2371114940",
-        "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-        "summary": "伊朗警告美国若恢复战斗将面临更大风险，叙利亚和尼泊尔要求追究以军袭击责任。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-        "publishedAt": "2026-12-19T16:00:26Z"
+        "id": "0776749e2ce7428f4af3",
+        "title": "JD Vance booed by young conservatives at Turning Point event",
+        "summary": "美国副总统万斯在保守派会议上遭年轻保守派嘘声。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-20T04:02:00Z"
       },
       {
-        "id": "acadf3d088680aa71c30",
-        "title": "Police fire tear gas as anti-government protests sweep France",
-        "summary": "法国反政府抗议蔓延全国，警方施放催泪瓦斯并逮捕数百人，节前维稳引关注。",
+        "id": "217051c8342460dfe37f",
+        "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+        "summary": "黎巴嫩真主党在政府总部附近集会，权力斗争加剧。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-        "publishedAt": "2026-12-19T13:53:46Z"
+        "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+        "publishedAt": "2026-12-20T03:22:57Z"
       },
       {
         "id": "5bde6ac43b7b3f6daaa5",
         "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-        "summary": "日本通过新版国家安全战略，大幅增加防务开支，官方称源于“强烈危机感”。",
+        "summary": "日本通过新版国家安全战略，大幅增加防务开支。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-18T19:10:23Z"
+      },
+      {
+        "id": "d70f58aafebf4eb1b941",
+        "title": "Chile suspends Anglo American copper mine after pollution spill",
+        "summary": "智利因污染泄漏暂停英美资源集团铜矿作业10天并启动刑事调查。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-19T13:30:00Z"
       }
     ]
   }
