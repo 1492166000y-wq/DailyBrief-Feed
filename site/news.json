@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T22:59:56Z",
+  "generatedAt": "2026-12-20T04:55:21Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "12月19日的国内要闻聚焦金融监管、产业调查与公共政策：证监会座谈会释放信号，工行农行拟投入互联网投资基金；三部门就尊界V800事件公布调查结果；研究生考试、休假政策及教育领域仍是热点。",
+    "overview": "国内要闻聚焦金融监管、中央考核巡查、司法纠错与农业建设，特朗普涉台芯片言论持续发酵，科技与产业动态受关注。",
     "items": [
       {
         "id": "81822f5489b423f5cb18",
         "title": "【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资",
-        "summary": "证监会召开座谈会，吴清发声；工行、农行拟合计出资150亿元投向中国互联网投资基金，引发市场关注。",
+        "summary": "证监会召开座谈会，吴清发声；工行、农行合计拟向中国互联网投资基金出资150亿元。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2566703",
-        "publishedAt": "2026-12-19T22:59:56Z"
-      },
-      {
-        "id": "b38d4e7d883313b420f2",
-        "title": "三部门联合调查组发布“尊界V800事件”调查结果",
-        "summary": "三部门联合调查组发布“尊界V800事件”调查结果，认定官方调查显示刹车设计存在问题。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566715",
-        "publishedAt": "2026-12-19T22:59:56Z"
-      },
-      {
-        "id": "d8bd81cce19538f8c88c",
-        "title": "2027年硕士研究生考试今日开考，这些新变化值得关注",
-        "summary": "2027年硕士研究生考试今日开考，招生与考试安排出现新变化，受到考生和高校关注。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34732981",
-        "publishedAt": "2026-12-19T22:59:56Z"
+        "publishedAt": "2026-12-20T04:55:21Z"
       },
       {
         "id": "cbe3495cad8cec7791b6",
         "title": "中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报",
-        "summary": "中央考核巡查组检查时被告知“领导都出门了”，四川遂宁就此发布通报，回应材料提供问题。",
+        "summary": "中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报相关情况。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34742772",
-        "publishedAt": "2026-12-19T22:59:56Z"
+        "publishedAt": "2026-12-20T04:55:21Z"
       },
       {
-        "id": "2f2ca085c909a5fe6dba",
-        "title": "多地鼓励一周休2.5天",
-        "summary": "多地探索鼓励一周休2.5天，相关安排涉及休假制度与消费拉动，具体落地方式各不相同。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7720214222348714003/",
-        "publishedAt": "2026-12-19T22:59:56Z"
-      },
-      {
-        "id": "31a22d446c3a8364460a",
-        "title": "严控RSI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始",
-        "summary": "Anthropic宣布对内部大模型预训练研究实施限制，从下一代Opus开始收紧相关研究参与。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788487",
-        "publishedAt": "2026-12-19T22:59:56Z"
-      },
-      {
-        "id": "6231c1443f1434cd92ff",
-        "title": "国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞",
-        "summary": "国产大飞机新开上海—澳门航线，首航由全球首架空地互联版C919执飞。",
+        "id": "007b31000663fba43a8e",
+        "title": "四人共有资产被按一人独有拍卖：三级法院不纠错，检察院介入后重审",
+        "summary": "四人共有资产被按一人独有拍卖，三级法院不纠错，检察院介入后案件获重审。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34740547",
-        "publishedAt": "2026-12-19T22:59:56Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34739057",
+        "publishedAt": "2026-12-20T04:55:21Z"
       },
       {
-        "id": "5a20ee56110b25f1db4d",
-        "title": "吉林：发生重大事故县党政一把手停职",
-        "summary": "吉林明确发生重大事故的县市党政一把手将被停职，强化安全生产责任追究。",
+        "id": "9ce5836e9230518510dd",
+        "title": "特朗普：美国不生产芯片，芯片是中国造，来自中国台湾",
+        "summary": "特朗普称美国不生产芯片，芯片是中国造并来自中国台湾，相关言论引发关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34741715",
+        "publishedAt": "2026-12-20T04:55:21Z"
+      },
+      {
+        "id": "8ec300db473156c716c5",
+        "title": "一组数据感受中国经济稳健前行的底气",
+        "summary": "一组数据展现中国经济稳健前行的底气，宏观运行态势受关注。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7720598236725346842/",
-        "publishedAt": "2026-12-19T22:59:56Z"
+        "url": "https://www.toutiao.com/trending/7720170047288806953/",
+        "publishedAt": "2026-12-20T04:55:21Z"
+      },
+      {
+        "id": "07a797284450cb615daf",
+        "title": "全国高标准农田超10亿亩",
+        "summary": "全国高标准农田面积超过10亿亩，粮食安全基础进一步夯实。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E8%B6%8510%E4%BA%BF%E4%BA%A9%23",
+        "publishedAt": "2026-12-20T04:55:21Z"
+      },
+      {
+        "id": "a3515202390bf3557495",
+        "title": "99%的人还活在过去！硅谷大佬长文刷屏“2027 AI10倍加速！”马斯克赞同",
+        "summary": "硅谷大佬长文预测2027年AI十倍加速引刷屏，马斯克表示赞同。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788519",
+        "publishedAt": "2026-12-20T04:55:21Z"
+      },
+      {
+        "id": "b38d4e7d883313b420f2",
+        "title": "三部门联合调查组发布“尊界V800事件”调查结果",
+        "summary": "三部门联合调查组发布“尊界V800事件”调查结果，回应社会关切。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566715",
+        "publishedAt": "2026-12-20T04:55:21Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，美国对拉美涉嫌贩毒船只的打击持续引发关注，法国全国性抗议与孟加拉国冲突造成伤亡；日本防务开支大增、美方向以色列军售及俄黑海袭船令地区安全形势趋紧。",
+    "overview": "国际要闻以以色列大规模抗议、美国军售与地区安全风险为主，澳大利亚网络安全事件频发，多国社会动荡与自然灾害引关注。",
     "items": [
       {
-        "id": "596cded7fca91114597c",
-        "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-        "summary": "美军在太平洋东部对一艘涉嫌贩毒船只实施打击，造成三人幸存，这是美方相关行动的最新一起。",
+        "id": "2aa04b74fde44a6e936f",
+        "title": "Thousands join Israel’s biggest protest yet against new government",
+        "summary": "以色列爆发迄今最大规模反政府抗议，警方称29名警察受伤、20多人被捕。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+        "publishedAt": "2026-12-19T18:13:56Z"
+      },
+      {
+        "id": "b484f404dfa9e346aa0c",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+        "summary": "特朗普政府据报推进向以色列提供近70亿美元进攻性武器，并批准多国军售。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-        "publishedAt": "2026-12-19T14:47:05Z"
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+        "publishedAt": "2026-12-19T07:55:16Z"
       },
       {
-        "id": "acadf3d088680aa71c30",
-        "title": "Police fire tear gas as anti-government protests sweep France",
-        "summary": "法国反政府抗议蔓延全国，警方施放催泪瓦斯并逮捕数百人，节前维稳引发关注。",
+        "id": "76b278bbbeb4adb5af17",
+        "title": "Australia’s Department of Home Affairs hit by cyberattack",
+        "summary": "澳大利亚内政部遭网络攻击，作为负责网络安全的政府部门部分在线服务下线。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-        "publishedAt": "2026-12-19T13:53:46Z"
-      },
-      {
-        "id": "df29047f1e32349beec5",
-        "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-        "summary": "孟加拉国安全部队与遭罢黜领导人哈西娜支持者发生冲突，至少五人死亡、61人受伤。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-        "publishedAt": "2026-12-19T14:00:39Z"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+        "publishedAt": "2026-12-19T19:55:02Z"
       },
       {
         "id": "d70f58aafebf4eb1b941",
         "title": "Chile suspends Anglo American copper mine after pollution spill",
-        "summary": "智利因污染泄漏暂停英美资源集团洛斯布隆塞斯铜矿作业10天，并启动刑事调查。",
+        "summary": "智利因污染泄漏暂停英美资源集团洛斯布隆塞斯铜矿作业10天并启动刑事调查。",
         "source": "DW Top Stories",
         "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
         "publishedAt": "2026-12-19T13:30:00Z"
       },
       {
+        "id": "5261070f5a7a3d208362",
+        "title": "Serbia seeks international help to investigate factory explosion",
+        "summary": "塞尔维亚就造成16人死亡的工厂爆炸寻求国际协助调查，未排除任何原因。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T18:00:53Z"
+      },
+      {
+        "id": "418af03c8b2371114940",
+        "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+        "summary": "伊朗警告美国若恢复战斗将面临更大风险，叙利亚和尼泊尔要求追究以军袭击责任。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+        "publishedAt": "2026-12-19T16:00:26Z"
+      },
+      {
+        "id": "acadf3d088680aa71c30",
+        "title": "Police fire tear gas as anti-government protests sweep France",
+        "summary": "法国反政府抗议蔓延全国，警方施放催泪瓦斯并逮捕数百人，节前维稳引关注。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+        "publishedAt": "2026-12-19T13:53:46Z"
+      },
+      {
         "id": "5bde6ac43b7b3f6daaa5",
         "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-        "summary": "日本通过新版国家安全战略，大幅增加防务开支，官方称源于“强烈危机感”，引发地区关注。",
+        "summary": "日本通过新版国家安全战略，大幅增加防务开支，官方称源于“强烈危机感”。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-18T19:10:23Z"
-      },
-      {
-        "id": "2d5a9f68871d917bc7b7",
-        "title": "Trump calls Taiwan-made chips 'made in China'",
-        "summary": "特朗普称台湾制造的芯片为“中国制造”，偏离美方长期立场，在芯片产业界引发争议。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-18T16:08:00Z"
-      },
-      {
-        "id": "2e022e60a7052c07dd0b",
-        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "summary": "罗马尼亚指控俄罗斯在黑海水域袭击三艘货船，一架F-16拦截无人机，地区安全警戒升级。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T09:22:40Z"
-      },
-      {
-        "id": "b484f404dfa9e346aa0c",
-        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-        "summary": "特朗普政府据报推进向以色列提供近70亿美元武器，并批准向阿联酋、萨尔瓦多和格鲁吉亚军售。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-        "publishedAt": "2026-12-19T07:55:16Z"
       }
     ]
   }
