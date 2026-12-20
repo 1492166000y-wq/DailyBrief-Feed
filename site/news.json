@@ -1,34 +1,18 @@
 {
   "version": 1,
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T12:07:57Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T17:18:02Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "男子涉宰销病猪被采取刑事强制措施；中央考核巡查组在四川遂宁发现领导不在岗；证监会座谈与银行出资互联网投资基金；养老金将适当提高；特朗普谈美中关系；区块链等科技动态。",
+    "overview": "国内焦点：黑龙江对哈尔滨宰销濒死病猪问题提级调查，60人被采取刑事强制措施；2027年养老金将适当提高；证监会召开座谈会，吴清发声；单抗国采规则发布；韩文秀谈明年财政政策与AI就业影响。",
     "items": [
       {
-        "id": "d6bde5f58f1ef21acd5e",
-        "title": "60人涉宰销病猪被采取强制措施",
-        "summary": "黑龙江对宰销病猪问题提级调查，60人已被采取刑事强制措施。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7721304624396766730/",
-        "publishedAt": "2026-12-20T12:07:57Z"
-      },
-      {
-        "id": "cbe3495cad8cec7791b6",
-        "title": "中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报",
-        "summary": "中央考核巡查组在四川遂宁发现领导不在岗，当地通报整改。",
+        "id": "3839728e4c67bf109ebe",
+        "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+        "summary": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，60人已被采取刑事强制措施。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34742772",
-        "publishedAt": "2026-12-20T12:07:57Z"
-      },
-      {
-        "id": "81822f5489b423f5cb18",
-        "title": "【早报】证监会召开座谈会，吴清发声；合计150亿元！工行、农行拟向中国互联网投资基金出资",
-        "summary": "证监会召开座谈会，吴清发声；工行、农行拟合计150亿元出资互联网投资基金。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566703",
-        "publishedAt": "2026-12-20T12:07:57Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34748120",
+        "publishedAt": "2026-12-20T17:18:02Z"
       },
       {
         "id": "3f93c0c58785b4772fdb",
@@ -36,45 +20,101 @@
         "summary": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
-        "publishedAt": "2026-12-20T12:07:57Z"
+        "publishedAt": "2026-12-20T17:18:02Z"
       },
       {
-        "id": "576ba963d7ca55b0e362",
-        "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
-        "summary": "特朗普称不把芯片卖给生产地很荒唐，并称美中关系有史以来最好。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788518",
-        "publishedAt": "2026-12-20T12:07:57Z"
+        "id": "9a95efc58a31541744ae",
+        "title": "周末要闻汇总：证监会召开座谈会，吴清发声；“尊界V800事件”调查结果公布",
+        "summary": "证监会召开座谈会，吴清发声；“尊界V800事件”调查结果公布。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2567016",
+        "publishedAt": "2026-12-20T17:18:02Z"
       },
       {
-        "id": "39acfb0ac945df11e112",
-        "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
-        "summary": "Anthropic与OpenAI力推，特朗普态度软化，美国AI监管呼之欲出。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788521",
-        "publishedAt": "2026-12-20T12:07:57Z"
+        "id": "719eb8f775931c6718c1",
+        "title": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量",
+        "summary": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566846",
+        "publishedAt": "2026-12-20T17:18:02Z"
       },
       {
         "id": "c5e64148931b4dc71994",
         "title": "韩文秀最新发声：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对",
-        "summary": "韩文秀称慎重出台收缩性政策，明年实施更积极财政政策，加强AI就业监测。",
+        "summary": "韩文秀：慎重出台有收缩效应的增量政策，明年实施更加积极有效的财政政策，加强AI就业影响监测。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788526",
-        "publishedAt": "2026-12-20T12:07:57Z"
+        "publishedAt": "2026-12-20T17:18:02Z"
       },
       {
-        "id": "5db3ae30af8c94b9fb0b",
-        "title": "地方政府隐性债务于2028年底前清零",
-        "summary": "地方政府隐性债务将于2028年底前清零。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%9C%B0%E6%96%B9%E6%94%BF%E5%BA%9C%E9%9A%90%E6%80%A7%E5%80%BA%E5%8A%A1%E4%BA%8E2028%E5%B9%B4%E5%BA%95%E5%89%8D%E6%B8%85%E9%9B%B6",
-        "publishedAt": "2026-12-20T12:07:57Z"
+        "id": "7482df4dfb33114d03ca",
+        "title": "今年几无可能通过了！刚刚，美国参议院未通过国防授权法（NDAA）投票，打破65年传统",
+        "summary": "美国参议院未通过国防授权法（NDAA）投票，打破65年传统。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788536",
+        "publishedAt": "2026-12-20T17:18:02Z"
+      },
+      {
+        "id": "576ba963d7ca55b0e362",
+        "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
+        "summary": "特朗普称不把芯片卖给生产它的地方很荒唐，并称美中关系有史以来最好。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788518",
+        "publishedAt": "2026-12-20T17:18:02Z"
+      },
+      {
+        "id": "a8c4decf5d2eb3fa1898",
+        "title": "英国2009年起出生者终身禁买烟",
+        "summary": "英国规定2009年起出生者终身禁买烟。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8z0xVfFGWc5",
+        "publishedAt": "2026-12-20T17:18:02Z"
       }
     ]
   },
   "global": {
-    "overview": "澳大利亚内政部遭网络攻击；以色列爆发大规模反政府抗议；黎巴嫩真主党集会；美国副总统万斯在保守派会议遭嘘；美国拟向以色列提供军售；约旦处决教堂枪击案凶手。",
+    "overview": "国际焦点：乌克兰再次袭击克里米亚大桥，黑海航运袭击激增；以色列爆发大规模反政府抗议；黎巴嫩真主党支持者集会；美国参议院未通过国防授权法；澳大利亚内政部遭网络攻击。",
     "items": [
+      {
+        "id": "8b60e92a76a9a2e15bc7",
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "summary": "乌克兰称再次袭击克里米亚大桥，铁路交通暂停，官员检查结构损伤。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T07:50:30Z"
+      },
+      {
+        "id": "4f19face8623aadf2f21",
+        "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+        "summary": "黑海及亚速海自7月以来报告超170起商船遇袭事件，航运袭击激增。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+        "publishedAt": "2026-12-20T08:46:28Z"
+      },
+      {
+        "id": "2aa4f6620eab2b3c3c6a",
+        "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+        "summary": "以色列数千人示威要求新总理艾森科特下台，暴力冲突致多名警察受伤。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-20T07:15:00Z"
+      },
+      {
+        "id": "63d3b463efce132614ea",
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "summary": "黎巴嫩真主党支持者在贝鲁特举行大规模抗议，与政府权力斗争加剧。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T07:59:49Z"
+      },
+      {
+        "id": "a6440267c50de18b83e3",
+        "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+        "summary": "美国参议院否决特朗普哥伦比亚大使人选，并搁置沙特提名。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+        "publishedAt": "2026-12-20T07:40:39Z"
+      },
       {
         "id": "76b278bbbeb4adb5af17",
         "title": "Australia’s Department of Home Affairs hit by cyberattack",
@@ -84,60 +124,20 @@
         "publishedAt": "2026-12-19T19:55:02Z"
       },
       {
-        "id": "2aa04b74fde44a6e936f",
-        "title": "Thousands join Israel’s biggest protest yet against new government",
-        "summary": "以色列爆发迄今最大规模反政府抗议，警方称29名警察受伤。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-        "publishedAt": "2026-12-19T18:13:56Z"
-      },
-      {
-        "id": "b484f404dfa9e346aa0c",
-        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-        "summary": "特朗普政府据报推进向以色列提供近70亿美元进攻性武器。",
+        "id": "d176290d73ea27cc6188",
+        "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+        "summary": "捷豹I-Pace因电池起火风险，要求车主将充电上限设为90%。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-        "publishedAt": "2026-12-19T07:55:16Z"
+        "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+        "publishedAt": "2026-12-20T07:33:54Z"
       },
       {
-        "id": "b1d80e9f9d687035874e",
-        "title": "Jordan executes three men over deadly church shooting",
-        "summary": "约旦就教堂枪击案处决三名男子，系近十年来最大规模处决。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T03:32:25Z"
-      },
-      {
-        "id": "0776749e2ce7428f4af3",
-        "title": "JD Vance booed by young conservatives at Turning Point event",
-        "summary": "美国副总统万斯在保守派会议上遭年轻保守派嘘声。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-20T04:02:00Z"
-      },
-      {
-        "id": "217051c8342460dfe37f",
-        "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-        "summary": "黎巴嫩真主党在政府总部附近集会，权力斗争加剧。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-        "publishedAt": "2026-12-20T03:22:57Z"
-      },
-      {
-        "id": "5bde6ac43b7b3f6daaa5",
-        "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-        "summary": "日本通过新版国家安全战略，大幅增加防务开支。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T19:10:23Z"
-      },
-      {
-        "id": "d70f58aafebf4eb1b941",
-        "title": "Chile suspends Anglo American copper mine after pollution spill",
-        "summary": "智利因污染泄漏暂停英美资源集团铜矿作业10天并启动刑事调查。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-19T13:30:00Z"
+        "id": "6b10e366c2995157cbfc",
+        "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+        "summary": "美媒调查称美国牛奶和牛肉中发现永久化学物质及污水污泥，风险被淡化。",
+        "source": "Hacker News",
+        "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+        "publishedAt": "2026-12-20T02:44:11Z"
       }
     ]
   }
