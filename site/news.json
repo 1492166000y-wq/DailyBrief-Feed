@@ -1,18 +1,18 @@
 {
   "version": 1,
   "date": "2026-12-21",
-  "generatedAt": "2026-12-20T17:18:02Z",
+  "generatedAt": "2026-12-20T21:33:26Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内焦点：黑龙江对哈尔滨宰销濒死病猪问题提级调查，60人被采取刑事强制措施；2027年养老金将适当提高；证监会召开座谈会，吴清发声；单抗国采规则发布；韩文秀谈明年财政政策与AI就业影响。",
+    "overview": "国内方面，黑龙江对宰销濒死病猪问题提级调查并追责，2027年养老金将适当提高，宏观政策强调财政加力与AI就业监测，A股分红与单抗国采规则受关注。",
     "items": [
       {
         "id": "3839728e4c67bf109ebe",
         "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
-        "summary": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，60人已被采取刑事强制措施。",
+        "summary": "黑龙江省委省政府对哈尔滨企业宰销濒死病猪问题提级调查，严惩违法并追责问责。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34748120",
-        "publishedAt": "2026-12-20T17:18:02Z"
+        "publishedAt": "2026-12-20T21:33:26Z"
       },
       {
         "id": "3f93c0c58785b4772fdb",
@@ -20,60 +20,60 @@
         "summary": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
-        "publishedAt": "2026-12-20T17:18:02Z"
-      },
-      {
-        "id": "9a95efc58a31541744ae",
-        "title": "周末要闻汇总：证监会召开座谈会，吴清发声；“尊界V800事件”调查结果公布",
-        "summary": "证监会召开座谈会，吴清发声；“尊界V800事件”调查结果公布。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2567016",
-        "publishedAt": "2026-12-20T17:18:02Z"
-      },
-      {
-        "id": "719eb8f775931c6718c1",
-        "title": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量",
-        "summary": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566846",
-        "publishedAt": "2026-12-20T17:18:02Z"
+        "publishedAt": "2026-12-20T21:33:26Z"
       },
       {
         "id": "c5e64148931b4dc71994",
         "title": "韩文秀最新发声：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对",
-        "summary": "韩文秀：慎重出台有收缩效应的增量政策，明年实施更加积极有效的财政政策，加强AI就业影响监测。",
+        "summary": "韩文秀称慎重出台收缩性政策，明年财政更积极有效，并加强AI就业影响监测。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788526",
-        "publishedAt": "2026-12-20T17:18:02Z"
+        "publishedAt": "2026-12-20T21:33:26Z"
       },
       {
-        "id": "7482df4dfb33114d03ca",
-        "title": "今年几无可能通过了！刚刚，美国参议院未通过国防授权法（NDAA）投票，打破65年传统",
-        "summary": "美国参议院未通过国防授权法（NDAA）投票，打破65年传统。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788536",
-        "publishedAt": "2026-12-20T17:18:02Z"
+        "id": "a720f31dcf51a9b2f225",
+        "title": "拟10派31.25元，A股大手笔分红下周落地",
+        "summary": "A股公司拟每10股派31.25元大手笔分红，下周落地。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566915",
+        "publishedAt": "2026-12-20T21:33:26Z"
       },
       {
-        "id": "576ba963d7ca55b0e362",
-        "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
-        "summary": "特朗普称不把芯片卖给生产它的地方很荒唐，并称美中关系有史以来最好。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788518",
-        "publishedAt": "2026-12-20T17:18:02Z"
+        "id": "719eb8f775931c6718c1",
+        "title": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量",
+        "summary": "单抗国采正式规则发布，收紧价格竞争边界，适应症与产能影响采购量。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566846",
+        "publishedAt": "2026-12-20T21:33:26Z"
       },
       {
-        "id": "a8c4decf5d2eb3fa1898",
-        "title": "英国2009年起出生者终身禁买烟",
-        "summary": "英国规定2009年起出生者终身禁买烟。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8z0xVfFGWc5",
-        "publishedAt": "2026-12-20T17:18:02Z"
+        "id": "23e6c6b99854c1b87b62",
+        "title": "前11月证券交易印花税攀高，距离全年历史峰值仅差84亿",
+        "summary": "前11月证券交易印花税攀高，距全年历史峰值仅差84亿元。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566739",
+        "publishedAt": "2026-12-20T21:33:26Z"
+      },
+      {
+        "id": "c0be976e7c374612f31a",
+        "title": "商务部：推动消费扩容提质，优化消费品以旧换新政策",
+        "summary": "商务部推动消费扩容提质，优化消费品以旧换新政策。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2567091",
+        "publishedAt": "2026-12-20T21:33:26Z"
+      },
+      {
+        "id": "06481f59e68d8ebe8793",
+        "title": "濒死病猪事件60人被采取刑事强制措施",
+        "summary": "濒死病猪事件60人被采取刑事强制措施，涉宰销病猪链条。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E4%BA%8B%E4%BB%B660%E4%BA%BA%E8%A2%AB%E9%87%87%E5%8F%96%E5%88%91%E4%BA%8B%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD",
+        "publishedAt": "2026-12-20T21:33:26Z"
       }
     ]
   },
   "global": {
-    "overview": "国际焦点：乌克兰再次袭击克里米亚大桥，黑海航运袭击激增；以色列爆发大规模反政府抗议；黎巴嫩真主党支持者集会；美国参议院未通过国防授权法；澳大利亚内政部遭网络攻击。",
+    "overview": "国际方面，俄乌冲突外溢至克里米亚大桥与黑海航运，以黎局势紧张，美参议院否决国防授权法案，澳大利亚遭网络攻击，智利铜矿因污染停产。",
     "items": [
       {
         "id": "8b60e92a76a9a2e15bc7",
@@ -84,52 +84,52 @@
         "publishedAt": "2026-12-20T07:50:30Z"
       },
       {
-        "id": "4f19face8623aadf2f21",
-        "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-        "summary": "黑海及亚速海自7月以来报告超170起商船遇袭事件，航运袭击激增。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-        "publishedAt": "2026-12-20T08:46:28Z"
-      },
-      {
-        "id": "2aa4f6620eab2b3c3c6a",
-        "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
-        "summary": "以色列数千人示威要求新总理艾森科特下台，暴力冲突致多名警察受伤。",
+        "id": "1394a4cecf7e8a53061d",
+        "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+        "summary": "乌克兰称对克里米亚大桥的新袭击已完全切断俄与克里米亚交通联系。",
         "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-20T07:15:00Z"
+        "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-20T11:04:00Z"
       },
       {
-        "id": "63d3b463efce132614ea",
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "summary": "黎巴嫩真主党支持者在贝鲁特举行大规模抗议，与政府权力斗争加剧。",
+        "id": "f139c20ca85fa30a8f84",
+        "title": "Serbia to seek international help over arms factory blast",
+        "summary": "塞尔维亚安全委员会同意将炸药厂爆炸调查国际化，美情报疑俄破坏。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-20T13:28:00Z"
+      },
+      {
+        "id": "84de30be1e672eb81da9",
+        "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+        "summary": "美参议院否决1.15万亿美元国防政策法案，或打破65年传统。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+        "publishedAt": "2026-12-20T12:01:23Z"
+      },
+      {
+        "id": "8a0166e98713a085cd2e",
+        "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+        "summary": "真主党支持者在贝鲁特大规模抗议，与黎政府对峙加剧。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T07:59:49Z"
+        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T08:23:27Z"
       },
       {
-        "id": "a6440267c50de18b83e3",
-        "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-        "summary": "美国参议院否决特朗普哥伦比亚大使人选，并搁置沙特提名。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-        "publishedAt": "2026-12-20T07:40:39Z"
-      },
-      {
-        "id": "76b278bbbeb4adb5af17",
-        "title": "Australia’s Department of Home Affairs hit by cyberattack",
-        "summary": "澳大利亚内政部遭网络攻击，部分在线服务下线。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-        "publishedAt": "2026-12-19T19:55:02Z"
-      },
-      {
-        "id": "d176290d73ea27cc6188",
-        "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
-        "summary": "捷豹I-Pace因电池起火风险，要求车主将充电上限设为90%。",
+        "id": "948dd6a74b110f7a4821",
+        "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+        "summary": "澳大利亚内政部等机构遭网络攻击，部分在线服务下线。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
-        "publishedAt": "2026-12-20T07:33:54Z"
+        "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+        "publishedAt": "2026-12-20T11:07:28Z"
+      },
+      {
+        "id": "9efb71bd77be1e5895f9",
+        "title": "Chile suspends Anglo American copper mine after toxic river spill",
+        "summary": "智利因英美资源铜矿污染马波乔河，下令暂停运营。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+        "publishedAt": "2026-12-20T10:09:55Z"
       },
       {
         "id": "6b10e366c2995157cbfc",
