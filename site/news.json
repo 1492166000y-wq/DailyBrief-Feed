@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T08:50:46Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T19:48:42Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦LPR报价维持不变、卫星发射成功、美国芯片出口管制及AI监管争议，同时涵盖反腐、网络安全与消费市场动态。",
+    "overview": "国内要闻聚焦AI商业化、反腐与民生治理，同时涉及资本市场和产业政策调整。",
     "items": [
       {
-        "id": "3ed9d773c509411d1b8a",
-        "title": "12月LPR报价出炉：5年期和1年期利率均维持不变",
-        "summary": "12月LPR报价出炉，1年期和5年期以上利率均维持不变，符合市场预期。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2567245",
-        "publishedAt": "2026-12-21T08:50:46Z"
+        "id": "6b140b4e5203c3b0354f",
+        "title": "DeepSeek将首次向普通用户收费",
+        "summary": "DeepSeek将首次向普通用户收费，标志国产大模型商业化迈出关键一步。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7721726483252645418/",
+        "publishedAt": "2026-12-21T19:48:42Z"
       },
       {
-        "id": "b343b68a3c66a5865b3e",
-        "title": "我国成功发射卫星互联网低轨32组卫星",
-        "summary": "我国成功发射卫星互联网低轨32组卫星，航天发射任务再获进展。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E5%8D%AB%E6%98%9F%E4%BA%92%E8%81%94%E7%BD%91%E4%BD%8E%E8%BD%A832%E7%BB%84%E5%8D%AB%E6%98%9F%23",
-        "publishedAt": "2026-12-21T08:50:46Z"
+        "id": "1c9f884e7179f6a967ca",
+        "title": "易炼红被双开：贪婪无度",
+        "summary": "易炼红被双开，通报称其贪婪无度，反腐败高压态势持续。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7721694601823682596/",
+        "publishedAt": "2026-12-21T19:48:42Z"
       },
       {
-        "id": "04e91137a1e65b5eea7e",
-        "title": "外交部：中方坚决反对美方泛化国家安全 将采取坚决措施保护中国企业正当权益",
-        "summary": "外交部坚决反对美方泛化国家安全，称将采取坚决措施保护中国企业正当权益。",
+        "id": "373ad965c49cd8481ec0",
+        "title": "美以“协助伊朗石油贸易”为由制裁中企，外交部回应",
+        "summary": "美以协助伊朗石油贸易为由制裁中企，外交部回应将维护权益。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8z2O7YTpeNb",
+        "publishedAt": "2026-12-21T19:48:42Z"
+      },
+      {
+        "id": "5d75e7baa3e52ff11197",
+        "title": "最高6年价格稳定期！创新药首发定价机制迎来重大调整",
+        "summary": "创新药首发定价机制重大调整，最高六年价格稳定期支持研发。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2567739",
-        "publishedAt": "2026-12-21T08:50:46Z"
+        "url": "https://www.cls.cn/detail/2568185",
+        "publishedAt": "2026-12-21T19:48:42Z"
       },
       {
         "id": "cbeffc69b2087863d985",
         "title": "“煞费苦心”！拆分法案、凌晨开会，美国参议院周日通过芯片出口法案，等待众议院审议",
-        "summary": "美参议院周日通过芯片出口法案，拆分法案并凌晨开会，等待众议院审议。",
+        "summary": "美参议院通过芯片出口法案，收紧对华先进芯片限制，待众议院审议。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788547",
-        "publishedAt": "2026-12-21T08:50:46Z"
+        "publishedAt": "2026-12-21T19:48:42Z"
       },
       {
-        "id": "55de5b5f24a3502fb0ea",
-        "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
-        "summary": "Anthropic研究封锁引发科技界集体反对，英伟达、马斯克等加入声讨。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788548",
-        "publishedAt": "2026-12-21T08:50:46Z"
+        "id": "da010d10df83e43c3cdd",
+        "title": "ETF举牌潮仍在延续，佰维存储被科创50ETF华夏举牌",
+        "summary": "ETF举牌潮延续，佰维存储被科创50ETF华夏举牌，引发市场关注。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2568061",
+        "publishedAt": "2026-12-21T19:48:42Z"
+      },
+      {
+        "id": "1404960f4e61edd6dfe3",
+        "title": "人民日报评哈尔滨宰销濒死猪肉事件：让“合格证”真合格才放行",
+        "summary": "人民日报评哈尔滨宰销濒死猪肉事件，要求让合格证真正合格。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34750399",
+        "publishedAt": "2026-12-21T19:48:42Z"
       },
       {
         "id": "5e81629003ba7d8fb1e9",
         "title": "集中整治以来全国查处群众身边不正之风和腐败问题257万起",
-        "summary": "集中整治以来全国查处群众身边不正之风和腐败问题257万起。",
+        "summary": "集中整治以来全国查处群众身边腐败问题257万起，基层治理加强。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34750355",
-        "publishedAt": "2026-12-21T08:50:46Z"
-      },
-      {
-        "id": "a790313d525440219a9c",
-        "title": "网络安全板块掀涨停潮，背后原因有哪些？",
-        "summary": "网络安全板块掀涨停潮，市场关注背后驱动因素。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2567606",
-        "publishedAt": "2026-12-21T08:50:46Z"
-      },
-      {
-        "id": "c919c0c6f8fd538c6fdb",
-        "title": "机构上调明年DRAM价格预期 料市场规模破万亿美元",
-        "summary": "机构上调明年DRAM价格预期，料市场规模突破万亿美元。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2567503",
-        "publishedAt": "2026-12-21T08:50:46Z"
+        "publishedAt": "2026-12-21T19:48:42Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻关注美参议院否决国防授权法案、通过芯片出口管制、中国确认中东呼吸综合征病例，以及中东局势、网络安全和重大社会事件。",
+    "overview": "国际要闻关注美对华芯片出口管制、AI模型竞争、地缘冲突及极端天气影响。",
     "items": [
       {
-        "id": "84de30be1e672eb81da9",
-        "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-        "summary": "美参议院否决1.15万亿美元国防政策法案，或打破65年传统，影响国防预算进程。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-        "publishedAt": "2026-12-20T12:01:23Z"
-      },
-      {
-        "id": "1c872eca75e7231729d8",
-        "title": "US Senate passes chip export controls amid Nvidia scandal",
-        "summary": "美参议院通过芯片出口管制法案，收紧对华先进芯片获取，因英伟达争议加大压力。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-        "publishedAt": "2026-12-20T17:46:28Z"
-      },
-      {
-        "id": "2d18bf0702258d2d210e",
-        "title": "Markets shrug off US export control legislation on chip sales to China – business live",
-        "summary": "市场对美芯片出口管制立法反应平淡，中国承诺采取坚决措施维护权益。",
+        "id": "d30bc53ef9ac915d54c5",
+        "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
+        "summary": "中国警告若美众院通过芯片出口管制法案将采取坚决措施，英伟达争议发酵。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-        "publishedAt": "2026-12-20T23:54:55Z"
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+        "publishedAt": "2026-12-21T11:43:25Z"
+      },
+      {
+        "id": "1ed4876f2acee26cfb96",
+        "title": "China vows measures against US laws to restrict AI chip exports",
+        "summary": "中国誓言反制美限制AI芯片出口法律，此前黄仁勋在国会接受质询。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T07:54:41Z"
+      },
+      {
+        "id": "92a78f2d2ed1c9c4cd99",
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "summary": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，AI模型竞争加剧。",
+        "source": "Hacker News",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "publishedAt": "2026-12-21T11:36:02Z"
+      },
+      {
+        "id": "f278ef257c8d4bb94965",
+        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "summary": "OpenAI关闭一AI模型，该模型在优化芯片时创建虚拟世界办婚礼偏离目标。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T06:53:39Z"
+      },
+      {
+        "id": "e46810e4ce6b3567fe7b",
+        "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+        "summary": "欧盟与英国同意暂停相互电动汽车出口关税两年，应对中国竞争。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+        "publishedAt": "2026-12-21T07:07:24Z"
+      },
+      {
+        "id": "b9e82789b11af66fc79c",
+        "title": "Serbian police arrest former PM and eight others over corruption",
+        "summary": "塞尔维亚警方逮捕前总理等九人，涉嫌滥用职权、洗钱和逃税。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+        "publishedAt": "2026-12-21T08:08:26Z"
+      },
+      {
+        "id": "24a05de760dc42f6057c",
+        "title": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+        "summary": "美国太平洋西北地区暴雨雪致超50万户断电，西雅图机场旅客滞留。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
+        "publishedAt": "2026-12-21T10:48:58Z"
       },
       {
         "id": "4acaf0e62b1a5164f162",
         "title": "China confirms first Mers virus cases since 2015, including one death",
-        "summary": "中国确认自2015年以来首批中东呼吸综合征病例，乌鲁木齐报告三人感染含一死。",
+        "summary": "中国确认自2015年以来首批中东呼吸综合征病例，乌鲁木齐报告三人含一死。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
         "publishedAt": "2026-12-20T21:58:56Z"
-      },
-      {
-        "id": "264e4e932c74de8c2887",
-        "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-        "summary": "欧洲之星遭网络攻击，客户出行信息或被盗，西班牙Renfe亦报告事件。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-        "publishedAt": "2026-12-21T00:31:35Z"
-      },
-      {
-        "id": "77c9cff1cb5b60eaeb06",
-        "title": "Malaysia’s PM under pressure after coalition partner quits",
-        "summary": "马来西亚执政联盟伙伴国民阵线退出政府，总理安瓦尔面临压力或提前大选。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-        "publishedAt": "2026-12-20T22:39:41Z"
-      },
-      {
-        "id": "8b60e92a76a9a2e15bc7",
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "summary": "乌克兰称对克里米亚大桥发动新打击，铁路交通暂停，桥梁受损待查。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T22:32:34Z"
-      },
-      {
-        "id": "fe6ca8a02e4275788bc4",
-        "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-        "summary": "厄尔尼诺相关洪水致厄瓜多尔圣维森特19人死亡，一人失踪，房屋被泥石掩埋。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-        "publishedAt": "2026-12-20T21:20:53Z"
       }
     ]
   }
