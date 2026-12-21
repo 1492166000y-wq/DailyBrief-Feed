@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-21",
-  "generatedAt": "2026-12-20T21:33:26Z",
+  "generatedAt": "2026-12-21T01:14:40Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内方面，黑龙江对宰销濒死病猪问题提级调查并追责，2027年养老金将适当提高，宏观政策强调财政加力与AI就业监测，A股分红与单抗国采规则受关注。",
+    "overview": "国内聚焦养老金调整、消费扩容政策及哈尔滨病猪问题调查，同时关注A股分红与上海出租车新规落地。",
     "items": [
-      {
-        "id": "3839728e4c67bf109ebe",
-        "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
-        "summary": "黑龙江省委省政府对哈尔滨企业宰销濒死病猪问题提级调查，严惩违法并追责问责。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34748120",
-        "publishedAt": "2026-12-20T21:33:26Z"
-      },
       {
         "id": "3f93c0c58785b4772fdb",
         "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-        "summary": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金。",
+        "summary": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金，惠及广大退休群体。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
-        "publishedAt": "2026-12-20T21:33:26Z"
-      },
-      {
-        "id": "c5e64148931b4dc71994",
-        "title": "韩文秀最新发声：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对",
-        "summary": "韩文秀称慎重出台收缩性政策，明年财政更积极有效，并加强AI就业影响监测。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788526",
-        "publishedAt": "2026-12-20T21:33:26Z"
-      },
-      {
-        "id": "a720f31dcf51a9b2f225",
-        "title": "拟10派31.25元，A股大手笔分红下周落地",
-        "summary": "A股公司拟每10股派31.25元大手笔分红，下周落地。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566915",
-        "publishedAt": "2026-12-20T21:33:26Z"
-      },
-      {
-        "id": "719eb8f775931c6718c1",
-        "title": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量",
-        "summary": "单抗国采正式规则发布，收紧价格竞争边界，适应症与产能影响采购量。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566846",
-        "publishedAt": "2026-12-20T21:33:26Z"
-      },
-      {
-        "id": "23e6c6b99854c1b87b62",
-        "title": "前11月证券交易印花税攀高，距离全年历史峰值仅差84亿",
-        "summary": "前11月证券交易印花税攀高，距全年历史峰值仅差84亿元。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566739",
-        "publishedAt": "2026-12-20T21:33:26Z"
+        "publishedAt": "2026-12-21T01:14:40Z"
       },
       {
         "id": "c0be976e7c374612f31a",
         "title": "商务部：推动消费扩容提质，优化消费品以旧换新政策",
-        "summary": "商务部推动消费扩容提质，优化消费品以旧换新政策。",
+        "summary": "商务部部署推动消费扩容提质，优化消费品以旧换新政策，释放内需潜力。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2567091",
-        "publishedAt": "2026-12-20T21:33:26Z"
+        "publishedAt": "2026-12-21T01:14:40Z"
       },
       {
-        "id": "06481f59e68d8ebe8793",
-        "title": "濒死病猪事件60人被采取刑事强制措施",
-        "summary": "濒死病猪事件60人被采取刑事强制措施，涉宰销病猪链条。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E4%BA%8B%E4%BB%B660%E4%BA%BA%E8%A2%AB%E9%87%87%E5%8F%96%E5%88%91%E4%BA%8B%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD",
-        "publishedAt": "2026-12-20T21:33:26Z"
+        "id": "3839728e4c67bf109ebe",
+        "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+        "summary": "黑龙江省委省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，严惩违法行为。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34748120",
+        "publishedAt": "2026-12-21T01:14:40Z"
+      },
+      {
+        "id": "a720f31dcf51a9b2f225",
+        "title": "拟10派31.25元，A股大手笔分红下周落地",
+        "summary": "A股公司拟每10股派31.25元大手笔分红，下周落地，引发市场对高分红趋势关注。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566915",
+        "publishedAt": "2026-12-21T01:14:40Z"
+      },
+      {
+        "id": "43d4658b6487e2b77949",
+        "title": "记者凌晨探访上海虹桥枢纽：出租汽车新规落地，乘客司机感受如何？",
+        "summary": "上海虹桥枢纽出租汽车新规落地首日，记者凌晨探访乘客与司机实际感受。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34748574",
+        "publishedAt": "2026-12-21T01:14:40Z"
+      },
+      {
+        "id": "c5e64148931b4dc71994",
+        "title": "韩文秀最新发声：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对",
+        "summary": "韩文秀称慎重出台有收缩效应的增量政策，明年实施更积极有效财政政策，加强AI就业监测。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788526",
+        "publishedAt": "2026-12-21T01:14:40Z"
+      },
+      {
+        "id": "719eb8f775931c6718c1",
+        "title": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量",
+        "summary": "单抗国采正式规则发布，价格竞争边界收紧，适应症与产能影响采购量。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2566846",
+        "publishedAt": "2026-12-21T01:14:40Z"
+      },
+      {
+        "id": "39acfb0ac945df11e112",
+        "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
+        "summary": "Anthropic与OpenAI力推，特朗普态度软化，美国AI监管框架呼之欲出。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788521",
+        "publishedAt": "2026-12-21T01:14:40Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，俄乌冲突外溢至克里米亚大桥与黑海航运，以黎局势紧张，美参议院否决国防授权法案，澳大利亚遭网络攻击，智利铜矿因污染停产。",
+    "overview": "国际关注美参院国防授权法案未通过、对华芯片出口管制立法、黎巴嫩真主党抗议与以色列政局动荡，以及克里米亚大桥遇袭等地缘冲突。",
     "items": [
-      {
-        "id": "8b60e92a76a9a2e15bc7",
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "summary": "乌克兰称再次袭击克里米亚大桥，铁路交通暂停，官员检查结构损伤。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T07:50:30Z"
-      },
-      {
-        "id": "1394a4cecf7e8a53061d",
-        "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-        "summary": "乌克兰称对克里米亚大桥的新袭击已完全切断俄与克里米亚交通联系。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-20T11:04:00Z"
-      },
-      {
-        "id": "f139c20ca85fa30a8f84",
-        "title": "Serbia to seek international help over arms factory blast",
-        "summary": "塞尔维亚安全委员会同意将炸药厂爆炸调查国际化，美情报疑俄破坏。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-20T13:28:00Z"
-      },
       {
         "id": "84de30be1e672eb81da9",
         "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-        "summary": "美参议院否决1.15万亿美元国防政策法案，或打破65年传统。",
+        "summary": "美参议院否决1.15万亿美元国防政策法案，或打破65年传统，影响国防预算进程。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
         "publishedAt": "2026-12-20T12:01:23Z"
       },
       {
-        "id": "8a0166e98713a085cd2e",
-        "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-        "summary": "真主党支持者在贝鲁特大规模抗议，与黎政府对峙加剧。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T08:23:27Z"
+        "id": "8c11a1cbbd8139e4d1e2",
+        "title": "US Senate passes export-control bill amid Nvidia concerns",
+        "summary": "美参议院通过出口管制法案，收紧对华先进芯片获取，因英伟达相关争议压力加大。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+        "publishedAt": "2026-12-20T16:19:42Z"
       },
       {
-        "id": "948dd6a74b110f7a4821",
-        "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-        "summary": "澳大利亚内政部等机构遭网络攻击，部分在线服务下线。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-        "publishedAt": "2026-12-20T11:07:28Z"
+        "id": "8b60e92a76a9a2e15bc7",
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "summary": "乌克兰称对克里米亚大桥发动新袭击，铁路交通中断，俄方桥梁受损待查。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-20T14:19:15Z"
+      },
+      {
+        "id": "b03ea8de5b9cf61de777",
+        "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+        "summary": "真主党支持者在贝鲁特大规模抗议，反对政府解除武装，集会尾声发生枪击致一死多伤。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-20T07:40:00Z"
+      },
+      {
+        "id": "2aa4f6620eab2b3c3c6a",
+        "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+        "summary": "以色列总理艾森科特称不会向暴力屈服，内塔尼亚胡支持者持续抗议要求其下台。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-20T07:15:00Z"
+      },
+      {
+        "id": "03a31ac7de14a0b62b8e",
+        "title": "Cyberattack targets Libya’s government websites, disrupts services",
+        "summary": "利比亚政府网站遭网络攻击，部分服务中断，技术团队调查来源与影响尚不明确。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+        "publishedAt": "2026-12-20T16:37:47Z"
       },
       {
         "id": "9efb71bd77be1e5895f9",
         "title": "Chile suspends Anglo American copper mine after toxic river spill",
-        "summary": "智利因英美资源铜矿污染马波乔河，下令暂停运营。",
+        "summary": "智利因英美资源铜矿污染马波乔河，下令暂停运营，引发环境与矿业监管关注。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
         "publishedAt": "2026-12-20T10:09:55Z"
       },
       {
-        "id": "6b10e366c2995157cbfc",
-        "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-        "summary": "美媒调查称美国牛奶和牛肉中发现永久化学物质及污水污泥，风险被淡化。",
-        "source": "Hacker News",
-        "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-        "publishedAt": "2026-12-20T02:44:11Z"
+        "id": "b339d4025557b4a63fa8",
+        "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+        "summary": "真主党领导人称以色列近两年致1万人死亡、3万人受伤，地区冲突伤亡持续扩大。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+        "publishedAt": "2026-12-20T16:51:23Z"
       }
     ]
   }
