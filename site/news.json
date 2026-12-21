@@ -1,79 +1,79 @@
 {
   "version": 1,
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T01:14:40Z",
+  "generatedAt": "2026-12-21T08:50:46Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦养老金调整、消费扩容政策及哈尔滨病猪问题调查，同时关注A股分红与上海出租车新规落地。",
+    "overview": "国内要闻聚焦LPR报价维持不变、卫星发射成功、美国芯片出口管制及AI监管争议，同时涵盖反腐、网络安全与消费市场动态。",
     "items": [
       {
-        "id": "3f93c0c58785b4772fdb",
-        "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-        "summary": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金，惠及广大退休群体。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
-        "publishedAt": "2026-12-21T01:14:40Z"
-      },
-      {
-        "id": "c0be976e7c374612f31a",
-        "title": "商务部：推动消费扩容提质，优化消费品以旧换新政策",
-        "summary": "商务部部署推动消费扩容提质，优化消费品以旧换新政策，释放内需潜力。",
+        "id": "3ed9d773c509411d1b8a",
+        "title": "12月LPR报价出炉：5年期和1年期利率均维持不变",
+        "summary": "12月LPR报价出炉，1年期和5年期以上利率均维持不变，符合市场预期。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2567091",
-        "publishedAt": "2026-12-21T01:14:40Z"
+        "url": "https://www.cls.cn/detail/2567245",
+        "publishedAt": "2026-12-21T08:50:46Z"
       },
       {
-        "id": "3839728e4c67bf109ebe",
-        "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
-        "summary": "黑龙江省委省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，严惩违法行为。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34748120",
-        "publishedAt": "2026-12-21T01:14:40Z"
+        "id": "b343b68a3c66a5865b3e",
+        "title": "我国成功发射卫星互联网低轨32组卫星",
+        "summary": "我国成功发射卫星互联网低轨32组卫星，航天发射任务再获进展。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E5%8D%AB%E6%98%9F%E4%BA%92%E8%81%94%E7%BD%91%E4%BD%8E%E8%BD%A832%E7%BB%84%E5%8D%AB%E6%98%9F%23",
+        "publishedAt": "2026-12-21T08:50:46Z"
       },
       {
-        "id": "a720f31dcf51a9b2f225",
-        "title": "拟10派31.25元，A股大手笔分红下周落地",
-        "summary": "A股公司拟每10股派31.25元大手笔分红，下周落地，引发市场对高分红趋势关注。",
+        "id": "04e91137a1e65b5eea7e",
+        "title": "外交部：中方坚决反对美方泛化国家安全 将采取坚决措施保护中国企业正当权益",
+        "summary": "外交部坚决反对美方泛化国家安全，称将采取坚决措施保护中国企业正当权益。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566915",
-        "publishedAt": "2026-12-21T01:14:40Z"
+        "url": "https://www.cls.cn/detail/2567739",
+        "publishedAt": "2026-12-21T08:50:46Z"
       },
       {
-        "id": "43d4658b6487e2b77949",
-        "title": "记者凌晨探访上海虹桥枢纽：出租汽车新规落地，乘客司机感受如何？",
-        "summary": "上海虹桥枢纽出租汽车新规落地首日，记者凌晨探访乘客与司机实际感受。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34748574",
-        "publishedAt": "2026-12-21T01:14:40Z"
-      },
-      {
-        "id": "c5e64148931b4dc71994",
-        "title": "韩文秀最新发声：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对",
-        "summary": "韩文秀称慎重出台有收缩效应的增量政策，明年实施更积极有效财政政策，加强AI就业监测。",
+        "id": "cbeffc69b2087863d985",
+        "title": "“煞费苦心”！拆分法案、凌晨开会，美国参议院周日通过芯片出口法案，等待众议院审议",
+        "summary": "美参议院周日通过芯片出口法案，拆分法案并凌晨开会，等待众议院审议。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788526",
-        "publishedAt": "2026-12-21T01:14:40Z"
+        "url": "https://wallstreetcn.com/articles/3788547",
+        "publishedAt": "2026-12-21T08:50:46Z"
       },
       {
-        "id": "719eb8f775931c6718c1",
-        "title": "单抗国采正式规则发布：价格竞争边界收紧，适应症与产能影响采购量",
-        "summary": "单抗国采正式规则发布，价格竞争边界收紧，适应症与产能影响采购量。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2566846",
-        "publishedAt": "2026-12-21T01:14:40Z"
-      },
-      {
-        "id": "39acfb0ac945df11e112",
-        "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
-        "summary": "Anthropic与OpenAI力推，特朗普态度软化，美国AI监管框架呼之欲出。",
+        "id": "55de5b5f24a3502fb0ea",
+        "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
+        "summary": "Anthropic研究封锁引发科技界集体反对，英伟达、马斯克等加入声讨。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788521",
-        "publishedAt": "2026-12-21T01:14:40Z"
+        "url": "https://wallstreetcn.com/articles/3788548",
+        "publishedAt": "2026-12-21T08:50:46Z"
+      },
+      {
+        "id": "5e81629003ba7d8fb1e9",
+        "title": "集中整治以来全国查处群众身边不正之风和腐败问题257万起",
+        "summary": "集中整治以来全国查处群众身边不正之风和腐败问题257万起。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34750355",
+        "publishedAt": "2026-12-21T08:50:46Z"
+      },
+      {
+        "id": "a790313d525440219a9c",
+        "title": "网络安全板块掀涨停潮，背后原因有哪些？",
+        "summary": "网络安全板块掀涨停潮，市场关注背后驱动因素。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2567606",
+        "publishedAt": "2026-12-21T08:50:46Z"
+      },
+      {
+        "id": "c919c0c6f8fd538c6fdb",
+        "title": "机构上调明年DRAM价格预期 料市场规模破万亿美元",
+        "summary": "机构上调明年DRAM价格预期，料市场规模突破万亿美元。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2567503",
+        "publishedAt": "2026-12-21T08:50:46Z"
       }
     ]
   },
   "global": {
-    "overview": "国际关注美参院国防授权法案未通过、对华芯片出口管制立法、黎巴嫩真主党抗议与以色列政局动荡，以及克里米亚大桥遇袭等地缘冲突。",
+    "overview": "国际要闻关注美参议院否决国防授权法案、通过芯片出口管制、中国确认中东呼吸综合征病例，以及中东局势、网络安全和重大社会事件。",
     "items": [
       {
         "id": "84de30be1e672eb81da9",
@@ -84,60 +84,60 @@
         "publishedAt": "2026-12-20T12:01:23Z"
       },
       {
-        "id": "8c11a1cbbd8139e4d1e2",
-        "title": "US Senate passes export-control bill amid Nvidia concerns",
-        "summary": "美参议院通过出口管制法案，收紧对华先进芯片获取，因英伟达相关争议压力加大。",
+        "id": "1c872eca75e7231729d8",
+        "title": "US Senate passes chip export controls amid Nvidia scandal",
+        "summary": "美参议院通过芯片出口管制法案，收紧对华先进芯片获取，因英伟达争议加大压力。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+        "publishedAt": "2026-12-20T17:46:28Z"
+      },
+      {
+        "id": "2d18bf0702258d2d210e",
+        "title": "Markets shrug off US export control legislation on chip sales to China – business live",
+        "summary": "市场对美芯片出口管制立法反应平淡，中国承诺采取坚决措施维护权益。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-        "publishedAt": "2026-12-20T16:19:42Z"
+        "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+        "publishedAt": "2026-12-20T23:54:55Z"
+      },
+      {
+        "id": "4acaf0e62b1a5164f162",
+        "title": "China confirms first Mers virus cases since 2015, including one death",
+        "summary": "中国确认自2015年以来首批中东呼吸综合征病例，乌鲁木齐报告三人感染含一死。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+        "publishedAt": "2026-12-20T21:58:56Z"
+      },
+      {
+        "id": "264e4e932c74de8c2887",
+        "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+        "summary": "欧洲之星遭网络攻击，客户出行信息或被盗，西班牙Renfe亦报告事件。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+        "publishedAt": "2026-12-21T00:31:35Z"
+      },
+      {
+        "id": "77c9cff1cb5b60eaeb06",
+        "title": "Malaysia’s PM under pressure after coalition partner quits",
+        "summary": "马来西亚执政联盟伙伴国民阵线退出政府，总理安瓦尔面临压力或提前大选。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+        "publishedAt": "2026-12-20T22:39:41Z"
       },
       {
         "id": "8b60e92a76a9a2e15bc7",
         "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "summary": "乌克兰称对克里米亚大桥发动新袭击，铁路交通中断，俄方桥梁受损待查。",
+        "summary": "乌克兰称对克里米亚大桥发动新打击，铁路交通暂停，桥梁受损待查。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T14:19:15Z"
+        "publishedAt": "2026-12-20T22:32:34Z"
       },
       {
-        "id": "b03ea8de5b9cf61de777",
-        "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-        "summary": "真主党支持者在贝鲁特大规模抗议，反对政府解除武装，集会尾声发生枪击致一死多伤。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-20T07:40:00Z"
-      },
-      {
-        "id": "2aa4f6620eab2b3c3c6a",
-        "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
-        "summary": "以色列总理艾森科特称不会向暴力屈服，内塔尼亚胡支持者持续抗议要求其下台。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-20T07:15:00Z"
-      },
-      {
-        "id": "03a31ac7de14a0b62b8e",
-        "title": "Cyberattack targets Libya’s government websites, disrupts services",
-        "summary": "利比亚政府网站遭网络攻击，部分服务中断，技术团队调查来源与影响尚不明确。",
+        "id": "fe6ca8a02e4275788bc4",
+        "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+        "summary": "厄尔尼诺相关洪水致厄瓜多尔圣维森特19人死亡，一人失踪，房屋被泥石掩埋。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-        "publishedAt": "2026-12-20T16:37:47Z"
-      },
-      {
-        "id": "9efb71bd77be1e5895f9",
-        "title": "Chile suspends Anglo American copper mine after toxic river spill",
-        "summary": "智利因英美资源铜矿污染马波乔河，下令暂停运营，引发环境与矿业监管关注。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-        "publishedAt": "2026-12-20T10:09:55Z"
-      },
-      {
-        "id": "b339d4025557b4a63fa8",
-        "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-        "summary": "真主党领导人称以色列近两年致1万人死亡、3万人受伤，地区冲突伤亡持续扩大。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-        "publishedAt": "2026-12-20T16:51:23Z"
+        "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+        "publishedAt": "2026-12-20T21:20:53Z"
       }
     ]
   }
