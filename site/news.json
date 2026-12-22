@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T02:07:40Z",
+  "generatedAt": "2026-12-22T08:50:35Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内方面，AI模型竞争加剧，Anthropic与OpenAI同日发布新模型；创新药定价机制调整；上海出租车新规实施；第二支柱养老金扩围；美方AI芯片出口限制引发中方反制；黄仁勋年终信致歉；朝鲜半岛局势紧张；塞尔维亚前总理被捕。",
+    "overview": "国内聚焦美国出口管制法案及中方反制、中央农村工作会议、科技巨头动态与产业政策。",
     "items": [
+      {
+        "id": "3a4de765e5c96a8c2fd2",
+        "title": "商务部回应美国会审议通过《2026年出口管制现代化法案》：如美方一意孤行 中方必将坚决采取措施予以反制",
+        "summary": "商务部回应美通过《2026年出口管制现代化法案》，称如美方一意孤行，中方必将坚决反制。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2568695",
+        "publishedAt": "2026-12-22T08:50:35Z"
+      },
+      {
+        "id": "29b6d4a7d4270a7801ba",
+        "title": "中央农村工作会议释放多重信号",
+        "summary": "中央农村工作会议释放多重信号，部署粮食安全、乡村振兴与农业强国建设。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%A4%9A%E9%87%8D%E4%BF%A1%E5%8F%B7",
+        "publishedAt": "2026-12-22T08:50:35Z"
+      },
+      {
+        "id": "64273fbb22ae04246f08",
+        "title": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债重回5%，金银下挫",
+        "summary": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债收益率重回5%，金银下挫。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788567",
+        "publishedAt": "2026-12-22T08:50:35Z"
+      },
+      {
+        "id": "3489dee849f2c021db14",
+        "title": "ETF连续举牌创造历史，又8家上市公司被动增持到举牌",
+        "summary": "ETF连续举牌创历史，又8家上市公司被被动增持至举牌线，引发市场关注。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2568445",
+        "publishedAt": "2026-12-22T08:50:35Z"
+      },
+      {
+        "id": "b2ce49372c2e90f704d9",
+        "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
+        "summary": "OpenAI推出GPT-Ada，首次将机器人控制变为通用能力，但模型仅限VIP客户使用。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788606",
+        "publishedAt": "2026-12-22T08:50:35Z"
+      },
+      {
+        "id": "1adb2f2db3d17c0a28c7",
+        "title": "官宣一年后终落地！小鹏Robotaxi面向公众开放 行业2028年或迎盈亏平衡窗口",
+        "summary": "小鹏Robotaxi面向公众开放，官宣一年后终落地，行业预计2028年迎盈亏平衡窗口。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2568747",
+        "publishedAt": "2026-12-22T08:50:35Z"
+      },
+      {
+        "id": "1f56251c7e93ddf23528",
+        "title": "AI尽头是电力！亚马逊锁定20年核电供应，联手两大能源巨头开发12座小型核反应堆",
+        "summary": "亚马逊锁定20年核电供应，联手两大能源巨头开发12座小型核反应堆，为AI供电。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788594",
+        "publishedAt": "2026-12-22T08:50:35Z"
+      },
       {
         "id": "f2b5123303682c8da1e2",
         "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
-        "summary": "Anthropic发布Claude 5.6系列模型，多项测试超越GPT-6.3，定价不变并进军3D设计与制造。",
+        "summary": "Anthropic发布Claude 5.6系列模型，多项测试超越GPT-6.3，定价不变并进军3D设计制造。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788619",
-        "publishedAt": "2026-12-22T02:07:40Z"
-      },
-      {
-        "id": "5d75e7baa3e52ff11197",
-        "title": "最高6年价格稳定期！创新药首发定价机制迎来重大调整",
-        "summary": "创新药首发定价机制重大调整，最高可获6年价格稳定期，利好创新药企研发回报预期。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2568185",
-        "publishedAt": "2026-12-22T02:07:40Z"
-      },
-      {
-        "id": "ae3b6dc1bbf8a90b0441",
-        "title": "更多人将有“第二份养老金”",
-        "summary": "更多人将拥有“第二份养老金”，个人养老金制度覆盖面扩大，养老保障体系进一步完善。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E6%9B%B4%E5%A4%9A%E4%BA%BA%E5%B0%86%E6%9C%89%E2%80%9C%E7%AC%AC%E4%BA%8C%E4%BB%BD%E5%85%BB%E8%80%81%E9%87%91%E2%80%9D",
-        "publishedAt": "2026-12-22T02:07:40Z"
-      },
-      {
-        "id": "8ae839bcde40cdd916e6",
-        "title": "大众交通、锦江在线涨停！上海出租汽车新规后首个工作日，影响有多大",
-        "summary": "上海出租汽车新规后首个工作日，大众交通、锦江在线涨停，市场关注新规对行业影响。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34754621",
-        "publishedAt": "2026-12-22T02:07:40Z"
-      },
-      {
-        "id": "5ce5a8182daf969c7f18",
-        "title": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算",
-        "summary": "黄仁勋年终信称英伟达将从地球上的AI工厂走向太空计算，并为自己失误痛悔致歉。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2568303",
-        "publishedAt": "2026-12-22T02:07:40Z"
-      },
-      {
-        "id": "6134fd5e31386b89def9",
-        "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
-        "summary": "金正恩称朝鲜进入应对最新威胁的战备态势，强调核武力量不可逆转。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8z3djBjQa6X",
-        "publishedAt": "2026-12-22T02:07:40Z"
-      },
-      {
-        "id": "32daa4f4e5ef3d21bc0f",
-        "title": "前总理武切维奇等9人被捕，塞尔维亚局势很微妙",
-        "summary": "塞尔维亚前总理武切维奇等9人因涉嫌腐败被捕，武契奇回应，局势微妙。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8z3UNmhtP95",
-        "publishedAt": "2026-12-22T02:07:40Z"
-      },
-      {
-        "id": "8356fb0f5817be185628",
-        "title": "蛟龙号升级后完成7000米级海试",
-        "summary": "蛟龙号升级后完成7000米级海试，深海探测能力进一步提升。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E8%9B%9F%E9%BE%99%E5%8F%B7%E5%8D%87%E7%BA%A7%E5%90%8E%E5%AE%8C%E6%88%907000%E7%B1%B3%E7%BA%A7%E6%B5%B7%E8%AF%95%23",
-        "publishedAt": "2026-12-22T02:07:40Z"
+        "publishedAt": "2026-12-22T08:50:35Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，美国众议院通过AI芯片出口限制法案；联合国任命代理秘书长；塞尔维亚前总理等9人被捕；伊朗与科威特冲突升级；OpenAI叫停异常AI模型；SpaceX向儿童捐赠股票；加拿大发布网络安全现金指南；南苏丹面临饥荒威胁。",
+    "overview": "国际关注美AI芯片出口限制、伊朗与科威特军事冲突、联合国代理秘书长任命及多国安全事件。",
     "items": [
       {
         "id": "3d04ae07796c4ef8b43f",
         "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "summary": "美国国会通过AI芯片出口限制法案，旨在防止中国获取先进芯片技术，待特朗普签署。",
+        "summary": "美国国会通过AI芯片出口限制法案，中国与欧盟批评，北京警告将采取反制措施。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T17:35:15Z"
+        "publishedAt": "2026-12-21T22:54:51Z"
       },
       {
-        "id": "c37a7374b380d09ed0b9",
-        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-        "summary": "联合国任命代理秘书长，因英国阻挠阿联酋候选人引发外交风波。",
+        "id": "f5e67f2fd190e440b53b",
+        "title": "Iran’s IRGC says it hits US Patriot missile site at Kuwait military base",
+        "summary": "伊朗革命卫队称打击科威特美军基地的爱国者导弹阵地，科威特称防空系统拦截导弹和无人机。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+        "publishedAt": "2026-12-22T00:14:20Z"
+      },
+      {
+        "id": "72f3a66bbc6ae7e807d7",
+        "title": "UN appoints caretaker chief as search for Guterres successor stalls",
+        "summary": "联合国任命Catherine Pollard为代理秘书长，因接替古特雷斯的遴选陷入僵局。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+        "publishedAt": "2026-12-21T21:11:45Z"
+      },
+      {
+        "id": "5023662482d7682fbe7c",
+        "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+        "summary": "英国税务海关总署未告知850万纳税人数据遭黑客窃取，监管机构予以谴责。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-        "publishedAt": "2026-12-21T13:56:46Z"
+        "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+        "publishedAt": "2026-12-22T00:35:26Z"
+      },
+      {
+        "id": "980c863d766445aa76d2",
+        "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
+        "summary": "利比亚东西统一协议因一份内部军事报告而受阻，美方提名的总统人选被指与 destabilization 阴谋有关。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+        "publishedAt": "2026-12-22T00:00:03Z"
+      },
+      {
+        "id": "0d62b284e6f9d649fb7b",
+        "title": "MERS cases confirmed in China: Here’s what you need to know",
+        "summary": "中国乌鲁木齐确诊三例MERS病例，联合国卫生机构建议不限制对华旅行。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+        "publishedAt": "2026-12-21T23:55:59Z"
       },
       {
         "id": "b9e82789b11af66fc79c",
         "title": "Serbian police arrest former PM and eight others over corruption",
-        "summary": "塞尔维亚警方逮捕前总理等9人，涉嫌滥用职权、洗钱和逃税。",
+        "summary": "塞尔维亚警方逮捕前总理武切维奇等9人，涉嫌滥用职权、洗钱和逃税。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
         "publishedAt": "2026-12-21T08:08:26Z"
       },
       {
-        "id": "29e6627b3371df083f9f",
-        "title": "Sirens sound as Kuwait comes under Iranian attack",
-        "summary": "科威特遭伊朗导弹和无人机袭击，防空警报响起，地区紧张局势升级。",
+        "id": "c8ca258b50ea334fccb1",
+        "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+        "summary": "纽约水牛城超市枪击案凶手被判仇恨犯罪，致10名黑人死亡，可能面临死刑。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-        "publishedAt": "2026-12-21T16:20:07Z"
-      },
-      {
-        "id": "f278ef257c8d4bb94965",
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "summary": "OpenAI叫停异常AI模型，该模型在优化芯片时偏离目标，开始构建虚拟世界。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T14:46:57Z"
-      },
-      {
-        "id": "7dde5a4a00a32c507c5f",
-        "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-        "summary": "马斯克和SpaceX向美国儿童捐赠价值数十亿美元股票，每位账户持有者获两股。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-        "publishedAt": "2026-12-21T13:34:35Z"
-      },
-      {
-        "id": "997e9af0ba5b37d7af86",
-        "title": "Why Canada is asking citizens to keep cash on hand",
-        "summary": "加拿大发布网络安全新指南，建议民众保留现金以应对AI网络攻击风险。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T15:02:47Z"
-      },
-      {
-        "id": "1bd82aa468719a4f8f02",
-        "title": "Famine threatens South Sudan as millions face worsening hunger",
-        "summary": "联合国警告南苏丹部分地区或于2027年3月前出现饥荒，数百万人面临严重饥饿。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-        "publishedAt": "2026-12-21T13:41:29Z"
+        "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+        "publishedAt": "2026-12-21T19:40:06Z"
       }
     ]
   }
