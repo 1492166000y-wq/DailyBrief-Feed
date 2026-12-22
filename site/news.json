@@ -1,103 +1,111 @@
 {
   "version": 1,
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T08:50:35Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T17:32:26Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦美国出口管制法案及中方反制、中央农村工作会议、科技巨头动态与产业政策。",
+    "overview": "美国会通过出口管制现代化法案，中方回应将坚决反制；浏阳烟花厂爆炸问责73名公职人员；京东注资追觅纾困；交通投资保持高位，民营参与重大项目建设获鼓励。",
     "items": [
       {
-        "id": "3a4de765e5c96a8c2fd2",
-        "title": "商务部回应美国会审议通过《2026年出口管制现代化法案》：如美方一意孤行 中方必将坚决采取措施予以反制",
-        "summary": "商务部回应美通过《2026年出口管制现代化法案》，称如美方一意孤行，中方必将坚决反制。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2568695",
-        "publishedAt": "2026-12-22T08:50:35Z"
+        "id": "19d0fd8e0c8ed83b58f3",
+        "title": "美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制",
+        "summary": "美通过《2026年出口管制现代化法案》，中方警告若美方一意孤行将坚决反制。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788651",
+        "publishedAt": "2026-12-22T17:32:26Z"
       },
       {
-        "id": "29b6d4a7d4270a7801ba",
-        "title": "中央农村工作会议释放多重信号",
-        "summary": "中央农村工作会议释放多重信号，部署粮食安全、乡村振兴与农业强国建设。",
+        "id": "7f76d0061d0d220044ae",
+        "title": "美芯片出口管制是否影响中美贸易“休战”协议？外交部回应",
+        "summary": "外交部回应美芯片出口管制是否影响中美贸易“休战”协议，美方动作受关注。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2568921",
+        "publishedAt": "2026-12-22T17:32:26Z"
+      },
+      {
+        "id": "4352faa5314becf1c755",
+        "title": "浏阳烟花厂爆炸致38死调查报告公布",
+        "summary": "浏阳烟花厂爆炸致38死调查报告公布，73名公职人员被问责。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722051018531278390/",
+        "publishedAt": "2026-12-22T17:32:26Z"
+      },
+      {
+        "id": "e352e44803bec70c69fb",
+        "title": "知情人：京东注资追觅约20亿",
+        "summary": "知情人称京东注资追觅约20亿元，并为库存纾困，引发产业关注。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722096940095114794/",
+        "publishedAt": "2026-12-22T17:32:26Z"
+      },
+      {
+        "id": "7eaec1e4f07f0e9d86f8",
+        "title": "今年我国交通固定资产投资保持高位",
+        "summary": "今年我国交通固定资产投资保持高位，多项交通重点项目取得进展。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722004415745376292/",
+        "publishedAt": "2026-12-22T17:32:26Z"
+      },
+      {
+        "id": "3c0bd3f75463efeafb35",
+        "title": "鼓励民营企业参与国家重大项目建设",
+        "summary": "政策鼓励民营企业参与国家重大项目建设，进一步稳定民间投资预期。",
         "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8A%E6%94%BE%E5%A4%9A%E9%87%8D%E4%BF%A1%E5%8F%B7",
-        "publishedAt": "2026-12-22T08:50:35Z"
+        "url": "https://www.baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E6%B0%91%E8%90%A5%E4%BC%81%E4%B8%9A%E5%8F%82%E4%B8%8E%E5%9B%BD%E5%AE%B6%E9%87%8D%E5%A4%A7%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%BE",
+        "publishedAt": "2026-12-22T17:32:26Z"
       },
       {
-        "id": "64273fbb22ae04246f08",
-        "title": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债重回5%，金银下挫",
-        "summary": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债收益率重回5%，金银下挫。",
+        "id": "33f249906d33c4fc55bf",
+        "title": "2027年养老金上调信号明确",
+        "summary": "2027年养老金上调信号明确，事关广大退休人员切身待遇。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE",
+        "publishedAt": "2026-12-22T17:32:26Z"
+      },
+      {
+        "id": "09c2e233c5b51cd314fd",
+        "title": "美国会通过芯片管制法案，费半跌5%，英伟达跌超4%，油价日内涨4%，美债上涨",
+        "summary": "美芯片管制法案冲击市场，费半跌5%，英伟达跌超4%，油价涨4%，美债走强。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788567",
-        "publishedAt": "2026-12-22T08:50:35Z"
-      },
-      {
-        "id": "3489dee849f2c021db14",
-        "title": "ETF连续举牌创造历史，又8家上市公司被动增持到举牌",
-        "summary": "ETF连续举牌创历史，又8家上市公司被被动增持至举牌线，引发市场关注。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2568445",
-        "publishedAt": "2026-12-22T08:50:35Z"
-      },
-      {
-        "id": "b2ce49372c2e90f704d9",
-        "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
-        "summary": "OpenAI推出GPT-Ada，首次将机器人控制变为通用能力，但模型仅限VIP客户使用。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788606",
-        "publishedAt": "2026-12-22T08:50:35Z"
-      },
-      {
-        "id": "1adb2f2db3d17c0a28c7",
-        "title": "官宣一年后终落地！小鹏Robotaxi面向公众开放 行业2028年或迎盈亏平衡窗口",
-        "summary": "小鹏Robotaxi面向公众开放，官宣一年后终落地，行业预计2028年迎盈亏平衡窗口。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2568747",
-        "publishedAt": "2026-12-22T08:50:35Z"
-      },
-      {
-        "id": "1f56251c7e93ddf23528",
-        "title": "AI尽头是电力！亚马逊锁定20年核电供应，联手两大能源巨头开发12座小型核反应堆",
-        "summary": "亚马逊锁定20年核电供应，联手两大能源巨头开发12座小型核反应堆，为AI供电。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788594",
-        "publishedAt": "2026-12-22T08:50:35Z"
-      },
-      {
-        "id": "f2b5123303682c8da1e2",
-        "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
-        "summary": "Anthropic发布Claude 5.6系列模型，多项测试超越GPT-6.3，定价不变并进军3D设计制造。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788619",
-        "publishedAt": "2026-12-22T08:50:35Z"
+        "url": "https://wallstreetcn.com/articles/3788662",
+        "publishedAt": "2026-12-22T17:32:26Z"
       }
     ]
   },
   "global": {
-    "overview": "国际关注美AI芯片出口限制、伊朗与科威特军事冲突、联合国代理秘书长任命及多国安全事件。",
+    "overview": "联合国任命首位女性代理秘书长；伊朗指美无人机袭击致伊朗人死亡并誓言报复；以军持续袭击加沙；英税务署850万纳税人数据失窃；塞内加尔获IMF纾困。",
     "items": [
       {
-        "id": "3d04ae07796c4ef8b43f",
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "summary": "美国国会通过AI芯片出口限制法案，中国与欧盟批评，北京警告将采取反制措施。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T22:54:51Z"
+        "id": "489c44141693f0f8a5eb",
+        "title": "UN appoints first interim secretary-general in 65 years",
+        "summary": "联合国任命波拉德为代理秘书长，为65年来首例，也是首位女性领导人。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-22T08:16:00Z"
       },
       {
-        "id": "f5e67f2fd190e440b53b",
-        "title": "Iran’s IRGC says it hits US Patriot missile site at Kuwait military base",
-        "summary": "伊朗革命卫队称打击科威特美军基地的爱国者导弹阵地，科威特称防空系统拦截导弹和无人机。",
+        "id": "e160d75aa85799a6208f",
+        "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+        "summary": "伊拉克无人机袭击致3名伊朗人和1名伊拉克人身亡，伊朗指美方实施袭击。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-        "publishedAt": "2026-12-22T00:14:20Z"
+        "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+        "publishedAt": "2026-12-22T08:35:18Z"
       },
       {
-        "id": "72f3a66bbc6ae7e807d7",
-        "title": "UN appoints caretaker chief as search for Guterres successor stalls",
-        "summary": "联合国任命Catherine Pollard为代理秘书长，因接替古特雷斯的遴选陷入僵局。",
+        "id": "3d8a5eecb53e380f9f47",
+        "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+        "summary": "伊朗誓言对美驻伊拉克袭击“痛苦报复”，指责美违反国际法，地区局势升温。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+        "publishedAt": "2026-12-22T05:27:25Z"
+      },
+      {
+        "id": "af454dbf8aa678a4677e",
+        "title": "Israeli attacks kill five Palestinians across Gaza",
+        "summary": "以军在加沙发动袭击致5名巴勒斯坦人死亡，其中包括2名女性，另有18人受伤。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-        "publishedAt": "2026-12-21T21:11:45Z"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+        "publishedAt": "2026-12-22T09:15:14Z"
       },
       {
         "id": "5023662482d7682fbe7c",
@@ -108,36 +116,28 @@
         "publishedAt": "2026-12-22T00:35:26Z"
       },
       {
-        "id": "980c863d766445aa76d2",
-        "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-        "summary": "利比亚东西统一协议因一份内部军事报告而受阻，美方提名的总统人选被指与 destabilization 阴谋有关。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-        "publishedAt": "2026-12-22T00:00:03Z"
+        "id": "03aabb58a394441012f5",
+        "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+        "summary": "塞内加尔获IMF约20亿美元纾困，债务危机叠加欠薪问题引发关注。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+        "publishedAt": "2026-12-22T07:22:51Z"
       },
       {
-        "id": "0d62b284e6f9d649fb7b",
-        "title": "MERS cases confirmed in China: Here’s what you need to know",
-        "summary": "中国乌鲁木齐确诊三例MERS病例，联合国卫生机构建议不限制对华旅行。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-        "publishedAt": "2026-12-21T23:55:59Z"
+        "id": "731f50e608d0a823306a",
+        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+        "summary": "以色列新总理艾森科特将首晤特朗普，伊朗议题成为重点，地区关系受关注。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T06:07:48Z"
       },
       {
-        "id": "b9e82789b11af66fc79c",
-        "title": "Serbian police arrest former PM and eight others over corruption",
-        "summary": "塞尔维亚警方逮捕前总理武切维奇等9人，涉嫌滥用职权、洗钱和逃税。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
-        "publishedAt": "2026-12-21T08:08:26Z"
-      },
-      {
-        "id": "c8ca258b50ea334fccb1",
-        "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-        "summary": "纽约水牛城超市枪击案凶手被判仇恨犯罪，致10名黑人死亡，可能面临死刑。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-        "publishedAt": "2026-12-21T19:40:06Z"
+        "id": "7431b53ab9352b0393e7",
+        "title": "Houthis and Yemen government trade blame after strike kills 17",
+        "summary": "也门袭击致17死，胡塞武装与政府互相指责，地区冲突加剧。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T09:11:51Z"
       }
     ]
   }
