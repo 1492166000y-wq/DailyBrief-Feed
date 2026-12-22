@@ -1,80 +1,120 @@
 {
   "version": 1,
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T17:32:26Z",
+  "generatedAt": "2026-12-22T23:01:52Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "美国会通过出口管制现代化法案，中方回应将坚决反制；浏阳烟花厂爆炸问责73名公职人员；京东注资追觅纾困；交通投资保持高位，民营参与重大项目建设获鼓励。",
+    "overview": "国内要闻聚焦浏阳烟花厂爆炸问责、美国芯片管制法案及中方回应、半导体行业反制呼声，同时关注养老金上调、交通投资、民营经济与短视频乱象整治。",
     "items": [
       {
-        "id": "19d0fd8e0c8ed83b58f3",
-        "title": "美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制",
-        "summary": "美通过《2026年出口管制现代化法案》，中方警告若美方一意孤行将坚决反制。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788651",
-        "publishedAt": "2026-12-22T17:32:26Z"
-      },
-      {
-        "id": "7f76d0061d0d220044ae",
-        "title": "美芯片出口管制是否影响中美贸易“休战”协议？外交部回应",
-        "summary": "外交部回应美芯片出口管制是否影响中美贸易“休战”协议，美方动作受关注。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2568921",
-        "publishedAt": "2026-12-22T17:32:26Z"
-      },
-      {
-        "id": "4352faa5314becf1c755",
-        "title": "浏阳烟花厂爆炸致38死调查报告公布",
-        "summary": "浏阳烟花厂爆炸致38死调查报告公布，73名公职人员被问责。",
+        "id": "dfececf980b12f302123",
+        "title": "浏阳烟花厂爆炸 73名公职人员被问责",
+        "summary": "浏阳烟花厂爆炸事故调查报告公布，73名公职人员被问责，安全生产责任追究升级。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722051018531278390/",
-        "publishedAt": "2026-12-22T17:32:26Z"
-      },
-      {
-        "id": "e352e44803bec70c69fb",
-        "title": "知情人：京东注资追觅约20亿",
-        "summary": "知情人称京东注资追觅约20亿元，并为库存纾困，引发产业关注。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722096940095114794/",
-        "publishedAt": "2026-12-22T17:32:26Z"
-      },
-      {
-        "id": "7eaec1e4f07f0e9d86f8",
-        "title": "今年我国交通固定资产投资保持高位",
-        "summary": "今年我国交通固定资产投资保持高位，多项交通重点项目取得进展。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722004415745376292/",
-        "publishedAt": "2026-12-22T17:32:26Z"
-      },
-      {
-        "id": "3c0bd3f75463efeafb35",
-        "title": "鼓励民营企业参与国家重大项目建设",
-        "summary": "政策鼓励民营企业参与国家重大项目建设，进一步稳定民间投资预期。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E6%B0%91%E8%90%A5%E4%BC%81%E4%B8%9A%E5%8F%82%E4%B8%8E%E5%9B%BD%E5%AE%B6%E9%87%8D%E5%A4%A7%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%BE",
-        "publishedAt": "2026-12-22T17:32:26Z"
-      },
-      {
-        "id": "33f249906d33c4fc55bf",
-        "title": "2027年养老金上调信号明确",
-        "summary": "2027年养老金上调信号明确，事关广大退休人员切身待遇。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE",
-        "publishedAt": "2026-12-22T17:32:26Z"
+        "url": "https://www.toutiao.com/trending/7722064289913114122/",
+        "publishedAt": "2026-12-22T23:01:52Z"
       },
       {
         "id": "09c2e233c5b51cd314fd",
         "title": "美国会通过芯片管制法案，费半跌5%，英伟达跌超4%，油价日内涨4%，美债上涨",
-        "summary": "美芯片管制法案冲击市场，费半跌5%，英伟达跌超4%，油价涨4%，美债走强。",
+        "summary": "美国会通过芯片管制法案，费半指数跌5%，英伟达跌超4%，油价涨4%，美债上涨。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788662",
-        "publishedAt": "2026-12-22T17:32:26Z"
+        "publishedAt": "2026-12-22T23:01:52Z"
+      },
+      {
+        "id": "ede3ec586614e2daee5a",
+        "title": "美借口助中国共产党扩大影响吊销9人签证，中方表态",
+        "summary": "美方以助中共扩大影响为由吊销9人签证，中方对此表示反对并作出回应。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8z4DoFXNACs",
+        "publishedAt": "2026-12-22T23:01:52Z"
+      },
+      {
+        "id": "733051940ff066c7b529",
+        "title": "中国半导体行业协会呼吁反制",
+        "summary": "中国半导体行业协会呼吁反制美国芯片管制法案，维护产业合法权益。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6",
+        "publishedAt": "2026-12-22T23:01:52Z"
+      },
+      {
+        "id": "33f249906d33c4fc55bf",
+        "title": "2027年养老金上调信号明确",
+        "summary": "2027年养老金上调信号明确，退休人员待遇有望继续提高。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE",
+        "publishedAt": "2026-12-22T23:01:52Z"
+      },
+      {
+        "id": "7eaec1e4f07f0e9d86f8",
+        "title": "今年我国交通固定资产投资保持高位",
+        "summary": "今年我国交通固定资产投资保持高位，重大交通项目建设持续推进。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722004415745376292/",
+        "publishedAt": "2026-12-22T23:01:52Z"
+      },
+      {
+        "id": "3c0bd3f75463efeafb35",
+        "title": "鼓励民营企业参与国家重大项目建设",
+        "summary": "政策鼓励民营企业参与国家重大项目建设，激发民间投资活力。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E6%B0%91%E8%90%A5%E4%BC%81%E4%B8%9A%E5%8F%82%E4%B8%8E%E5%9B%BD%E5%AE%B6%E9%87%8D%E5%A4%A7%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%BE",
+        "publishedAt": "2026-12-22T23:01:52Z"
+      },
+      {
+        "id": "247dde1a3b5c9b327515",
+        "title": "假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治",
+        "summary": "网信部门整治五类短视频虚假人设乱象，包括假扮弱势群体、编造冲突剧情等。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34758899",
+        "publishedAt": "2026-12-22T23:01:52Z"
       }
     ]
   },
   "global": {
-    "overview": "联合国任命首位女性代理秘书长；伊朗指美无人机袭击致伊朗人死亡并誓言报复；以军持续袭击加沙；英税务署850万纳税人数据失窃；塞内加尔获IMF纾困。",
+    "overview": "国际要闻涵盖特朗普会见以色列新总理、俄乌圣诞停火前互袭、SpaceX星舰首次双回收、AI芯片出口管制争议、加沙人道危机及联合国首位女代理秘书长。",
     "items": [
+      {
+        "id": "8b322e603241316b7771",
+        "title": "US: Trump meets new Israeli PM Eisenkot for first time",
+        "summary": "特朗普在佛罗里达会见以色列新总理艾森科特，伊朗议题成为会谈重点。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-22T14:22:00Z"
+      },
+      {
+        "id": "6384730cb11549389f4c",
+        "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+        "summary": "俄罗斯在圣诞停火前袭击基辅，扎波罗热遇袭致6死9伤，包括一名儿童。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-22T13:59:00Z"
+      },
+      {
+        "id": "80604bc929ca1cca0459",
+        "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+        "summary": "SpaceX星舰首次实现轨道级返回后两级同时被发射塔机械臂捕获，复用火箭获突破。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+        "publishedAt": "2026-12-22T13:31:11Z"
+      },
+      {
+        "id": "e162d2db9eab442f6866",
+        "title": "EU pushes back against new US export controls on AI chips",
+        "summary": "欧盟反对美国新AI芯片出口管制立法，该法案要求盟友收紧半导体供应链管控。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-22T11:35:00Z"
+      },
+      {
+        "id": "ec3632c754fa04e5e2cd",
+        "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+        "summary": "加沙一名12天婴儿因寒冷死亡，联合国指以色列新政府仍封锁援助物资。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+        "publishedAt": "2026-12-22T10:01:51Z"
+      },
       {
         "id": "489c44141693f0f8a5eb",
         "title": "UN appoints first interim secretary-general in 65 years",
@@ -84,60 +124,20 @@
         "publishedAt": "2026-12-22T08:16:00Z"
       },
       {
-        "id": "e160d75aa85799a6208f",
-        "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-        "summary": "伊拉克无人机袭击致3名伊朗人和1名伊拉克人身亡，伊朗指美方实施袭击。",
+        "id": "e4eda6684e6593610205",
+        "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+        "summary": "美国批准向沙特出售价值120亿美元的弹道导弹预警系统，称符合国家安全目标。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-        "publishedAt": "2026-12-22T08:35:18Z"
+        "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+        "publishedAt": "2026-12-22T14:36:31Z"
       },
       {
-        "id": "3d8a5eecb53e380f9f47",
-        "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-        "summary": "伊朗誓言对美驻伊拉克袭击“痛苦报复”，指责美违反国际法，地区局势升温。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-        "publishedAt": "2026-12-22T05:27:25Z"
-      },
-      {
-        "id": "af454dbf8aa678a4677e",
-        "title": "Israeli attacks kill five Palestinians across Gaza",
-        "summary": "以军在加沙发动袭击致5名巴勒斯坦人死亡，其中包括2名女性，另有18人受伤。",
+        "id": "c004c6a8d1e650c511f3",
+        "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+        "summary": "埃塞俄比亚就尼罗河项目向埃及索赔225亿美元，指控其阻挠23个水利项目。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-        "publishedAt": "2026-12-22T09:15:14Z"
-      },
-      {
-        "id": "5023662482d7682fbe7c",
-        "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-        "summary": "英国税务海关总署未告知850万纳税人数据遭黑客窃取，监管机构予以谴责。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-        "publishedAt": "2026-12-22T00:35:26Z"
-      },
-      {
-        "id": "03aabb58a394441012f5",
-        "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-        "summary": "塞内加尔获IMF约20亿美元纾困，债务危机叠加欠薪问题引发关注。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-        "publishedAt": "2026-12-22T07:22:51Z"
-      },
-      {
-        "id": "731f50e608d0a823306a",
-        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-        "summary": "以色列新总理艾森科特将首晤特朗普，伊朗议题成为重点，地区关系受关注。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-22T06:07:48Z"
-      },
-      {
-        "id": "7431b53ab9352b0393e7",
-        "title": "Houthis and Yemen government trade blame after strike kills 17",
-        "summary": "也门袭击致17死，胡塞武装与政府互相指责，地区冲突加剧。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-22T09:11:51Z"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+        "publishedAt": "2026-12-22T13:19:02Z"
       }
     ]
   }
