@@ -1,42 +1,58 @@
 {
   "version": 1,
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T13:42:10Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T19:57:20Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦反腐败、干部调整、民营经济政策、芯片与半导体产业，以及航天、科技进展。",
+    "overview": "国内重点聚焦医保缴费年限调整、民营经济政策、半导体与科技突破，以及反腐和外贸监管动态。",
     "items": [
       {
-        "id": "4f0aeb12a517f3c7548c",
-        "title": "胡衡华被双开：搞家族式腐败",
-        "summary": "胡衡华被“双开”，通报指其搞家族式腐败，引发对领导干部家风建设的关注。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722437134095613994/",
-        "publishedAt": "2026-12-23T13:42:10Z"
-      },
-      {
-        "id": "5db52c532673bf69a913",
-        "title": "西安市委书记调整",
-        "summary": "西安市委书记调整，地方党委主要负责人变动受关注。",
+        "id": "d753e30aaa1d28259bae",
+        "title": "多地延长职工医保最低缴费年限",
+        "summary": "多地延长职工医保最低缴费年限，涉及参保人退休后医保待遇，需关注地方配套政策。",
         "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E8%B0%83%E6%95%B4",
-        "publishedAt": "2026-12-23T13:42:10Z"
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90",
+        "publishedAt": "2026-12-23T19:57:20Z"
       },
       {
         "id": "6dac169deaea69b6eaf2",
         "title": "八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
-        "summary": "八部门发文支持民企参与国家重大项目建设，重点涵盖基础设施、新兴产业和未来产业。",
+        "summary": "八部门发文支持民营企业参与国家重大项目，重点投向基础设施、新兴产业和未来产业。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34763541",
-        "publishedAt": "2026-12-23T13:42:10Z"
+        "publishedAt": "2026-12-23T19:57:20Z"
       },
       {
-        "id": "af28fccf156e628532a6",
-        "title": "特朗普称仍在考虑是否否决国会通过的“芯片法案”，外交部回应",
-        "summary": "特朗普称仍在考虑是否否决国会通过的“芯片法案”，外交部作出回应。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2570236",
-        "publishedAt": "2026-12-23T13:42:10Z"
+        "id": "0c6ce640991defec05c4",
+        "title": "两家在华日企擅自大量出口金属镓遭处罚，外交部回应",
+        "summary": "两家在华日企擅自大量出口金属镓遭处罚，外交部回应，凸显关键矿产出口监管趋严。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8z5hW8ZKAY3",
+        "publishedAt": "2026-12-23T19:57:20Z"
+      },
+      {
+        "id": "e436a772f378ce1a4d67",
+        "title": "两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚",
+        "summary": "商务部对两家在华日资企业擅自大量出口金属镓作出行政处罚，强化战略资源出口管控。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34768389",
+        "publishedAt": "2026-12-23T19:57:20Z"
+      },
+      {
+        "id": "4f0aeb12a517f3c7548c",
+        "title": "胡衡华被双开：搞家族式腐败",
+        "summary": "胡衡华被双开，通报指其搞家族式腐败，中央持续释放反腐高压信号。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722437134095613994/",
+        "publishedAt": "2026-12-23T19:57:20Z"
+      },
+      {
+        "id": "73c460fd4cbf240e8855",
+        "title": "郭二娃被执行死刑：曾从看守所脱逃，“纸面服刑”",
+        "summary": "曾从看守所脱逃并涉“纸面服刑”的郭二娃被执行死刑，案件引发司法监管反思。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34770350",
+        "publishedAt": "2026-12-23T19:57:20Z"
       },
       {
         "id": "13512fc961c8d953848e",
@@ -44,100 +60,84 @@
         "summary": "高能同步辐射光源通过国家验收，标志我国大科学装置建设取得重要进展。",
         "source": "百度热搜",
         "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6",
-        "publishedAt": "2026-12-23T13:42:10Z"
+        "publishedAt": "2026-12-23T19:57:20Z"
       },
       {
-        "id": "18e5dd008578eadb657b",
-        "title": "人类航天史首次！SpaceX星舰实现“双回收”，马斯克距离“火箭技术的圣杯”又近一步",
-        "summary": "SpaceX星舰首次实现轨道级返回后两级同时被机械臂捕获，火箭复用技术获突破。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788710",
-        "publishedAt": "2026-12-23T13:42:10Z"
-      },
-      {
-        "id": "e436a772f378ce1a4d67",
-        "title": "两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚",
-        "summary": "两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34768389",
-        "publishedAt": "2026-12-23T13:42:10Z"
-      },
-      {
-        "id": "c8237d3e5170303f8310",
-        "title": "税务部门公告提醒潘张欣等5人办理离岸信托个税申报",
-        "summary": "税务部门公告提醒潘张欣等5人办理离岸信托个税申报。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2570345",
-        "publishedAt": "2026-12-23T13:42:10Z"
+        "id": "ac7441f0a593888f7153",
+        "title": "国家级都市圈再+1",
+        "summary": "国家级都市圈再增一个，区域协调发展战略继续推进，都市圈扩容影响产业布局。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E7%BA%A7%E9%83%BD%E5%B8%82%E5%9C%88%E5%86%8D%2B1",
+        "publishedAt": "2026-12-23T19:57:20Z"
       }
     ]
   },
   "global": {
-    "overview": "国际关注俄乌冲突、中东局势、美以关系、芯片与稀土博弈、气候变化及主要经济体政策。",
+    "overview": "国际重点包括俄乌停火前袭击、美国芯片出口管制与AI产业动态、拉美自然灾害，以及俄乌和中东安全局势。",
     "items": [
       {
-        "id": "33d62eeedd7cd02644a0",
-        "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-        "summary": "俄军在圣诞停火前夕对乌克兰发动袭击，造成至少14人死亡，基辅数千人断电。",
+        "id": "583669723224fd1ac473",
+        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "summary": "俄军在圣诞节停火临近前袭击乌克兰，至少14人死亡，扎波罗热一户母女遇难，基辅断电。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T05:37:26Z"
+        "publishedAt": "2026-12-23T10:43:15Z"
       },
       {
-        "id": "daf8703ecea6fd34ec95",
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "summary": "特朗普与以色列新总理艾森科特会晤后表示，目前没有对伊朗采取进一步军事行动的计划。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T02:59:03Z"
+        "id": "9c467b1d04edfcb95c3a",
+        "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+        "summary": "俄乌停火前俄军导弹和无人机袭击致至少19人死亡，基辅陷入黑暗，民生设施受损。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+        "publishedAt": "2026-12-23T09:21:09Z"
       },
       {
         "id": "17c772ca4c23e1fdbeef",
         "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-        "summary": "中国据报考虑对稀土出口实施新限制，包括可能全面禁令，以回应美国AI芯片管制。",
+        "summary": "中国据报考虑稀土出口禁令，以回应美国对AI芯片的限制，关键矿产成博弈筹码。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-        "publishedAt": "2026-12-23T02:23:24Z"
+        "publishedAt": "2026-12-23T09:14:53Z"
       },
       {
         "id": "e162d2db9eab442f6866",
         "title": "EU pushes back against new US export controls on AI chips",
-        "summary": "欧盟反对美国新AI芯片出口管制立法，该法案要求盟友收紧半导体供应链管控。",
+        "summary": "欧盟反对美国新AI芯片出口管制立法，称法案要求盟友收紧半导体供应链管控。",
         "source": "DW Top Stories",
         "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-top-1022-rdf",
         "publishedAt": "2026-12-22T11:35:00Z"
       },
       {
+        "id": "ca454cbd4ece25d92566",
+        "title": "Dozens dead in second landslide to hit Peru in a week",
+        "summary": "秘鲁南部一周内第二次山体滑坡，至少34人死亡、百余人受伤，救援持续进行。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+        "publishedAt": "2026-12-23T11:48:32Z"
+      },
+      {
+        "id": "56390ba422ec809b70ae",
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+        "summary": "玻利维亚洪水困住数十名矿工，巴拉圭宣布气候灾难，厄尔尼诺加剧拉美灾害。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "publishedAt": "2026-12-23T06:57:51Z"
+      },
+      {
+        "id": "f391e8a58599d5cf00e1",
+        "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+        "summary": "SpaceX称因疑似未经授权无人机使用，10月对乌星链限速，乌方称影响军事行动。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+        "publishedAt": "2026-12-23T11:28:27Z"
+      },
+      {
         "id": "489c44141693f0f8a5eb",
         "title": "UN appoints first interim secretary-general in 65 years",
-        "summary": "联合国任命波拉德为代理秘书长，系65年来首例及首位女性领导人。",
+        "summary": "联合国任命波拉德为代理秘书长，系65年来首例及首位女性领导人，引发关注。",
         "source": "DW Top Stories",
         "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-top-1022-rdf",
         "publishedAt": "2026-12-22T08:16:00Z"
-      },
-      {
-        "id": "ad8223daac512bb8947b",
-        "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
-        "summary": "IMF批准对乌16亿美元贷款，但警告乌公共债务到2028年或超GDP的130%。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-22T20:04:00Z"
-      },
-      {
-        "id": "8d4b82d778a191edef3a",
-        "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-        "summary": "世界气象组织称“异常”厄尔尼诺将于1月见顶后仍强，2026年或为最热年份之一。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-        "publishedAt": "2026-12-22T18:55:49Z"
-      },
-      {
-        "id": "002666b6ef11eb4d3b1e",
-        "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-        "summary": "富达国际养老金机构遭网络攻击，客户姓名、邮箱、出生日期和邮编等数据被盗。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-        "publishedAt": "2026-12-23T04:48:31Z"
       }
     ]
   }
