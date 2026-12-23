@@ -1,95 +1,103 @@
 {
   "version": 1,
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T05:56:22Z",
+  "generatedAt": "2026-12-23T13:42:10Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内焦点包括八部门发文支持民企参与国家重大项目、稳定市场资金持续流入、芯片管制与AI算力博弈、追觅获京东救援、徐刘蔚被双开及养老金调整等。",
+    "overview": "国内聚焦反腐败、干部调整、民营经济政策、芯片与半导体产业，以及航天、科技进展。",
     "items": [
+      {
+        "id": "4f0aeb12a517f3c7548c",
+        "title": "胡衡华被双开：搞家族式腐败",
+        "summary": "胡衡华被“双开”，通报指其搞家族式腐败，引发对领导干部家风建设的关注。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722437134095613994/",
+        "publishedAt": "2026-12-23T13:42:10Z"
+      },
+      {
+        "id": "5db52c532673bf69a913",
+        "title": "西安市委书记调整",
+        "summary": "西安市委书记调整，地方党委主要负责人变动受关注。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E8%B0%83%E6%95%B4",
+        "publishedAt": "2026-12-23T13:42:10Z"
+      },
       {
         "id": "6dac169deaea69b6eaf2",
         "title": "八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
-        "summary": "八部门发文支持民企参与国家重大项目建设，重点覆盖基础设施、新兴产业和未来产业。",
+        "summary": "八部门发文支持民企参与国家重大项目建设，重点涵盖基础设施、新兴产业和未来产业。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34763541",
-        "publishedAt": "2026-12-23T05:56:22Z"
+        "publishedAt": "2026-12-23T13:42:10Z"
       },
       {
-        "id": "673a1e9320b516a06008",
-        "title": "稳市资金托底力度有多大？宽基ETF放量50%，连续14天净流入",
-        "summary": "宽基ETF放量50%，连续14天净流入，稳市资金托底力度引发关注。",
+        "id": "af28fccf156e628532a6",
+        "title": "特朗普称仍在考虑是否否决国会通过的“芯片法案”，外交部回应",
+        "summary": "特朗普称仍在考虑是否否决国会通过的“芯片法案”，外交部作出回应。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2569773",
-        "publishedAt": "2026-12-23T05:56:22Z"
+        "url": "https://www.cls.cn/detail/2570236",
+        "publishedAt": "2026-12-23T13:42:10Z"
       },
       {
-        "id": "0f4f41194df6a98fbc11",
-        "title": "美国拟阻止中国公司远程使用美国AI算力？芯片管制是否影响贸易“休战”协议？外交部回应",
-        "summary": "外交部回应美拟阻止中国公司远程使用美国AI算力及芯片管制对贸易休战协议的影响。",
+        "id": "13512fc961c8d953848e",
+        "title": "高能同步辐射光源通过国家验收",
+        "summary": "高能同步辐射光源通过国家验收，标志我国大科学装置建设取得重要进展。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6",
+        "publishedAt": "2026-12-23T13:42:10Z"
+      },
+      {
+        "id": "18e5dd008578eadb657b",
+        "title": "人类航天史首次！SpaceX星舰实现“双回收”，马斯克距离“火箭技术的圣杯”又近一步",
+        "summary": "SpaceX星舰首次实现轨道级返回后两级同时被机械臂捕获，火箭复用技术获突破。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788665",
-        "publishedAt": "2026-12-23T05:56:22Z"
+        "url": "https://wallstreetcn.com/articles/3788710",
+        "publishedAt": "2026-12-23T13:42:10Z"
       },
       {
-        "id": "c110cdb76048efeb0b7e",
-        "title": "京东出手救援追觅：注资、折价回收库存，俞浩：深刻反思自己！",
-        "summary": "京东注资并折价回收库存救援追觅，俞浩称深刻反思。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788674",
-        "publishedAt": "2026-12-23T05:56:22Z"
+        "id": "e436a772f378ce1a4d67",
+        "title": "两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚",
+        "summary": "两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34768389",
+        "publishedAt": "2026-12-23T13:42:10Z"
       },
       {
-        "id": "225ea8d552639ac8af62",
-        "title": "“硬刚王健林”的厅官徐刘蔚被双开",
-        "summary": "曾“硬刚王健林”的厅官徐刘蔚被双开。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722313526282403859/",
-        "publishedAt": "2026-12-23T05:56:22Z"
-      },
-      {
-        "id": "7672cb6f8f1ee8c92536",
-        "title": "明年养老金上调多少怎么调",
-        "summary": "明年养老金上调幅度及调整方式引发关注。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7721561818304462886/",
-        "publishedAt": "2026-12-23T05:56:22Z"
-      },
-      {
-        "id": "e16d90c4e0c326547614",
-        "title": "历史上首次轨道级火箭被完整收回！马斯克称星舰两级状态良好，将再次飞行",
-        "summary": "星舰首次实现轨道级火箭完整回收，马斯克称两级状态良好将再次飞行。",
+        "id": "c8237d3e5170303f8310",
+        "title": "税务部门公告提醒潘张欣等5人办理离岸信托个税申报",
+        "summary": "税务部门公告提醒潘张欣等5人办理离岸信托个税申报。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2569551",
-        "publishedAt": "2026-12-23T05:56:22Z"
-      },
-      {
-        "id": "6af9f483a907488a97c6",
-        "title": "AI资本开支已“传染”全市场！高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀",
-        "summary": "高盛警告AI资本开支正影响铜价、美元及美国通胀，“卖铲子”交易左右全市场。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788694",
-        "publishedAt": "2026-12-23T05:56:22Z"
+        "url": "https://www.cls.cn/detail/2570345",
+        "publishedAt": "2026-12-23T13:42:10Z"
       }
     ]
   },
   "global": {
-    "overview": "国际焦点包括俄乌圣诞停火前冲突加剧、SpaceX星舰首次双捕获、美欧AI芯片出口管制分歧、以总理访美谈伊朗、联合国任命代理秘书长及IMF对乌贷款等。",
+    "overview": "国际关注俄乌冲突、中东局势、美以关系、芯片与稀土博弈、气候变化及主要经济体政策。",
     "items": [
       {
-        "id": "2ea69f6aab665a49af7c",
-        "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-        "summary": "俄军圣诞停火前空袭乌克兰致至少7死，双方加紧攻击桥梁。",
+        "id": "33d62eeedd7cd02644a0",
+        "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+        "summary": "俄军在圣诞停火前夕对乌克兰发动袭击，造成至少14人死亡，基辅数千人断电。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-22T19:54:52Z"
+        "publishedAt": "2026-12-23T05:37:26Z"
       },
       {
-        "id": "80604bc929ca1cca0459",
-        "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
-        "summary": "SpaceX星舰首次实现轨道级返回后两级同时被发射塔机械臂捕获，复用火箭获突破。",
+        "id": "daf8703ecea6fd34ec95",
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "summary": "特朗普与以色列新总理艾森科特会晤后表示，目前没有对伊朗采取进一步军事行动的计划。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T02:59:03Z"
+      },
+      {
+        "id": "17c772ca4c23e1fdbeef",
+        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+        "summary": "中国据报考虑对稀土出口实施新限制，包括可能全面禁令，以回应美国AI芯片管制。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
-        "publishedAt": "2026-12-22T13:31:11Z"
+        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+        "publishedAt": "2026-12-23T02:23:24Z"
       },
       {
         "id": "e162d2db9eab442f6866",
@@ -98,14 +106,6 @@
         "source": "DW Top Stories",
         "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-top-1022-rdf",
         "publishedAt": "2026-12-22T11:35:00Z"
-      },
-      {
-        "id": "daf8703ecea6fd34ec95",
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "summary": "特朗普会见以色列新总理艾森科特后称无立即对伊朗军事行动计划。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-22T18:16:02Z"
       },
       {
         "id": "489c44141693f0f8a5eb",
@@ -132,12 +132,12 @@
         "publishedAt": "2026-12-22T18:55:49Z"
       },
       {
-        "id": "5a97305ecabaa1debe65",
-        "title": "US homeland security orders Somali refugees to leave country or be deported",
-        "summary": "美国土安全部要求索马里难民2月15日前离境，否则面临驱逐。",
+        "id": "002666b6ef11eb4d3b1e",
+        "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+        "summary": "富达国际养老金机构遭网络攻击，客户姓名、邮箱、出生日期和邮编等数据被盗。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-        "publishedAt": "2026-12-22T16:55:17Z"
+        "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+        "publishedAt": "2026-12-23T04:48:31Z"
       }
     ]
   }
