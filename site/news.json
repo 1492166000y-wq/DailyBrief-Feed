@@ -1,95 +1,87 @@
 {
   "version": 1,
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T23:01:52Z",
+  "generatedAt": "2026-12-23T05:56:22Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦浏阳烟花厂爆炸问责、美国芯片管制法案及中方回应、半导体行业反制呼声，同时关注养老金上调、交通投资、民营经济与短视频乱象整治。",
+    "overview": "国内焦点包括八部门发文支持民企参与国家重大项目、稳定市场资金持续流入、芯片管制与AI算力博弈、追觅获京东救援、徐刘蔚被双开及养老金调整等。",
     "items": [
       {
-        "id": "dfececf980b12f302123",
-        "title": "浏阳烟花厂爆炸 73名公职人员被问责",
-        "summary": "浏阳烟花厂爆炸事故调查报告公布，73名公职人员被问责，安全生产责任追究升级。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722064289913114122/",
-        "publishedAt": "2026-12-22T23:01:52Z"
-      },
-      {
-        "id": "09c2e233c5b51cd314fd",
-        "title": "美国会通过芯片管制法案，费半跌5%，英伟达跌超4%，油价日内涨4%，美债上涨",
-        "summary": "美国会通过芯片管制法案，费半指数跌5%，英伟达跌超4%，油价涨4%，美债上涨。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788662",
-        "publishedAt": "2026-12-22T23:01:52Z"
-      },
-      {
-        "id": "ede3ec586614e2daee5a",
-        "title": "美借口助中国共产党扩大影响吊销9人签证，中方表态",
-        "summary": "美方以助中共扩大影响为由吊销9人签证，中方对此表示反对并作出回应。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8z4DoFXNACs",
-        "publishedAt": "2026-12-22T23:01:52Z"
-      },
-      {
-        "id": "733051940ff066c7b529",
-        "title": "中国半导体行业协会呼吁反制",
-        "summary": "中国半导体行业协会呼吁反制美国芯片管制法案，维护产业合法权益。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6",
-        "publishedAt": "2026-12-22T23:01:52Z"
-      },
-      {
-        "id": "33f249906d33c4fc55bf",
-        "title": "2027年养老金上调信号明确",
-        "summary": "2027年养老金上调信号明确，退休人员待遇有望继续提高。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8A%E8%B0%83%E4%BF%A1%E5%8F%B7%E6%98%8E%E7%A1%AE",
-        "publishedAt": "2026-12-22T23:01:52Z"
-      },
-      {
-        "id": "7eaec1e4f07f0e9d86f8",
-        "title": "今年我国交通固定资产投资保持高位",
-        "summary": "今年我国交通固定资产投资保持高位，重大交通项目建设持续推进。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722004415745376292/",
-        "publishedAt": "2026-12-22T23:01:52Z"
-      },
-      {
-        "id": "3c0bd3f75463efeafb35",
-        "title": "鼓励民营企业参与国家重大项目建设",
-        "summary": "政策鼓励民营企业参与国家重大项目建设，激发民间投资活力。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E6%B0%91%E8%90%A5%E4%BC%81%E4%B8%9A%E5%8F%82%E4%B8%8E%E5%9B%BD%E5%AE%B6%E9%87%8D%E5%A4%A7%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%BE",
-        "publishedAt": "2026-12-22T23:01:52Z"
-      },
-      {
-        "id": "247dde1a3b5c9b327515",
-        "title": "假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治",
-        "summary": "网信部门整治五类短视频虚假人设乱象，包括假扮弱势群体、编造冲突剧情等。",
+        "id": "6dac169deaea69b6eaf2",
+        "title": "八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
+        "summary": "八部门发文支持民企参与国家重大项目建设，重点覆盖基础设施、新兴产业和未来产业。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34758899",
-        "publishedAt": "2026-12-22T23:01:52Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34763541",
+        "publishedAt": "2026-12-23T05:56:22Z"
+      },
+      {
+        "id": "673a1e9320b516a06008",
+        "title": "稳市资金托底力度有多大？宽基ETF放量50%，连续14天净流入",
+        "summary": "宽基ETF放量50%，连续14天净流入，稳市资金托底力度引发关注。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2569773",
+        "publishedAt": "2026-12-23T05:56:22Z"
+      },
+      {
+        "id": "0f4f41194df6a98fbc11",
+        "title": "美国拟阻止中国公司远程使用美国AI算力？芯片管制是否影响贸易“休战”协议？外交部回应",
+        "summary": "外交部回应美拟阻止中国公司远程使用美国AI算力及芯片管制对贸易休战协议的影响。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788665",
+        "publishedAt": "2026-12-23T05:56:22Z"
+      },
+      {
+        "id": "c110cdb76048efeb0b7e",
+        "title": "京东出手救援追觅：注资、折价回收库存，俞浩：深刻反思自己！",
+        "summary": "京东注资并折价回收库存救援追觅，俞浩称深刻反思。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788674",
+        "publishedAt": "2026-12-23T05:56:22Z"
+      },
+      {
+        "id": "225ea8d552639ac8af62",
+        "title": "“硬刚王健林”的厅官徐刘蔚被双开",
+        "summary": "曾“硬刚王健林”的厅官徐刘蔚被双开。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722313526282403859/",
+        "publishedAt": "2026-12-23T05:56:22Z"
+      },
+      {
+        "id": "7672cb6f8f1ee8c92536",
+        "title": "明年养老金上调多少怎么调",
+        "summary": "明年养老金上调幅度及调整方式引发关注。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7721561818304462886/",
+        "publishedAt": "2026-12-23T05:56:22Z"
+      },
+      {
+        "id": "e16d90c4e0c326547614",
+        "title": "历史上首次轨道级火箭被完整收回！马斯克称星舰两级状态良好，将再次飞行",
+        "summary": "星舰首次实现轨道级火箭完整回收，马斯克称两级状态良好将再次飞行。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2569551",
+        "publishedAt": "2026-12-23T05:56:22Z"
+      },
+      {
+        "id": "6af9f483a907488a97c6",
+        "title": "AI资本开支已“传染”全市场！高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀",
+        "summary": "高盛警告AI资本开支正影响铜价、美元及美国通胀，“卖铲子”交易左右全市场。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788694",
+        "publishedAt": "2026-12-23T05:56:22Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻涵盖特朗普会见以色列新总理、俄乌圣诞停火前互袭、SpaceX星舰首次双回收、AI芯片出口管制争议、加沙人道危机及联合国首位女代理秘书长。",
+    "overview": "国际焦点包括俄乌圣诞停火前冲突加剧、SpaceX星舰首次双捕获、美欧AI芯片出口管制分歧、以总理访美谈伊朗、联合国任命代理秘书长及IMF对乌贷款等。",
     "items": [
       {
-        "id": "8b322e603241316b7771",
-        "title": "US: Trump meets new Israeli PM Eisenkot for first time",
-        "summary": "特朗普在佛罗里达会见以色列新总理艾森科特，伊朗议题成为会谈重点。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-22T14:22:00Z"
-      },
-      {
-        "id": "6384730cb11549389f4c",
-        "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
-        "summary": "俄罗斯在圣诞停火前袭击基辅，扎波罗热遇袭致6死9伤，包括一名儿童。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-22T13:59:00Z"
+        "id": "2ea69f6aab665a49af7c",
+        "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+        "summary": "俄军圣诞停火前空袭乌克兰致至少7死，双方加紧攻击桥梁。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T19:54:52Z"
       },
       {
         "id": "80604bc929ca1cca0459",
@@ -108,36 +100,44 @@
         "publishedAt": "2026-12-22T11:35:00Z"
       },
       {
-        "id": "ec3632c754fa04e5e2cd",
-        "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-        "summary": "加沙一名12天婴儿因寒冷死亡，联合国指以色列新政府仍封锁援助物资。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-        "publishedAt": "2026-12-22T10:01:51Z"
+        "id": "daf8703ecea6fd34ec95",
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "summary": "特朗普会见以色列新总理艾森科特后称无立即对伊朗军事行动计划。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T18:16:02Z"
       },
       {
         "id": "489c44141693f0f8a5eb",
         "title": "UN appoints first interim secretary-general in 65 years",
-        "summary": "联合国任命波拉德为代理秘书长，为65年来首例，也是首位女性领导人。",
+        "summary": "联合国任命波拉德为代理秘书长，系65年来首例及首位女性领导人。",
         "source": "DW Top Stories",
         "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-top-1022-rdf",
         "publishedAt": "2026-12-22T08:16:00Z"
       },
       {
-        "id": "e4eda6684e6593610205",
-        "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-        "summary": "美国批准向沙特出售价值120亿美元的弹道导弹预警系统，称符合国家安全目标。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-        "publishedAt": "2026-12-22T14:36:31Z"
+        "id": "ad8223daac512bb8947b",
+        "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+        "summary": "IMF批准对乌16亿美元贷款，但警告乌公共债务到2028年或超GDP的130%。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-22T20:04:00Z"
       },
       {
-        "id": "c004c6a8d1e650c511f3",
-        "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-        "summary": "埃塞俄比亚就尼罗河项目向埃及索赔225亿美元，指控其阻挠23个水利项目。",
+        "id": "8d4b82d778a191edef3a",
+        "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+        "summary": "世界气象组织称“异常”厄尔尼诺将于1月见顶后仍强，2026年或为最热年份之一。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-        "publishedAt": "2026-12-22T13:19:02Z"
+        "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+        "publishedAt": "2026-12-22T18:55:49Z"
+      },
+      {
+        "id": "5a97305ecabaa1debe65",
+        "title": "US homeland security orders Somali refugees to leave country or be deported",
+        "summary": "美国土安全部要求索马里难民2月15日前离境，否则面临驱逐。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+        "publishedAt": "2026-12-22T16:55:17Z"
       }
     ]
   }
