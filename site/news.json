@@ -1,80 +1,96 @@
 {
   "version": 1,
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T00:17:48Z",
+  "generatedAt": "2026-12-24T08:48:27Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "山西化工厂爆炸事故持续发酵，伤亡与救援进展受关注；美联储通胀数据影响市场预期；国内政策聚焦民企参与重大项目及医保缴费年限调整。",
+    "overview": "今日国内要闻聚焦美中贸易休战延长与芯片管制风险、油价下调、山西化工厂爆炸救援、房地产政策定调、育儿补贴扩面及科技产业动态。",
     "items": [
       {
-        "id": "257076ddf5bd8e5566ae",
-        "title": "山西运城一化工厂爆炸 已致2人死亡",
-        "summary": "山西运城化工厂爆炸已致2人死亡，救援仍在进行，事故原因待查。",
+        "id": "6112972450a6bfe8b540",
+        "title": "外交部：对日方判决强烈不满",
+        "summary": "外交部对日方判决表示强烈不满，涉及日本前自卫官持刀侵闯中国驻日使馆案。",
         "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8+%E5%B7%B2%E8%87%B42%E4%BA%BA%E6%AD%BB%E4%BA%A1",
-        "publishedAt": "2026-12-24T00:17:48Z"
+        "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%AF%B9%E6%97%A5%E6%96%B9%E5%88%A4%E5%86%B3%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1",
+        "publishedAt": "2026-12-24T08:48:27Z"
       },
       {
-        "id": "806516b7620ce24cf82b",
-        "title": "美联储最青睐的通胀指标出炉 核心PCE同比涨幅创三年新高",
-        "summary": "美联储核心PCE同比涨幅创三年新高，市场关注通胀压力与政策路径。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2570886",
-        "publishedAt": "2026-12-24T00:17:48Z"
-      },
-      {
-        "id": "d753e30aaa1d28259bae",
-        "title": "多地延长职工医保最低缴费年限",
-        "summary": "多地延长职工医保最低缴费年限，公众关注退休后医保权益。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90",
-        "publishedAt": "2026-12-24T00:17:48Z"
-      },
-      {
-        "id": "0c6ce640991defec05c4",
-        "title": "两家在华日企擅自大量出口金属镓遭处罚，外交部回应",
-        "summary": "两家在华日企擅自大量出口金属镓遭处罚，外交部回应称依法处理。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8z5hW8ZKAY3",
-        "publishedAt": "2026-12-24T00:17:48Z"
-      },
-      {
-        "id": "6dac169deaea69b6eaf2",
-        "title": "八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
-        "summary": "八部门发文支持民企参与国家重大项目建设，涵盖基建、新兴产业等领域。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34763541",
-        "publishedAt": "2026-12-24T00:17:48Z"
-      },
-      {
-        "id": "13512fc961c8d953848e",
-        "title": "高能同步辐射光源通过国家验收",
-        "summary": "高能同步辐射光源通过国家验收，将推动多学科前沿研究。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6",
-        "publishedAt": "2026-12-24T00:17:48Z"
-      },
-      {
-        "id": "4d542c7efa5b57c5b9b7",
-        "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
-        "summary": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，油价大跌。",
+        "id": "aee846156676dc137216",
+        "title": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战”，“芯片市场在崩盘！”",
+        "summary": "特朗普暗示倾向否决芯片管制法案，担心引发严重贸易战，称芯片市场面临崩盘。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788746",
-        "publishedAt": "2026-12-24T00:17:48Z"
+        "url": "https://wallstreetcn.com/articles/3788782",
+        "publishedAt": "2026-12-24T08:48:27Z"
       },
       {
-        "id": "6271920493fee19a492d",
-        "title": "上海：打车改革阵痛期请大家谅解",
-        "summary": "上海打车改革阵痛期引关注，官方称请市民谅解并持续优化服务。",
+        "id": "c0d9fdab2dc535a7b625",
+        "title": "今晚调油价 系年内第8次下降",
+        "summary": "今晚国内油价下调，系年内第八次下降。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7721670567514079282/",
-        "publishedAt": "2026-12-24T00:17:48Z"
+        "url": "https://www.toutiao.com/trending/7722761928359022122/",
+        "publishedAt": "2026-12-24T08:48:27Z"
+      },
+      {
+        "id": "e39e5adbd49a37a6584b",
+        "title": "山西新绛已撤离2000余人",
+        "summary": "山西新绛化工厂爆炸后已撤离2000余人，救援持续进行。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722713572731522570/",
+        "publishedAt": "2026-12-24T08:48:27Z"
+      },
+      {
+        "id": "c43854f9bc9cd00c7ef9",
+        "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场 进一步完善住房保障体系",
+        "summary": "全国住房城乡建设工作会议提出2027年努力稳住房地产市场，完善住房保障体系。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2571386",
+        "publishedAt": "2026-12-24T08:48:27Z"
+      },
+      {
+        "id": "4e074287267f461f7726",
+        "title": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
+        "summary": "今年育儿补贴已发放超2900万人，明年1月4日开启新一年度申请。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34773970",
+        "publishedAt": "2026-12-24T08:48:27Z"
+      },
+      {
+        "id": "05760c601a6771c9d223",
+        "title": "湖北通报荆州丹水河污染问题：涉事企业被立案、25人被追责问责",
+        "summary": "湖北通报荆州丹水河污染问题，涉事企业被立案，25人被追责问责。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34770898",
+        "publishedAt": "2026-12-24T08:48:27Z"
+      },
+      {
+        "id": "d43d6a4d41b926731510",
+        "title": "大资金加仓科创半导体ETF，份额买到翻倍，密集举牌后又密集增持",
+        "summary": "大资金加仓科创半导体ETF份额翻倍，密集举牌后继续增持。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2571368",
+        "publishedAt": "2026-12-24T08:48:27Z"
       }
     ]
   },
   "global": {
-    "overview": "乌克兰停火前俄军袭击致多人死亡；联合国任命首位女性代理秘书长；美国对华芯片管制引发欧盟及市场反应；南美厄尔尼诺灾害致多人死亡。",
+    "overview": "国际方面，俄乌圣诞节停火生效、美中贸易休战延长、多国突发安全与经济事件、联合国首位女性代理秘书长上任等受关注。",
     "items": [
+      {
+        "id": "ca131ae1decc4b953262",
+        "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+        "summary": "俄乌两天圣诞节停火生效，此前双方经历猛烈轰炸。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-24T00:44:03Z"
+      },
+      {
+        "id": "1f845f0aaac8b414cd9e",
+        "title": "US and China agree to extend trade truce by six months",
+        "summary": "美中同意将贸易休战延长六个月，特朗普同时考虑收紧芯片限制。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T20:50:47Z"
+      },
       {
         "id": "3b708197120df3df3a80",
         "title": "Catherine Pollard sworn in as UN's first female interim leader",
@@ -84,60 +100,44 @@
         "publishedAt": "2026-12-23T16:11:00Z"
       },
       {
-        "id": "583669723224fd1ac473",
-        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-        "summary": "俄军在圣诞节停火临近前袭击乌克兰，至少14人死亡，基辅断电。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T10:43:15Z"
-      },
-      {
-        "id": "4fc1786c055a85cce1a2",
-        "title": "US and China agree to extend trade truce for another six months",
-        "summary": "美中同意将贸易休战延长六个月，关税及出口限制维持现状至2027年。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-        "publishedAt": "2026-12-23T14:48:12Z"
-      },
-      {
-        "id": "2769b9285216ea3cd836",
-        "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-        "summary": "马来西亚总理安瓦尔在国民阵线退出后保住权力，但面临严峻考验。",
+        "id": "e2049a36bdbc9e838477",
+        "title": "Bomb kills at least 13 people at funeral ceremony in northwestern Pakistan",
+        "summary": "巴基斯坦西北部葬礼仪式遭炸弹袭击，至少13人死亡、数十人受伤。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-        "publishedAt": "2026-12-23T16:01:20Z"
+        "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+        "publishedAt": "2026-12-23T23:41:07Z"
       },
       {
-        "id": "e162d2db9eab442f6866",
-        "title": "EU pushes back against new US export controls on AI chips",
-        "summary": "欧盟反对美国新AI芯片出口管制，称法案要求盟友收紧半导体供应链。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-22T11:35:00Z"
-      },
-      {
-        "id": "56390ba422ec809b70ae",
-        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-        "summary": "厄尔尼诺引发南美洪水，玻利维亚矿工被困，巴拉圭宣布气候灾难。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-        "publishedAt": "2026-12-23T14:46:32Z"
-      },
-      {
-        "id": "9f738092a0fb1ec360a5",
-        "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-        "summary": "缅甸圣诞期间暂停攻势，但空袭仍在继续，反对派质疑停火诚意。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-        "publishedAt": "2026-12-23T15:37:15Z"
-      },
-      {
-        "id": "ee7d63f85135402fe82b",
-        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "summary": "美国圣诞出行高峰遭遇暴风雪和龙卷风威胁，多地交通受阻。",
+        "id": "2f5737de3b3ed0841492",
+        "title": "Peru landslide death toll jumps as rescue efforts continue",
+        "summary": "秘鲁强降雨引发山体滑坡，死亡人数上升，救援仍在继续。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T15:35:36Z"
+        "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T19:38:18Z"
+      },
+      {
+        "id": "502c17673615667f5780",
+        "title": "Finland shoots down flying object, probes suspected airspace violation",
+        "summary": "芬兰击落一个飞行物，就疑似侵犯领空展开调查。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+        "publishedAt": "2026-12-23T19:46:57Z"
+      },
+      {
+        "id": "258aeeea1f317561978b",
+        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "summary": "韩国法院确认SK集团会长离婚案700亿美元和解，九年诉讼终结。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T19:20:17Z"
+      },
+      {
+        "id": "fde30281fb48ac7028e0",
+        "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+        "summary": "马来西亚国家元首命辞职部长留任，安瓦尔面临政治考验。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+        "publishedAt": "2026-12-23T23:13:41Z"
       }
     ]
   }
