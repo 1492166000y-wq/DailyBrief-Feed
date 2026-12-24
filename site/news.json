@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T19:57:20Z",
+  "generatedAt": "2026-12-24T00:17:48Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内重点聚焦医保缴费年限调整、民营经济政策、半导体与科技突破，以及反腐和外贸监管动态。",
+    "overview": "山西化工厂爆炸事故持续发酵，伤亡与救援进展受关注；美联储通胀数据影响市场预期；国内政策聚焦民企参与重大项目及医保缴费年限调整。",
     "items": [
+      {
+        "id": "257076ddf5bd8e5566ae",
+        "title": "山西运城一化工厂爆炸 已致2人死亡",
+        "summary": "山西运城化工厂爆炸已致2人死亡，救援仍在进行，事故原因待查。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8+%E5%B7%B2%E8%87%B42%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+        "publishedAt": "2026-12-24T00:17:48Z"
+      },
+      {
+        "id": "806516b7620ce24cf82b",
+        "title": "美联储最青睐的通胀指标出炉 核心PCE同比涨幅创三年新高",
+        "summary": "美联储核心PCE同比涨幅创三年新高，市场关注通胀压力与政策路径。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2570886",
+        "publishedAt": "2026-12-24T00:17:48Z"
+      },
       {
         "id": "d753e30aaa1d28259bae",
         "title": "多地延长职工医保最低缴费年限",
-        "summary": "多地延长职工医保最低缴费年限，涉及参保人退休后医保待遇，需关注地方配套政策。",
+        "summary": "多地延长职工医保最低缴费年限，公众关注退休后医保权益。",
         "source": "百度热搜",
         "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90",
-        "publishedAt": "2026-12-23T19:57:20Z"
-      },
-      {
-        "id": "6dac169deaea69b6eaf2",
-        "title": "八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
-        "summary": "八部门发文支持民营企业参与国家重大项目，重点投向基础设施、新兴产业和未来产业。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34763541",
-        "publishedAt": "2026-12-23T19:57:20Z"
+        "publishedAt": "2026-12-24T00:17:48Z"
       },
       {
         "id": "0c6ce640991defec05c4",
         "title": "两家在华日企擅自大量出口金属镓遭处罚，外交部回应",
-        "summary": "两家在华日企擅自大量出口金属镓遭处罚，外交部回应，凸显关键矿产出口监管趋严。",
+        "summary": "两家在华日企擅自大量出口金属镓遭处罚，外交部回应称依法处理。",
         "source": "凤凰网",
         "url": "https://news.ifeng.com/c/8z5hW8ZKAY3",
-        "publishedAt": "2026-12-23T19:57:20Z"
+        "publishedAt": "2026-12-24T00:17:48Z"
       },
       {
-        "id": "e436a772f378ce1a4d67",
-        "title": "两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚",
-        "summary": "商务部对两家在华日资企业擅自大量出口金属镓作出行政处罚，强化战略资源出口管控。",
+        "id": "6dac169deaea69b6eaf2",
+        "title": "八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
+        "summary": "八部门发文支持民企参与国家重大项目建设，涵盖基建、新兴产业等领域。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34768389",
-        "publishedAt": "2026-12-23T19:57:20Z"
-      },
-      {
-        "id": "4f0aeb12a517f3c7548c",
-        "title": "胡衡华被双开：搞家族式腐败",
-        "summary": "胡衡华被双开，通报指其搞家族式腐败，中央持续释放反腐高压信号。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722437134095613994/",
-        "publishedAt": "2026-12-23T19:57:20Z"
-      },
-      {
-        "id": "73c460fd4cbf240e8855",
-        "title": "郭二娃被执行死刑：曾从看守所脱逃，“纸面服刑”",
-        "summary": "曾从看守所脱逃并涉“纸面服刑”的郭二娃被执行死刑，案件引发司法监管反思。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34770350",
-        "publishedAt": "2026-12-23T19:57:20Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34763541",
+        "publishedAt": "2026-12-24T00:17:48Z"
       },
       {
         "id": "13512fc961c8d953848e",
         "title": "高能同步辐射光源通过国家验收",
-        "summary": "高能同步辐射光源通过国家验收，标志我国大科学装置建设取得重要进展。",
+        "summary": "高能同步辐射光源通过国家验收，将推动多学科前沿研究。",
         "source": "百度热搜",
         "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6",
-        "publishedAt": "2026-12-23T19:57:20Z"
+        "publishedAt": "2026-12-24T00:17:48Z"
       },
       {
-        "id": "ac7441f0a593888f7153",
-        "title": "国家级都市圈再+1",
-        "summary": "国家级都市圈再增一个，区域协调发展战略继续推进，都市圈扩容影响产业布局。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E7%BA%A7%E9%83%BD%E5%B8%82%E5%9C%88%E5%86%8D%2B1",
-        "publishedAt": "2026-12-23T19:57:20Z"
+        "id": "4d542c7efa5b57c5b9b7",
+        "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
+        "summary": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，油价大跌。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788746",
+        "publishedAt": "2026-12-24T00:17:48Z"
+      },
+      {
+        "id": "6271920493fee19a492d",
+        "title": "上海：打车改革阵痛期请大家谅解",
+        "summary": "上海打车改革阵痛期引关注，官方称请市民谅解并持续优化服务。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7721670567514079282/",
+        "publishedAt": "2026-12-24T00:17:48Z"
       }
     ]
   },
   "global": {
-    "overview": "国际重点包括俄乌停火前袭击、美国芯片出口管制与AI产业动态、拉美自然灾害，以及俄乌和中东安全局势。",
+    "overview": "乌克兰停火前俄军袭击致多人死亡；联合国任命首位女性代理秘书长；美国对华芯片管制引发欧盟及市场反应；南美厄尔尼诺灾害致多人死亡。",
     "items": [
+      {
+        "id": "3b708197120df3df3a80",
+        "title": "Catherine Pollard sworn in as UN's first female interim leader",
+        "summary": "联合国任命波拉德为首位女性代理秘书长，安理会分歧致遴选僵局。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-23T16:11:00Z"
+      },
       {
         "id": "583669723224fd1ac473",
         "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-        "summary": "俄军在圣诞节停火临近前袭击乌克兰，至少14人死亡，扎波罗热一户母女遇难，基辅断电。",
+        "summary": "俄军在圣诞节停火临近前袭击乌克兰，至少14人死亡，基辅断电。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-23T10:43:15Z"
       },
       {
-        "id": "9c467b1d04edfcb95c3a",
-        "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-        "summary": "俄乌停火前俄军导弹和无人机袭击致至少19人死亡，基辅陷入黑暗，民生设施受损。",
+        "id": "4fc1786c055a85cce1a2",
+        "title": "US and China agree to extend trade truce for another six months",
+        "summary": "美中同意将贸易休战延长六个月，关税及出口限制维持现状至2027年。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-        "publishedAt": "2026-12-23T09:21:09Z"
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+        "publishedAt": "2026-12-23T14:48:12Z"
       },
       {
-        "id": "17c772ca4c23e1fdbeef",
-        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-        "summary": "中国据报考虑稀土出口禁令，以回应美国对AI芯片的限制，关键矿产成博弈筹码。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-        "publishedAt": "2026-12-23T09:14:53Z"
+        "id": "2769b9285216ea3cd836",
+        "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+        "summary": "马来西亚总理安瓦尔在国民阵线退出后保住权力，但面临严峻考验。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+        "publishedAt": "2026-12-23T16:01:20Z"
       },
       {
         "id": "e162d2db9eab442f6866",
         "title": "EU pushes back against new US export controls on AI chips",
-        "summary": "欧盟反对美国新AI芯片出口管制立法，称法案要求盟友收紧半导体供应链管控。",
+        "summary": "欧盟反对美国新AI芯片出口管制，称法案要求盟友收紧半导体供应链。",
         "source": "DW Top Stories",
         "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-top-1022-rdf",
         "publishedAt": "2026-12-22T11:35:00Z"
       },
       {
-        "id": "ca454cbd4ece25d92566",
-        "title": "Dozens dead in second landslide to hit Peru in a week",
-        "summary": "秘鲁南部一周内第二次山体滑坡，至少34人死亡、百余人受伤，救援持续进行。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-        "publishedAt": "2026-12-23T11:48:32Z"
-      },
-      {
         "id": "56390ba422ec809b70ae",
         "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-        "summary": "玻利维亚洪水困住数十名矿工，巴拉圭宣布气候灾难，厄尔尼诺加剧拉美灾害。",
+        "summary": "厄尔尼诺引发南美洪水，玻利维亚矿工被困，巴拉圭宣布气候灾难。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-        "publishedAt": "2026-12-23T06:57:51Z"
+        "publishedAt": "2026-12-23T14:46:32Z"
       },
       {
-        "id": "f391e8a58599d5cf00e1",
-        "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-        "summary": "SpaceX称因疑似未经授权无人机使用，10月对乌星链限速，乌方称影响军事行动。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-        "publishedAt": "2026-12-23T11:28:27Z"
+        "id": "9f738092a0fb1ec360a5",
+        "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+        "summary": "缅甸圣诞期间暂停攻势，但空袭仍在继续，反对派质疑停火诚意。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+        "publishedAt": "2026-12-23T15:37:15Z"
       },
       {
-        "id": "489c44141693f0f8a5eb",
-        "title": "UN appoints first interim secretary-general in 65 years",
-        "summary": "联合国任命波拉德为代理秘书长，系65年来首例及首位女性领导人，引发关注。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-22T08:16:00Z"
+        "id": "ee7d63f85135402fe82b",
+        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+        "summary": "美国圣诞出行高峰遭遇暴风雪和龙卷风威胁，多地交通受阻。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-23T15:35:36Z"
       }
     ]
   }
