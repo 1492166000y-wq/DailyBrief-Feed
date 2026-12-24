@@ -1,50 +1,42 @@
 {
   "version": 1,
   "date": "2026-12-25",
-  "generatedAt": "2026-12-24T17:15:31Z",
+  "generatedAt": "2026-12-24T22:50:29Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦中美经贸与芯片管制、资本市场稳市、安全生产事故及外交军事动态。",
+    "overview": "国内要闻聚焦中美经贸休战延长、资本市场稳市机制、国防军贸与芯片博弈，并关注化工爆炸、官员落马及民生政策。",
     "items": [
       {
         "id": "ffc0225473084419472a",
         "title": "中美就吉隆坡经贸磋商联合安排延期达成共识，同意由2027年1月10日延长至2027年7月10日",
-        "summary": "中美就吉隆坡经贸磋商联合安排延期达成共识，会期延长至2027年7月10日。",
+        "summary": "中美同意将吉隆坡经贸磋商联合安排延期至2027年7月10日，贸易休战延长六个月。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788821",
-        "publishedAt": "2026-12-24T17:15:31Z"
-      },
-      {
-        "id": "aee846156676dc137216",
-        "title": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战”，“芯片市场在崩盘！”",
-        "summary": "特朗普暗示倾向否决芯片管制法案，担忧引发严重贸易战并称芯片市场在崩盘。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788782",
-        "publishedAt": "2026-12-24T17:15:31Z"
+        "publishedAt": "2026-12-24T22:50:29Z"
       },
       {
         "id": "274bee379e1d24992d87",
         "title": "潘功胜与吴清举行会谈：优化中央汇金类“平准基金”功能，完善资本市场稳市机制",
-        "summary": "潘功胜与吴清会谈，优化中央汇金类平准基金功能，完善资本市场稳市机制。",
+        "summary": "潘功胜与吴清会谈，提出优化中央汇金类“平准基金”功能，完善资本市场稳市机制。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788840",
-        "publishedAt": "2026-12-24T17:15:31Z"
+        "publishedAt": "2026-12-24T22:50:29Z"
+      },
+      {
+        "id": "d18857bfe35aae5172cc",
+        "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
+        "summary": "孟加拉国官宣从中国采购20架歼-10CE战机，南亚军贸合作引关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34777651",
+        "publishedAt": "2026-12-24T22:50:29Z"
       },
       {
         "id": "eab49ceb7d41bd18e158",
         "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
-        "summary": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导曾到厂调研安全生产。",
+        "summary": "山西新绛县一化工厂爆炸致5人失联，今年市县领导曾到厂调研安全生产。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34774249",
-        "publishedAt": "2026-12-24T17:15:31Z"
-      },
-      {
-        "id": "4fd4a74f30b9acb616e3",
-        "title": "2027年度载人航天飞行任务清单来了",
-        "summary": "2027年度载人航天飞行任务清单公布，涉及空间站运营与深空探测等计划。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722353780305690643/",
-        "publishedAt": "2026-12-24T17:15:31Z"
+        "publishedAt": "2026-12-24T22:50:29Z"
       },
       {
         "id": "296c1a2e2c971d4bb8e2",
@@ -52,15 +44,7 @@
         "summary": "青海省人大常委会原副主任鸟成云被查，长期在青海工作。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34778499",
-        "publishedAt": "2026-12-24T17:15:31Z"
-      },
-      {
-        "id": "d18857bfe35aae5172cc",
-        "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
-        "summary": "孟加拉国官宣从中国采购20架歼-10CE战机，系中国战机出口重要突破。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34777651",
-        "publishedAt": "2026-12-24T17:15:31Z"
+        "publishedAt": "2026-12-24T22:50:29Z"
       },
       {
         "id": "4e074287267f461f7726",
@@ -68,20 +52,60 @@
         "summary": "今年育儿补贴已发放超2900万人，明年1月4日开启新一年度申请。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34773970",
-        "publishedAt": "2026-12-24T17:15:31Z"
+        "publishedAt": "2026-12-24T22:50:29Z"
+      },
+      {
+        "id": "4fd4a74f30b9acb616e3",
+        "title": "2027年度载人航天飞行任务清单来了",
+        "summary": "2027年度载人航天飞行任务清单公布，中国空间站应用与发展持续推进。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722353780305690643/",
+        "publishedAt": "2026-12-24T22:50:29Z"
+      },
+      {
+        "id": "8419febb4ed13d4a20e5",
+        "title": "1.5厘米肺结节2年后确诊肺癌",
+        "summary": "1.5厘米肺结节2年后确诊肺癌",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722755426093121586/",
+        "publishedAt": "2026-12-24T22:50:29Z"
       }
     ]
   },
   "global": {
-    "overview": "国际关注俄乌停火延长争议、巴基斯坦葬礼爆炸、Meta智能眼镜荷兰禁售及美国冬季风暴。",
+    "overview": "国际要闻关注美国对华芯片管制升级、俄乌圣诞停火执行情况、美国冬季风暴致交通瘫痪，以及荷兰禁售Meta智能眼镜等科技监管。",
     "items": [
       {
-        "id": "0bf22abfc3f5dfbfe5a8",
-        "title": "Zelenskyy and European leaders call for ceasefire extension as Ukraine and Russia accuse each other of violations",
-        "summary": "乌总统与欧洲领导人呼吁将圣诞停火延长至两周，俄乌互指对方违反停火。",
+        "id": "7542054fa26d756f5620",
+        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "summary": "特朗普称将批准对华先进AI芯片出口限制法案，并透露数周内决定对古巴军事行动。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-        "publishedAt": "2026-12-24T05:52:43Z"
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "publishedAt": "2026-12-24T13:41:34Z"
+      },
+      {
+        "id": "1eb97a592002108329d5",
+        "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+        "summary": "泽连斯基与普京称圣诞停火基本维持，乌方与欧洲领导人呼吁延长停火。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-24T10:59:00Z"
+      },
+      {
+        "id": "65c3372248ad14f1105d",
+        "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+        "summary": "冬季风暴席卷美国，超25万户断电，数千航班延误，假日出行严重受阻。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+        "publishedAt": "2026-12-24T12:24:59Z"
+      },
+      {
+        "id": "a0761ba1a9200b2ed818",
+        "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+        "summary": "荷兰法院裁定Meta智能眼镜存在大规模隐私风险，下令立即禁售，Meta将上诉。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+        "publishedAt": "2026-12-24T06:01:14Z"
       },
       {
         "id": "600c863a9a604230aed7",
@@ -92,30 +116,6 @@
         "publishedAt": "2026-12-24T04:52:00Z"
       },
       {
-        "id": "a0761ba1a9200b2ed818",
-        "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-        "summary": "荷兰法院裁定Meta智能眼镜存在大规模隐私风险，下令立即禁售。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-        "publishedAt": "2026-12-24T06:01:14Z"
-      },
-      {
-        "id": "1f845f0aaac8b414cd9e",
-        "title": "US and China agree to extend trade truce by six months",
-        "summary": "中美同意将贸易休战延长六个月，特朗普正考虑收紧对华芯片限制。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-24T06:25:11Z"
-      },
-      {
-        "id": "4c5d0c7b58e80fba2b2f",
-        "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-        "summary": "圣诞风暴袭击美国中东部，暴雨暴雪致数万航班延误，威胁假日出行。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-        "publishedAt": "2026-12-24T08:56:34Z"
-      },
-      {
         "id": "3b708197120df3df3a80",
         "title": "Catherine Pollard sworn in as UN's first female interim leader",
         "summary": "联合国任命波拉德为首位女性代理秘书长，安理会分歧致遴选僵局。",
@@ -124,20 +124,20 @@
         "publishedAt": "2026-12-23T16:11:00Z"
       },
       {
-        "id": "1142e18b6b07a418ebe7",
-        "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-        "summary": "英国精神健康慈善机构呼吁发起公共宣传，警示AI聊天机器人对脆弱人群的风险。",
+        "id": "7b6c28b6496b9f23bef6",
+        "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+        "summary": "OpenAI CEO奥特曼呼吁加强AI联邦监管，称技术已在部分关键领域超越人类。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-        "publishedAt": "2026-12-24T09:00:28Z"
+        "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+        "publishedAt": "2026-12-24T10:55:21Z"
       },
       {
-        "id": "301270cfd39d5eba5562",
-        "title": "Belgium's king uses Christmas message to call for end to political crisis",
-        "summary": "比利时国王发表圣诞讲话，呼吁结束政治危机，批评党派利益凌驾公益。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-24T08:58:08Z"
+        "id": "d69ac8f027bb84e387db",
+        "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+        "summary": "埃塞俄比亚总理警告苏丹快速支援部队远离边境，苏丹称无人机从埃领土发动袭击。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+        "publishedAt": "2026-12-24T10:01:52Z"
       }
     ]
   }
