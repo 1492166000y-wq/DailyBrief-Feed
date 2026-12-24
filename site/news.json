@@ -1,50 +1,66 @@
 {
   "version": 1,
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T08:48:27Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T17:15:31Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "今日国内要闻聚焦美中贸易休战延长与芯片管制风险、油价下调、山西化工厂爆炸救援、房地产政策定调、育儿补贴扩面及科技产业动态。",
+    "overview": "国内聚焦中美经贸与芯片管制、资本市场稳市、安全生产事故及外交军事动态。",
     "items": [
       {
-        "id": "6112972450a6bfe8b540",
-        "title": "外交部：对日方判决强烈不满",
-        "summary": "外交部对日方判决表示强烈不满，涉及日本前自卫官持刀侵闯中国驻日使馆案。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%AF%B9%E6%97%A5%E6%96%B9%E5%88%A4%E5%86%B3%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1",
-        "publishedAt": "2026-12-24T08:48:27Z"
+        "id": "ffc0225473084419472a",
+        "title": "中美就吉隆坡经贸磋商联合安排延期达成共识，同意由2027年1月10日延长至2027年7月10日",
+        "summary": "中美就吉隆坡经贸磋商联合安排延期达成共识，会期延长至2027年7月10日。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788821",
+        "publishedAt": "2026-12-24T17:15:31Z"
       },
       {
         "id": "aee846156676dc137216",
         "title": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战”，“芯片市场在崩盘！”",
-        "summary": "特朗普暗示倾向否决芯片管制法案，担心引发严重贸易战，称芯片市场面临崩盘。",
+        "summary": "特朗普暗示倾向否决芯片管制法案，担忧引发严重贸易战并称芯片市场在崩盘。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788782",
-        "publishedAt": "2026-12-24T08:48:27Z"
+        "publishedAt": "2026-12-24T17:15:31Z"
       },
       {
-        "id": "c0d9fdab2dc535a7b625",
-        "title": "今晚调油价 系年内第8次下降",
-        "summary": "今晚国内油价下调，系年内第八次下降。",
+        "id": "274bee379e1d24992d87",
+        "title": "潘功胜与吴清举行会谈：优化中央汇金类“平准基金”功能，完善资本市场稳市机制",
+        "summary": "潘功胜与吴清会谈，优化中央汇金类平准基金功能，完善资本市场稳市机制。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788840",
+        "publishedAt": "2026-12-24T17:15:31Z"
+      },
+      {
+        "id": "eab49ceb7d41bd18e158",
+        "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+        "summary": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导曾到厂调研安全生产。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34774249",
+        "publishedAt": "2026-12-24T17:15:31Z"
+      },
+      {
+        "id": "4fd4a74f30b9acb616e3",
+        "title": "2027年度载人航天飞行任务清单来了",
+        "summary": "2027年度载人航天飞行任务清单公布，涉及空间站运营与深空探测等计划。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722761928359022122/",
-        "publishedAt": "2026-12-24T08:48:27Z"
+        "url": "https://www.toutiao.com/trending/7722353780305690643/",
+        "publishedAt": "2026-12-24T17:15:31Z"
       },
       {
-        "id": "e39e5adbd49a37a6584b",
-        "title": "山西新绛已撤离2000余人",
-        "summary": "山西新绛化工厂爆炸后已撤离2000余人，救援持续进行。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722713572731522570/",
-        "publishedAt": "2026-12-24T08:48:27Z"
+        "id": "296c1a2e2c971d4bb8e2",
+        "title": "青海省人大常委会原副主任鸟成云被查，长期在青海工作",
+        "summary": "青海省人大常委会原副主任鸟成云被查，长期在青海工作。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34778499",
+        "publishedAt": "2026-12-24T17:15:31Z"
       },
       {
-        "id": "c43854f9bc9cd00c7ef9",
-        "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场 进一步完善住房保障体系",
-        "summary": "全国住房城乡建设工作会议提出2027年努力稳住房地产市场，完善住房保障体系。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2571386",
-        "publishedAt": "2026-12-24T08:48:27Z"
+        "id": "d18857bfe35aae5172cc",
+        "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
+        "summary": "孟加拉国官宣从中国采购20架歼-10CE战机，系中国战机出口重要突破。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34777651",
+        "publishedAt": "2026-12-24T17:15:31Z"
       },
       {
         "id": "4e074287267f461f7726",
@@ -52,44 +68,52 @@
         "summary": "今年育儿补贴已发放超2900万人，明年1月4日开启新一年度申请。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34773970",
-        "publishedAt": "2026-12-24T08:48:27Z"
-      },
-      {
-        "id": "05760c601a6771c9d223",
-        "title": "湖北通报荆州丹水河污染问题：涉事企业被立案、25人被追责问责",
-        "summary": "湖北通报荆州丹水河污染问题，涉事企业被立案，25人被追责问责。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34770898",
-        "publishedAt": "2026-12-24T08:48:27Z"
-      },
-      {
-        "id": "d43d6a4d41b926731510",
-        "title": "大资金加仓科创半导体ETF，份额买到翻倍，密集举牌后又密集增持",
-        "summary": "大资金加仓科创半导体ETF份额翻倍，密集举牌后继续增持。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2571368",
-        "publishedAt": "2026-12-24T08:48:27Z"
+        "publishedAt": "2026-12-24T17:15:31Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，俄乌圣诞节停火生效、美中贸易休战延长、多国突发安全与经济事件、联合国首位女性代理秘书长上任等受关注。",
+    "overview": "国际关注俄乌停火延长争议、巴基斯坦葬礼爆炸、Meta智能眼镜荷兰禁售及美国冬季风暴。",
     "items": [
       {
-        "id": "ca131ae1decc4b953262",
-        "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-        "summary": "俄乌两天圣诞节停火生效，此前双方经历猛烈轰炸。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-24T00:44:03Z"
+        "id": "0bf22abfc3f5dfbfe5a8",
+        "title": "Zelenskyy and European leaders call for ceasefire extension as Ukraine and Russia accuse each other of violations",
+        "summary": "乌总统与欧洲领导人呼吁将圣诞停火延长至两周，俄乌互指对方违反停火。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+        "publishedAt": "2026-12-24T05:52:43Z"
+      },
+      {
+        "id": "600c863a9a604230aed7",
+        "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+        "summary": "巴基斯坦西北部葬礼遭自杀式爆炸袭击，至少27人死亡、约20人受伤。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-24T04:52:00Z"
+      },
+      {
+        "id": "a0761ba1a9200b2ed818",
+        "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+        "summary": "荷兰法院裁定Meta智能眼镜存在大规模隐私风险，下令立即禁售。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+        "publishedAt": "2026-12-24T06:01:14Z"
       },
       {
         "id": "1f845f0aaac8b414cd9e",
         "title": "US and China agree to extend trade truce by six months",
-        "summary": "美中同意将贸易休战延长六个月，特朗普同时考虑收紧芯片限制。",
+        "summary": "中美同意将贸易休战延长六个月，特朗普正考虑收紧对华芯片限制。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T20:50:47Z"
+        "publishedAt": "2026-12-24T06:25:11Z"
+      },
+      {
+        "id": "4c5d0c7b58e80fba2b2f",
+        "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+        "summary": "圣诞风暴袭击美国中东部，暴雨暴雪致数万航班延误，威胁假日出行。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+        "publishedAt": "2026-12-24T08:56:34Z"
       },
       {
         "id": "3b708197120df3df3a80",
@@ -100,44 +124,20 @@
         "publishedAt": "2026-12-23T16:11:00Z"
       },
       {
-        "id": "e2049a36bdbc9e838477",
-        "title": "Bomb kills at least 13 people at funeral ceremony in northwestern Pakistan",
-        "summary": "巴基斯坦西北部葬礼仪式遭炸弹袭击，至少13人死亡、数十人受伤。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-        "publishedAt": "2026-12-23T23:41:07Z"
+        "id": "1142e18b6b07a418ebe7",
+        "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+        "summary": "英国精神健康慈善机构呼吁发起公共宣传，警示AI聊天机器人对脆弱人群的风险。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+        "publishedAt": "2026-12-24T09:00:28Z"
       },
       {
-        "id": "2f5737de3b3ed0841492",
-        "title": "Peru landslide death toll jumps as rescue efforts continue",
-        "summary": "秘鲁强降雨引发山体滑坡，死亡人数上升，救援仍在继续。",
+        "id": "301270cfd39d5eba5562",
+        "title": "Belgium's king uses Christmas message to call for end to political crisis",
+        "summary": "比利时国王发表圣诞讲话，呼吁结束政治危机，批评党派利益凌驾公益。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T19:38:18Z"
-      },
-      {
-        "id": "502c17673615667f5780",
-        "title": "Finland shoots down flying object, probes suspected airspace violation",
-        "summary": "芬兰击落一个飞行物，就疑似侵犯领空展开调查。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-        "publishedAt": "2026-12-23T19:46:57Z"
-      },
-      {
-        "id": "258aeeea1f317561978b",
-        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-        "summary": "韩国法院确认SK集团会长离婚案700亿美元和解，九年诉讼终结。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-23T19:20:17Z"
-      },
-      {
-        "id": "fde30281fb48ac7028e0",
-        "title": "Malaysia king orders ministers who resigned to stay on amid political row",
-        "summary": "马来西亚国家元首命辞职部长留任，安瓦尔面临政治考验。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
-        "publishedAt": "2026-12-23T23:13:41Z"
+        "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-24T08:58:08Z"
       }
     ]
   }
