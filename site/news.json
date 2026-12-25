@@ -1,95 +1,95 @@
 {
   "version": 1,
   "date": "2026-12-25",
-  "generatedAt": "2026-12-24T22:50:29Z",
+  "generatedAt": "2026-12-25T05:55:42Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦中美经贸休战延长、资本市场稳市机制、国防军贸与芯片博弈，并关注化工爆炸、官员落马及民生政策。",
+    "overview": "国内方面，特朗普拟签署对华芯片出口管制法案引发关注，中方回应称将采取反制措施；央行与证监会会谈聚焦资本市场稳定机制；多地统一医保缴费年限、城市更新项目落地等民生政策持续推进。",
     "items": [
       {
-        "id": "ffc0225473084419472a",
-        "title": "中美就吉隆坡经贸磋商联合安排延期达成共识，同意由2027年1月10日延长至2027年7月10日",
-        "summary": "中美同意将吉隆坡经贸磋商联合安排延期至2027年7月10日，贸易休战延长六个月。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788821",
-        "publishedAt": "2026-12-24T22:50:29Z"
+        "id": "aaed85bf0a352a670380",
+        "title": "特朗普将签署芯片出口管制法案，中使馆回应",
+        "summary": "特朗普称将签署对华芯片出口管制法案，中使馆回应将采取坚决反制措施。",
+        "source": "凤凰网",
+        "url": "https://original.ifeng.com/c/8z8UUfZZESE",
+        "publishedAt": "2026-12-25T05:55:42Z"
       },
       {
         "id": "274bee379e1d24992d87",
         "title": "潘功胜与吴清举行会谈：优化中央汇金类“平准基金”功能，完善资本市场稳市机制",
-        "summary": "潘功胜与吴清会谈，提出优化中央汇金类“平准基金”功能，完善资本市场稳市机制。",
+        "summary": "潘功胜与吴清会谈，聚焦优化中央汇金类“平准基金”功能，完善资本市场稳市机制。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788840",
-        "publishedAt": "2026-12-24T22:50:29Z"
+        "publishedAt": "2026-12-25T05:55:42Z"
       },
       {
-        "id": "d18857bfe35aae5172cc",
-        "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
-        "summary": "孟加拉国官宣从中国采购20架歼-10CE战机，南亚军贸合作引关注。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34777651",
-        "publishedAt": "2026-12-24T22:50:29Z"
-      },
-      {
-        "id": "eab49ceb7d41bd18e158",
-        "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
-        "summary": "山西新绛县一化工厂爆炸致5人失联，今年市县领导曾到厂调研安全生产。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34774249",
-        "publishedAt": "2026-12-24T22:50:29Z"
-      },
-      {
-        "id": "296c1a2e2c971d4bb8e2",
-        "title": "青海省人大常委会原副主任鸟成云被查，长期在青海工作",
-        "summary": "青海省人大常委会原副主任鸟成云被查，长期在青海工作。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34778499",
-        "publishedAt": "2026-12-24T22:50:29Z"
-      },
-      {
-        "id": "4e074287267f461f7726",
-        "title": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
-        "summary": "今年育儿补贴已发放超2900万人，明年1月4日开启新一年度申请。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34773970",
-        "publishedAt": "2026-12-24T22:50:29Z"
-      },
-      {
-        "id": "4fd4a74f30b9acb616e3",
-        "title": "2027年度载人航天飞行任务清单来了",
-        "summary": "2027年度载人航天飞行任务清单公布，中国空间站应用与发展持续推进。",
+        "id": "cc6ea68ab8241caf8e87",
+        "title": "多地统一医保最低缴费年限男30女25年",
+        "summary": "多地统一医保最低缴费年限为男30年、女25年，影响参保人员退休待遇。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722353780305690643/",
-        "publishedAt": "2026-12-24T22:50:29Z"
+        "url": "https://www.toutiao.com/trending/7721933983583391295/",
+        "publishedAt": "2026-12-25T05:55:42Z"
       },
       {
-        "id": "8419febb4ed13d4a20e5",
-        "title": "1.5厘米肺结节2年后确诊肺癌",
-        "summary": "1.5厘米肺结节2年后确诊肺癌",
+        "id": "7cbeb88878f15ad6cc6e",
+        "title": "城市更新近4.8万个项目落地",
+        "summary": "城市更新近4.8万个项目落地，推动老旧小区改造和基础设施升级。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0",
+        "publishedAt": "2026-12-25T05:55:42Z"
+      },
+      {
+        "id": "f72ef9d06bbac34cd1ed",
+        "title": "通航百日平陆运河综合效应陆续显现",
+        "summary": "平陆运河通航百日，综合效应陆续显现，助力区域物流和经济发展。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722755426093121586/",
-        "publishedAt": "2026-12-24T22:50:29Z"
+        "url": "https://www.toutiao.com/trending/7722843847696351283/",
+        "publishedAt": "2026-12-25T05:55:42Z"
+      },
+      {
+        "id": "f27339d2d44c97f9f6be",
+        "title": "财政部：将持续深化财税体制改革 研究完善新产业、新业态相关税收政策",
+        "summary": "财政部表示将持续深化财税体制改革，研究完善新产业新业态税收政策。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2572640",
+        "publishedAt": "2026-12-25T05:55:42Z"
+      },
+      {
+        "id": "1ee91e44d8ff6db64d3e",
+        "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
+        "summary": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34777987",
+        "publishedAt": "2026-12-25T05:55:42Z"
+      },
+      {
+        "id": "d327b7bbe55224f6d940",
+        "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
+        "summary": "“学位+急需高层次人才培养专项”管理办法发布，探索硕博培养新模式。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34783298",
+        "publishedAt": "2026-12-25T05:55:42Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻关注美国对华芯片管制升级、俄乌圣诞停火执行情况、美国冬季风暴致交通瘫痪，以及荷兰禁售Meta智能眼镜等科技监管。",
+    "overview": "国际方面，美国对古巴军事施压升级，古巴称已做好应对准备；俄乌圣诞停火基本维持，各方呼吁延长；美国冬季风暴导致大规模航班延误和断电；刚果（金）洪灾致百余人死亡；荷兰法院禁售Meta智能眼镜；巴基斯坦葬礼爆炸致重大伤亡。",
     "items": [
       {
-        "id": "7542054fa26d756f5620",
-        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-        "summary": "特朗普称将批准对华先进AI芯片出口限制法案，并透露数周内决定对古巴军事行动。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-        "publishedAt": "2026-12-24T13:41:34Z"
+        "id": "6baad41768adfcf4a905",
+        "title": "Trump doesn't rule out US military action against Cuba",
+        "summary": "特朗普未排除对古巴采取军事行动，古巴总统警告将坚决回应任何攻击。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-24T20:29:00Z"
       },
       {
-        "id": "1eb97a592002108329d5",
-        "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-        "summary": "泽连斯基与普京称圣诞停火基本维持，乌方与欧洲领导人呼吁延长停火。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-24T10:59:00Z"
+        "id": "d7d9161f945e05cfafad",
+        "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+        "summary": "特朗普欢迎俄乌圣诞停火，称已与俄乌领导人通话，停火基本维持。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+        "publishedAt": "2026-12-24T19:58:01Z"
       },
       {
         "id": "65c3372248ad14f1105d",
@@ -98,6 +98,14 @@
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
         "publishedAt": "2026-12-24T12:24:59Z"
+      },
+      {
+        "id": "13817981eda3b80cc380",
+        "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+        "summary": "刚果（金）首都金沙萨暴雨引发山洪，至少115人死亡，影响5600户家庭。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+        "publishedAt": "2026-12-24T19:31:33Z"
       },
       {
         "id": "a0761ba1a9200b2ed818",
@@ -124,20 +132,12 @@
         "publishedAt": "2026-12-23T16:11:00Z"
       },
       {
-        "id": "7b6c28b6496b9f23bef6",
-        "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-        "summary": "OpenAI CEO奥特曼呼吁加强AI联邦监管，称技术已在部分关键领域超越人类。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-        "publishedAt": "2026-12-24T10:55:21Z"
-      },
-      {
-        "id": "d69ac8f027bb84e387db",
-        "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-        "summary": "埃塞俄比亚总理警告苏丹快速支援部队远离边境，苏丹称无人机从埃领土发动袭击。",
+        "id": "4da2afa146f27c2c6cb1",
+        "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+        "summary": "中国指责美国将贸易“武器化”，警告将采取坚决反制措施回应芯片出口法案。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-        "publishedAt": "2026-12-24T10:01:52Z"
+        "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+        "publishedAt": "2026-12-24T20:52:42Z"
       }
     ]
   }
