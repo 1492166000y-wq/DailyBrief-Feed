@@ -1,127 +1,127 @@
 {
   "version": 1,
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T19:48:58Z",
+  "generatedAt": "2026-12-25T23:57:56Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内焦点集中于央行稳市表态、财政债务安排及美国芯片管制法案引发的中方反制警告，产业与科技领域关注AI资本支出分歧及供应链安全。",
+    "overview": "国内聚焦稳市政策协同、美方芯片出口管制反制与全国财政工作会议部署。",
     "items": [
       {
         "id": "fc459a1678efe8f07fb4",
         "title": "央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障",
-        "summary": "央行强调维护金融市场稳定，完善资本市场稳市机制，提供充足流动性保障。",
+        "summary": "央行强调维护金融市场稳定，完善资本市场稳市机制并提供充足流动性保障。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2573161",
-        "publishedAt": "2026-12-25T19:48:58Z"
+        "publishedAt": "2026-12-25T23:57:56Z"
       },
       {
-        "id": "f8bfd5e48289e05b8740",
-        "title": "全国财政工作会议：合理分配新增地方政府债务限额，债券资金使用更加聚焦，坚决完成化债任务",
-        "summary": "全国财政工作会议部署合理分配新增地方债限额，聚焦资金使用并坚决完成化债任务。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788889",
-        "publishedAt": "2026-12-25T19:48:58Z"
+        "id": "689f8f926357342ffce9",
+        "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流",
+        "summary": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34787473",
+        "publishedAt": "2026-12-25T23:57:56Z"
+      },
+      {
+        "id": "6084c80bcf1176adb355",
+        "title": "类平准基金与央行工具如何协同稳市？三级传导链条已成",
+        "summary": "财联社解析类平准基金与央行工具协同稳市的三级传导链条。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2573049",
+        "publishedAt": "2026-12-25T23:57:56Z"
       },
       {
         "id": "36a5b74050d5149dd321",
         "title": "外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制",
-        "summary": "外交部敦促美方不得推动芯片法案落地，否则中方必将坚决反制。",
+        "summary": "外交部敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788903",
-        "publishedAt": "2026-12-25T19:48:58Z"
+        "publishedAt": "2026-12-25T23:57:56Z"
       },
       {
         "id": "aeda6a5b2d7a1e2ea48c",
         "title": "商务部：美国出口管制立法如若实施，中方必将坚决反制",
-        "summary": "商务部警告美国出口管制立法若实施，中方必将坚决反制。",
+        "summary": "商务部表示美国出口管制立法若实施，中方必将坚决反制。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3788930",
-        "publishedAt": "2026-12-25T19:48:58Z"
+        "publishedAt": "2026-12-25T23:57:56Z"
       },
       {
-        "id": "95f23736618552f0ed40",
-        "title": "从30%到87%：华尔街对明年AI资本支出增速难以达成共识",
-        "summary": "华尔街对明年AI资本支出增速分歧巨大，预测区间从30%到87%。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2572950",
-        "publishedAt": "2026-12-25T19:48:58Z"
+        "id": "f8bfd5e48289e05b8740",
+        "title": "全国财政工作会议：合理分配新增地方政府债务限额，债券资金使用更加聚焦，坚决完成化债任务",
+        "summary": "全国财政工作会议提出合理分配新增地方债限额，聚焦资金使用，坚决完成化债任务。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788889",
+        "publishedAt": "2026-12-25T23:57:56Z"
       },
       {
-        "id": "ebb6ecb2ffe64ba3b137",
-        "title": "马斯克落子机器人上游设备：特斯拉获批收购德国机床厂商 后者系业界“隐型冠军”",
-        "summary": "特斯拉获批收购德国机床厂商，马斯克布局机器人上游设备。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2572964",
-        "publishedAt": "2026-12-25T19:48:58Z"
+        "id": "d227d9fccd0b9ad2e6ad",
+        "title": "央行四季度例会：继续实施适度宽松货币政策，密切关注债市非理性交易行为",
+        "summary": "央行四季度例会提出继续实施适度宽松货币政策，密切关注债市非理性交易。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788916",
+        "publishedAt": "2026-12-25T23:57:56Z"
       },
       {
-        "id": "d327b7bbe55224f6d940",
-        "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
-        "summary": "硕博培养新模式推出，“学位+急需高层次人才培养专项”管理办法发布。",
+        "id": "7a7b7aad450591014f89",
+        "title": "国家邮政局对中通快递开展行政约谈",
+        "summary": "国家邮政局对中通快递开展行政约谈，针对其服务问题进行监管。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34783298",
-        "publishedAt": "2026-12-25T19:48:58Z"
-      },
-      {
-        "id": "6ed53241a508b6f657e2",
-        "title": "中缅泰联合打击电诈犯罪：在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人",
-        "summary": "中缅泰联合打击电诈，在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8z9N5CkI2b3",
-        "publishedAt": "2026-12-25T19:48:58Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34787139",
+        "publishedAt": "2026-12-25T23:57:56Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻包括特朗普签署芯片管制法案、美冬季风暴致大范围断电、俄乌圣诞停火争议、尼日利亚踩踏事件及多国地缘政治动态。",
+    "overview": "国际关注俄乌停火结束后的局势、芬兰空域事件与美方芯片法案引发的警告，以及全球极端天气与人道事件。",
     "items": [
       {
-        "id": "7ca91b1434c1ad9943b2",
-        "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-        "summary": "特朗普称将签署限制中国获取先进计算芯片的法案，并保留总统裁量权。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-        "publishedAt": "2026-12-25T02:56:42Z"
+        "id": "dc897add0555e97770e2",
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "summary": "乌克兰圣诞停火到期后，俄罗斯对基辅发动导弹袭击，市长报告爆炸并吁民众避难。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-25T15:21:36Z"
       },
       {
-        "id": "dc7adc32c6a9d88f965b",
-        "title": "China warns of global economic chaos over US chip law",
-        "summary": "中国警告美国芯片法案将引发全球经济混乱，特朗普承认或致大规模贸易战。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-25T06:01:20Z"
+        "id": "2a85570f02bb7a1b54fa",
+        "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+        "summary": "俄乌圣诞停火结束，双方互指违反但未报告大规模袭击，莫斯科拒绝延长停火。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+        "publishedAt": "2026-12-25T13:54:32Z"
       },
       {
-        "id": "1f3a4c683e651180a7f0",
-        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-        "summary": "美国冬季风暴致超20万户断电，超1800架航班延误、360架取消。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-25T09:30:13Z"
-      },
-      {
-        "id": "2489212c22b35481d52b",
-        "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-        "summary": "俄乌圣诞停火大体维持，双方互指违反，克里姆林宫拒绝延长停火。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-25T05:03:48Z"
+        "id": "98ee0b819f6e537b2ae9",
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "summary": "芬兰疑似击落俄罗斯导弹后，北约表示将继续加强东翼防御。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "publishedAt": "2026-12-25T14:54:57Z"
       },
       {
         "id": "11091cb294d0fe78a5a3",
         "title": "Finland says it likely shot down an armed Russian cruise missile",
-        "summary": "芬兰称可能击落一枚俄武装巡航导弹，已召见俄大使，俄方否认故意针对。",
+        "summary": "芬兰称可能击落一枚俄武装巡航导弹，已召见俄大使，俄否认故意针对。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
         "publishedAt": "2026-12-25T07:10:00Z"
       },
       {
-        "id": "6ed107efca4281836f58",
-        "title": "Nigeria: Christmas Day stampede leaves many dead",
-        "summary": "尼日利亚圣诞节慈善活动发生踩踏，致至少19人死亡，警方调查原因。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-25T10:50:00Z"
+        "id": "3656bfd41818b5c5e79c",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "summary": "美国圣诞风暴致东北部数十万户断电，2700余架航班延误、400架取消。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-25T13:15:05Z"
+      },
+      {
+        "id": "b2259c72ed6553708fee",
+        "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+        "summary": "巴西圣诞日遭遇酷热，里约发布最高高温警报，圣保罗创三年最高温。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+        "publishedAt": "2026-12-25T15:08:46Z"
       },
       {
         "id": "13817981eda3b80cc380",
@@ -132,12 +132,12 @@
         "publishedAt": "2026-12-24T19:31:33Z"
       },
       {
-        "id": "d28f44bfccf02eef01e7",
-        "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-        "summary": "英国超10万癌症患者治疗延误，91%的NHS信托未达关键等待目标。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
-        "publishedAt": "2026-12-25T10:06:22Z"
+        "id": "6ed107efca4281836f58",
+        "title": "Nigeria: Christmas Day stampede leaves many dead",
+        "summary": "尼日利亚圣诞节慈善活动发生踩踏，致至少19人死亡，警方正调查原因。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-25T10:50:00Z"
       }
     ]
   }
