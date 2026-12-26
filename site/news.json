@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T12:57:09Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T18:50:47Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦稳市政策、民营经济支持、科技创新与反腐败，同时涵盖寒潮结束、高铁通车等民生动态。",
+    "overview": "国内焦点包括监管层加力稳市、民营经济新政、产能调控，以及AI企业授权争端与网络攻击风险，另有多起公共安全事件引发关注。",
     "items": [
       {
         "id": "7ad75ce1be9729e90caa",
         "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
-        "summary": "证监会等多部门发声，加力发挥“国家队”稳市作用，央行完善资本市场稳市机制并提供流动性保障。",
+        "summary": "证监会等多部门发声，加力发挥“国家队”稳市作用，央行强调完善资本市场稳市机制并提供充足流动性保障。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2573383",
-        "publishedAt": "2026-12-26T12:57:09Z"
+        "publishedAt": "2026-12-26T18:50:47Z"
+      },
+      {
+        "id": "fc459a1678efe8f07fb4",
+        "title": "央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障",
+        "summary": "央行提出维护金融市场稳定运行，完善资本市场稳市机制，为市场提供充足流动性保障。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2573161",
+        "publishedAt": "2026-12-26T18:50:47Z"
       },
       {
         "id": "fa63d41890c7f564b3fe",
         "title": "30项硬举措！护航民营经济再出招",
-        "summary": "国家出台30项硬举措，从多维度护航民营经济健康发展，提振市场信心。",
+        "summary": "民营经济再迎30项硬举措，政策聚焦护航民企发展，释放支持民营经济信号。",
         "source": "百度热搜",
         "url": "https://www.baidu.com/s?wd=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%EF%BC%81%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E5%86%8D%E5%87%BA%E6%8B%9B",
-        "publishedAt": "2026-12-26T12:57:09Z"
+        "publishedAt": "2026-12-26T18:50:47Z"
       },
       {
-        "id": "683f95536f5761030e98",
-        "title": "阿斯麦CEO坦言：出口管制挡不住中国自主研发",
-        "summary": "阿斯麦CEO坦言出口管制无法阻挡中国自主研发，凸显技术博弈态势。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8zAhQNkV3u9",
-        "publishedAt": "2026-12-26T12:57:09Z"
-      },
-      {
-        "id": "80bd0f9276d0992e88f7",
-        "title": "中纪委：严防年底突击花钱",
-        "summary": "中纪委强调严防年底突击花钱，要求各地严守财经纪律，杜绝铺张浪费。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7723569632744869395/",
-        "publishedAt": "2026-12-26T12:57:09Z"
-      },
-      {
-        "id": "5a36d4a30c0c756fe124",
-        "title": "要升温了！明起寒潮影响趋于结束",
-        "summary": "明起寒潮影响趋于结束，全国大部地区将迎来升温，天气形势好转。",
+        "id": "2fb491d3699e81a44298",
+        "title": "多家中国公司出手抵制Anthropic",
+        "summary": "多家中国公司出手抵制Anthropic，反映AI模型授权与数据合作争端升温。",
         "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E8%A6%81%E5%8D%87%E6%B8%A9%E4%BA%86%EF%BC%81%E6%98%8E%E8%B5%B7%E5%AF%92%E6%BD%AE%E5%BD%B1%E5%93%8D%E8%B6%8B%E4%BA%8E%E7%BB%93%E6%9D%9F",
-        "publishedAt": "2026-12-26T12:57:09Z"
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic",
+        "publishedAt": "2026-12-26T18:50:47Z"
       },
       {
-        "id": "ef6608cd28feb9ab5079",
-        "title": "京冀首条跨省域地铁正式通车",
-        "summary": "京冀首条跨省域地铁正式通车，推动京津冀交通一体化再进一步。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34790185",
-        "publishedAt": "2026-12-26T12:57:09Z"
+        "id": "a367f874c2889eb29ca4",
+        "title": "中国AI公司拒绝向Anthropic授权",
+        "summary": "中国AI公司拒绝向Anthropic授权，涉及模型训练数据与合作边界争议。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7723045829933727782/",
+        "publishedAt": "2026-12-26T18:50:47Z"
       },
       {
-        "id": "9db2bdf2a683e2e6c907",
-        "title": "中缅泰在缅甸妙瓦底抓获478名涉诈嫌犯，解救多名失联人员",
-        "summary": "中缅泰在缅甸妙瓦底联合行动，抓获478名涉诈嫌犯，解救多名失联人员。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34787921",
-        "publishedAt": "2026-12-26T12:57:09Z"
-      },
-      {
-        "id": "1782afeacfbe68d8644d",
-        "title": "人民日报三谈警惕所谓“经济寒冬论”：“工作不好找？”强身健体找准新动向",
-        "summary": "人民日报三谈警惕所谓“经济寒冬论”，强调强身健体、找准就业新动向。",
+        "id": "196ae9e5406cfa7cf3b7",
+        "title": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控",
+        "summary": "工信部提出综合整治无序非理性竞争，做好光伏、锂电池等产能调控。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788969",
-        "publishedAt": "2026-12-26T12:57:09Z"
+        "url": "https://wallstreetcn.com/articles/3788967",
+        "publishedAt": "2026-12-26T18:50:47Z"
+      },
+      {
+        "id": "4d5208d5783210eef5d8",
+        "title": "多家银企直联账户遭AI攻击",
+        "summary": "多家银企直联账户遭AI攻击，金融账户安全与AI滥用风险引发警惕。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23",
+        "publishedAt": "2026-12-26T18:50:47Z"
+      },
+      {
+        "id": "1d42b852de2a6cf48588",
+        "title": "最高法明确少数业主无权单独解聘物业",
+        "summary": "最高法明确少数业主无权单独解聘物业，厘清物业管理纠纷中的业主表决权限。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7722760301305053734/",
+        "publishedAt": "2026-12-26T18:50:47Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面关注俄乌停火结束后冲突再起、美国对古巴施压、非洲安全与公共卫生危机，以及欧洲极右翼政治动向。",
+    "overview": "国际方面，美古紧张升级、也门冲突外溢、俄乌停火结束后再遭空袭，尼日利亚踩踏与刚果（金）埃博拉疫情持续，AI治理与公众信任受到关注。",
     "items": [
       {
-        "id": "16841f7b20dd135de8d2",
-        "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-        "summary": "圣诞停火结束后俄军导弹袭击基辅，致1死12伤，乌方称供水受损。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-        "publishedAt": "2026-12-26T03:31:04Z"
+        "id": "50e4ff79edae94ec19ff",
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "summary": "黎巴嫩真主党抗议者再次封锁贝鲁特机场道路，旅客被迫拖行李步行，政府与真主党对峙加剧。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-26T10:27:47Z"
       },
       {
-        "id": "c1e278d2f2e189f90ef1",
-        "title": "As the US threatens Cuba, what are the possible scenarios?",
-        "summary": "美国对古巴威胁升级，分析人士评估军事行动可能性“非常真实”。",
+        "id": "7117e2f771d906f80115",
+        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "summary": "尼日利亚发生踩踏事故，21人在等待食物和圣诞礼物时死亡，前一天类似事故已致19人遇难。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-26T10:18:43Z"
+      },
+      {
+        "id": "d60e9d1c03ece7a1a6c2",
+        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+        "summary": "也门战事加剧，利雅得上空拦截 missile 碎片致两名女性死亡，为10月以来首次冲突相关死亡。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-        "publishedAt": "2026-12-26T04:17:42Z"
+        "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+        "publishedAt": "2026-12-26T09:54:47Z"
+      },
+      {
+        "id": "65c2dc63cd99fd509fd8",
+        "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+        "summary": "伊朗称一艘油轮在霍尔木兹海峡触雷起火，海湾航运安全风险上升。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+        "publishedAt": "2026-12-26T08:55:29Z"
+      },
+      {
+        "id": "0d2114089b102ce91fdc",
+        "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+        "summary": "泽连斯基警告元旦前俄可能发动大规模空袭，夜间导弹袭击已致基辅3000多栋公寓楼供暖中断。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-26T09:10:00Z"
       },
       {
         "id": "9df1a5759dee47c8bb14",
         "title": "Ebola death toll surpasses 7,000 in DR Congo",
-        "summary": "刚果（金）埃博拉疫情死亡人数超7000，世卫组织警告东部冲突阻碍防控。",
+        "summary": "刚果（金）埃博拉疫情死亡人数超7000，世卫组织警告东部冲突阻碍防控工作。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
         "publishedAt": "2026-12-26T03:35:49Z"
       },
       {
-        "id": "ecae0bc4307a1fe7590a",
-        "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-        "summary": "伊拉克加强巴格达安全部署，真主党旅警告民众远离美使馆区域。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-        "publishedAt": "2026-12-26T04:38:46Z"
-      },
-      {
-        "id": "1c5a7563385b8fb38287",
-        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-        "summary": "巴西南部一养老院发生火灾，至少14名老人死亡，多人获救。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-26T04:10:29Z"
-      },
-      {
-        "id": "9f95cf225c22b7db7a46",
-        "title": "Boko Haram attack kills dozens of Chadian soldiers",
-        "summary": "博科圣地在乍得湖地区袭击乍得军队，造成数十名士兵死亡。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-        "publishedAt": "2026-12-26T03:32:03Z"
-      },
-      {
-        "id": "543d96ac472276642cdb",
-        "title": "Far right in power: How Europe's parties compare to AfD",
-        "summary": "欧洲极右翼政党势力上升，多国比较其与德国选择党的异同及成功原因。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-26T02:58:00Z"
-      },
-      {
         "id": "389cc60b0cfa204f0f7d",
         "title": "Western public opinion towards AI defined by distrust, survey finds",
-        "summary": "跨大西洋民调显示，欧美公众对AI普遍不信任，要求加强监管、放缓发展。",
+        "summary": "跨大西洋民调显示欧美公众对AI普遍不信任，要求加强监管并放缓发展速度。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
         "publishedAt": "2026-12-26T00:08:11Z"
+      },
+      {
+        "id": "e8fcd84079d2baddf817",
+        "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+        "summary": "美国多名议员警告特朗普勿对古巴采取军事行动，担忧美在拉美再次军事干预。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+        "publishedAt": "2026-12-26T08:39:26Z"
       }
     ]
   }
