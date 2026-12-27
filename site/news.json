@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T13:09:25Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T18:51:37Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦金融稳市政策、AI网络安全、高技术产业引资、工业利润增长、产能调控与反腐动态。",
+    "overview": "国内聚焦资本市场稳市增量政策、金融系统遭AI黑客入侵、高技术产业引资与外贸走势，同时关注充电桩、数据要素、支付安全和征兵等产业动向。",
     "items": [
-      {
-        "id": "7574846d60c08343d3f9",
-        "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
-        "summary": "50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”，金融系统安全风险引关注。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788979",
-        "publishedAt": "2026-12-27T13:09:25Z"
-      },
       {
         "id": "7ad75ce1be9729e90caa",
         "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
-        "summary": "证监会等多部门发声，加力发挥“国家队”稳市作用；央行强调完善资本市场稳市机制。",
+        "summary": "证监会、央行等多部门发声，强调发挥“国家队”稳市作用，完善资本市场稳市机制并保障流动性。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2573383",
-        "publishedAt": "2026-12-27T13:09:25Z"
+        "publishedAt": "2026-12-27T18:51:37Z"
+      },
+      {
+        "id": "7574846d60c08343d3f9",
+        "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
+        "summary": "50多家第三方支付机构遭黑客用AI入侵，高盛警告“AI网安税”，系国内金融系统首例。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788979",
+        "publishedAt": "2026-12-27T18:51:37Z"
       },
       {
         "id": "8a9f32007c65abf44c96",
         "title": "前11个月 高技术产业引资同比增长26.5%",
-        "summary": "前11个月高技术产业引资同比增长26.5%，显示外资对中国高技术领域投资信心增强。",
+        "summary": "商务部数据显示，前11个月高技术产业实际使用外资同比增长26.5%，结构持续优化。",
         "source": "今日头条",
         "url": "https://www.toutiao.com/trending/7723575584827375635/",
-        "publishedAt": "2026-12-27T13:09:25Z"
-      },
-      {
-        "id": "9dd79f9823fd54773d1d",
-        "title": "中国1—11月规模以上工业企业利润增长14.8%，电子行业利润同比增长1.0倍",
-        "summary": "1—11月规上工业企业利润增长14.8%，电子行业利润同比增长1.0倍，工业效益持续改善。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788981",
-        "publishedAt": "2026-12-27T13:09:25Z"
-      },
-      {
-        "id": "b81f891e48644762c568",
-        "title": "江西省委原常委任珠峰被查",
-        "summary": "江西省委原常委任珠峰被查，释放持续深化反腐败斗争、从严管党治党信号。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7723951824700571711/",
-        "publishedAt": "2026-12-27T13:09:25Z"
+        "publishedAt": "2026-12-27T18:51:37Z"
       },
       {
         "id": "c3b79110f7f729b21e01",
         "title": "【早报】工信部：做好光伏、锂电池等的产能调控；国家数据局：研究出台相关政策促进词元生产供给",
-        "summary": "工信部部署光伏、锂电池产能调控；国家数据局研究政策促进词元生产供给。",
+        "summary": "工信部部署光伏、锂电池产能调控，国家数据局研究出台政策促进词元生产供给。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2573565",
-        "publishedAt": "2026-12-27T13:09:25Z"
+        "publishedAt": "2026-12-27T18:51:37Z"
       },
       {
         "id": "7b2fcfb1ecc1486fa890",
         "title": "周末要闻汇总：事关资本市场，证监会、央行等部门将谋划出台更多增量政策",
-        "summary": "证监会、央行等部门将谋划出台更多增量政策，事关资本市场稳定与发展。",
+        "summary": "周末要闻汇总：证监会、央行等部门将谋划出台更多增量政策，稳定资本市场预期。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2573663",
-        "publishedAt": "2026-12-27T13:09:25Z"
+        "publishedAt": "2026-12-27T18:51:37Z"
       },
       {
-        "id": "1433715fca14cba5928c",
-        "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
-        "summary": "摩根大通测算AI巨头9300亿美元现金流黑洞，警示AI基础设施投资回报风险。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788988",
-        "publishedAt": "2026-12-27T13:09:25Z"
+        "id": "5d6f88be0918368597e5",
+        "title": "外贸蓄能突围的增长答卷",
+        "summary": "报道梳理外贸蓄能突围的增长答卷，高技术产品与新兴市场成为出口重要支撑。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%96%E8%B4%B8%E8%93%84%E8%83%BD%E7%AA%81%E5%9B%B4%E7%9A%84%E5%A2%9E%E9%95%BF%E7%AD%94%E5%8D%B7",
+        "publishedAt": "2026-12-27T18:51:37Z"
+      },
+      {
+        "id": "87380baaa66eb27e605a",
+        "title": "高盛：今年存储芯片价格暴涨300%，明年电脑价格再涨10%",
+        "summary": "高盛称今年存储芯片价格暴涨300%，预计明年电脑价格再上涨10%，产业链承压。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34795608",
+        "publishedAt": "2026-12-27T18:51:37Z"
+      },
+      {
+        "id": "3ff04177ba8e53ae4e59",
+        "title": "下周二起，五大交易所标准仓单和国债作为保证金业务手续费标准调整为0",
+        "summary": "下周二起五大交易所将标准仓单和国债作为保证金业务手续费标准调整为0，降低交易成本。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2573578",
+        "publishedAt": "2026-12-27T18:51:37Z"
       }
     ]
   },
   "global": {
-    "overview": "国际关注古巴局势紧张、黎巴嫩冲突升级、塞尔维亚大选、刚果埃博拉疫情及多国安全事件。",
+    "overview": "国际方面，中东局势升级成为焦点，以色列空袭黎巴嫩并击杀真主党指挥官；刚果（金）埃博拉疫情、喀麦隆体育场踩踏及南美厄尔尼诺洪灾持续发酵。",
     "items": [
       {
-        "id": "9ad501901d7d1f3192d6",
-        "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-        "summary": "美国议员警告特朗普攻击古巴或涉违宪，未获国会授权恐引发政治与法律争议。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-        "publishedAt": "2026-12-27T04:13:07Z"
-      },
-      {
-        "id": "c8ef8810cf2104edfd13",
-        "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
-        "summary": "以色列空袭致真主党指挥官死亡，葬礼举行；此为以新总理上任后最重大袭击。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-27T04:53:59Z"
+        "id": "979a639e5788d27585b1",
+        "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+        "summary": "以色列军方在黎巴嫩山地空袭击杀真主党军事高级指挥官，为近月来最接近贝鲁特的打击。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+        "publishedAt": "2026-12-27T06:56:47Z"
       },
       {
         "id": "851d8c742e200a3730df",
         "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-        "summary": "以色列在黎巴嫩东部贝卡谷地发动空袭，此前一天炸死真主党高级指挥官。",
+        "summary": "击杀真主党指挥官后，以色列继续空袭黎巴嫩东部贝卡谷地，地区紧张局势进一步升级。",
         "source": "DW Top Stories",
         "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-top-1022-rdf",
         "publishedAt": "2026-12-27T02:53:00Z"
       },
       {
-        "id": "562a76935f8213db805c",
-        "title": "Serbia votes for president in shadow of factory blasts",
-        "summary": "塞尔维亚在工厂爆炸阴影下举行总统选举，学生运动候选人选情领先。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-27T01:46:00Z"
+        "id": "1f853d969d7446aa36c9",
+        "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+        "summary": "以色列对黎巴嫩东部贝卡谷地发动新一轮空袭，目标包括真主党武器库，军事行动持续扩大。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+        "publishedAt": "2026-12-27T10:18:58Z"
       },
       {
         "id": "9df1a5759dee47c8bb14",
         "title": "Ebola death toll surpasses 7,000 in DR Congo",
-        "summary": "刚果（金）埃博拉疫情死亡人数超7000，世卫警告东部冲突阻碍防控，存在外溢风险。",
+        "summary": "刚果（金）埃博拉疫情死亡人数超7000，世卫警告东部冲突阻碍防控并存在外溢风险。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
         "publishedAt": "2026-12-26T03:35:49Z"
       },
       {
-        "id": "9ce1b68cae7c12e2e40a",
-        "title": "Poland and Finland report new Russian military airspace violations",
-        "summary": "波兰和芬兰报告俄军机侵犯领空，北约东翼安全担忧再起，或关联乌克兰战事外溢。",
+        "id": "a430f3f7d92c8f224c3d",
+        "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+        "summary": "喀麦隆雅温得体育场演唱会前发生踩踏，至少21人死亡，事发时数千人挤向入口。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-        "publishedAt": "2026-12-26T13:25:48Z"
+        "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+        "publishedAt": "2026-12-27T07:21:37Z"
       },
       {
-        "id": "c84a343037ad9057ae11",
-        "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
-        "summary": "以色列特拉维夫爆发暴力抗议，国家安全部长将与总理召开紧急会议。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-        "publishedAt": "2026-12-27T01:45:53Z"
+        "id": "66c081b674ecf13b9984",
+        "title": "Ebola cases soar to 14,000 in DR Congo",
+        "summary": "刚果（金）埃博拉病例激增至1.4万，为该国增长最快的疫情，防控形势严峻。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+        "publishedAt": "2026-12-27T10:01:45Z"
       },
       {
-        "id": "3c1314bb80e7a72583d9",
-        "title": "Inside 'Detty December' in Lagos — concerts, beach parties and very, very late nights",
-        "summary": "Nigeria turns December into one big celebration. \"Detty December\" brings home th",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/27/nx-s1-6089151/inside-detty-december-in-lagos-concerts-beach-parties-and-very-very-late-nights",
-        "publishedAt": "2026-12-27T05:01:20Z"
+        "id": "e1acfbe4cda73a33336c",
+        "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+        "summary": "厄尔尼诺引发巴拉圭、巴西和厄瓜多尔严重洪灾，多地居民被迫疏散撤离。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+        "publishedAt": "2026-12-27T07:23:21Z"
+      },
+      {
+        "id": "b7c8801a7b52468f9204",
+        "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+        "summary": "乌克兰首次仅用国产弹道导弹打击俄罗斯，泽连斯基称系首次使用本国导弹技术。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-27T09:38:00Z"
       }
     ]
   }
