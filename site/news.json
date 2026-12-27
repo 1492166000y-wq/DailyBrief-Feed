@@ -1,111 +1,135 @@
 {
   "version": 1,
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T23:39:09Z",
+  "generatedAt": "2026-12-27T05:39:32Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦宏观稳增长与资本市场稳市机制，民营经济支持政策出台，产业治理涉及光伏、锂电产能调控，AI芯片授权争端与数据中心融资风险受关注。",
+    "overview": "国内焦点集中在稳市稳流动性政策、资本市场风险提示与芯片产业预警，同时AI安全事件和产业调控新政受到关注。",
     "items": [
-      {
-        "id": "1782afeacfbe68d8644d",
-        "title": "人民日报三谈警惕所谓“经济寒冬论”：“工作不好找？”强身健体找准新动向",
-        "summary": "人民日报三谈警惕“经济寒冬论”，强调强身健体、找准就业和产业新动向，稳定社会预期。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788969",
-        "publishedAt": "2026-12-26T23:39:09Z"
-      },
-      {
-        "id": "fa63d41890c7f564b3fe",
-        "title": "30项硬举措！护航民营经济再出招",
-        "summary": "30项硬举措出台，从市场准入、融资、账款清欠等方面护航民营经济，回应民企关切。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%EF%BC%81%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E5%86%8D%E5%87%BA%E6%8B%9B",
-        "publishedAt": "2026-12-26T23:39:09Z"
-      },
-      {
-        "id": "fc459a1678efe8f07fb4",
-        "title": "央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障",
-        "summary": "央行提出维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2573161",
-        "publishedAt": "2026-12-26T23:39:09Z"
-      },
       {
         "id": "7ad75ce1be9729e90caa",
         "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
-        "summary": "证监会等多部门同日发声，强调加力发挥“国家队”稳市作用，协同呵护市场信心。",
+        "summary": "证监会等多部门发声，强调加力发挥“国家队”稳市作用，央行将完善资本市场稳市机制并提供充足流动性保障。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2573383",
-        "publishedAt": "2026-12-26T23:39:09Z"
+        "publishedAt": "2026-12-27T05:39:32Z"
       },
       {
-        "id": "196ae9e5406cfa7cf3b7",
-        "title": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控",
-        "summary": "工信部提出综合整治无序非理性竞争，做好光伏、锂电池等产能调控，遏制低价内卷。",
+        "id": "741eaa91897cf8ebecac",
+        "title": "央行点名债市：密切关注投资者非理性交易",
+        "summary": "央行点名债市，表态密切关注投资者非理性交易，释放防范债券市场风险的信号。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788967",
-        "publishedAt": "2026-12-26T23:39:09Z"
+        "url": "https://wallstreetcn.com/articles/3788973",
+        "publishedAt": "2026-12-27T05:39:32Z"
       },
       {
-        "id": "26ec60b085fb9ef77ce6",
-        "title": "全球最大数据中心悬了！软银无限期暂停SB Energy IPO，危及“星际之门”核心项目资金链",
-        "summary": "软银无限期暂停SB Energy IPO，或危及“星际之门”核心数据中心项目资金链。",
+        "id": "7574846d60c08343d3f9",
+        "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
+        "summary": "50多家第三方支付遭黑客AI入侵，为首个中国金融系统案例，高盛此前警告“AI网安税”。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788964",
-        "publishedAt": "2026-12-26T23:39:09Z"
+        "url": "https://wallstreetcn.com/articles/3788979",
+        "publishedAt": "2026-12-27T05:39:32Z"
       },
       {
-        "id": "a367f874c2889eb29ca4",
-        "title": "中国AI公司拒绝向Anthropic授权",
-        "summary": "中国AI公司拒绝向Anthropic授权，凸显中美AI基础模型与数据授权博弈升温。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7723045829933727782/",
-        "publishedAt": "2026-12-26T23:39:09Z"
+        "id": "1dc43be0c03bf8c69338",
+        "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
+        "summary": "法巴预警存储寒冬，称NAND疲软将蔓延，未来4至6季或跌60%至70%，美光、闪迪仍有下行风险。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788975",
+        "publishedAt": "2026-12-27T05:39:32Z"
       },
       {
-        "id": "41554e03517340350a4a",
-        "title": "网络攻击席卷全球！韩国海关疑遭AI黑客入侵 86万旅客信息或外泄",
-        "summary": "韩国海关疑遭AI黑客入侵，86万旅客信息或外泄，引发全球网络攻击防护警报。",
+        "id": "c3b79110f7f729b21e01",
+        "title": "【早报】工信部：做好光伏、锂电池等的产能调控；国家数据局：研究出台相关政策促进词元生产供给",
+        "summary": "工信部提出做好光伏、锂电池产能调控；国家数据局称将研究政策促进词元生产供给。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2573389",
-        "publishedAt": "2026-12-26T23:39:09Z"
+        "url": "https://www.cls.cn/detail/2573565",
+        "publishedAt": "2026-12-27T05:39:32Z"
+      },
+      {
+        "id": "1782afeacfbe68d8644d",
+        "title": "人民日报三谈警惕所谓“经济寒冬论”：“工作不好找？”强身健体找准新动向",
+        "summary": "人民日报三谈警惕所谓“经济寒冬论”，强调应找准新动向、增强经济信心。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3788969",
+        "publishedAt": "2026-12-27T05:39:32Z"
+      },
+      {
+        "id": "edac750093dc8ae4a92e",
+        "title": "我国日均token调用量突破1200万亿",
+        "summary": "我国日均token调用量突破1200万亿，反映人工智能应用规模持续扩大。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%97%A5%E5%9D%87token%E8%B0%83%E7%94%A8%E9%87%8F%E7%AA%81%E7%A0%B41200%E4%B8%87%E4%BA%BF%23",
+        "publishedAt": "2026-12-27T05:39:32Z"
+      },
+      {
+        "id": "6ce76382ab14c850d6bc",
+        "title": "做好元旦春节期间正风肃纪工作，中纪委印发通知",
+        "summary": "中纪委印发通知，部署做好元旦春节期间正风肃纪工作，严明节日纪律。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34793046",
+        "publishedAt": "2026-12-27T05:39:32Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻以黎以冲突升级、贝鲁特机场航班中断、俄乌节日停火破裂后互袭为主线，芬兰和波兰报告俄军机越界，刚果金埃博拉死亡超七千人，欧美对AI监管民调显示不信任上升。",
+    "overview": "国际焦点为中东局势升级、古巴与美国紧张关系加剧，以及以色列、乌克兰、塞尔维亚等地政治安全动态。",
     "items": [
       {
-        "id": "bfd3aa9a73e9741e7369",
-        "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-        "summary": "以色列空袭贝鲁特南郊，称 targeting 真主党军事领导人，系6月停火以来最严重越界。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-        "publishedAt": "2026-12-26T13:51:28Z"
-      },
-      {
-        "id": "3cefc99e280abaeed2d9",
-        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-        "summary": "贝鲁特因抗议封锁道路暂停所有航班，旅客步行拖行李，真主党与政府对峙升级。",
+        "id": "4be2afd4aee3e8ef2f3e",
+        "title": "Hezbollah's top military commander killed in Israeli air strike",
+        "summary": "以色列空袭击毙真主党最高军事指挥官，系以方对真主党近期最重大打击，或威胁黎巴嫩停火。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-26T15:03:13Z"
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-26T21:17:18Z"
       },
       {
-        "id": "16841f7b20dd135de8d2",
-        "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-        "summary": "俄乌圣诞停火结束后基辅遭导弹袭击，1死12伤，莫斯科未延长节日休战。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-        "publishedAt": "2026-12-26T06:39:23Z"
+        "id": "03c4d70acbf5c3b5dedf",
+        "title": "Cuba's president vows 'no surrender' as US tensions rise",
+        "summary": "古巴国家主席誓言“不会投降”，美古紧张关系因经济施压与军事威胁持续升级。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-26T19:43:00Z"
       },
       {
-        "id": "dda942ddb1282b075d84",
-        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "summary": "泽连斯基警告俄或在新一轮停火前发动大规模空袭，扎波罗热、敖德萨亦遭袭。",
+        "id": "653a5b96b026e287bd58",
+        "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+        "summary": "美国常驻联合国大使称古巴处于“史上最孤立”状态，凸显美方施压态势。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+        "publishedAt": "2026-12-26T21:06:12Z"
+      },
+      {
+        "id": "8ad997d2f7b7c0f158d1",
+        "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+        "summary": "喀麦隆雅温得体育场演唱会前发生人群拥挤踩踏，官方称有人员死亡。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-26T05:05:14Z"
+        "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-26T21:20:03Z"
+      },
+      {
+        "id": "73256a064e463abb9581",
+        "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+        "summary": "塞尔维亚在工厂爆炸阴影下举行总统选举，学生支持的候选人在选战中领先。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+        "publishedAt": "2026-12-26T19:55:34Z"
+      },
+      {
+        "id": "9df1a5759dee47c8bb14",
+        "title": "Ebola death toll surpasses 7,000 in DR Congo",
+        "summary": "刚果（金）埃博拉疫情死亡人数超7000，世卫警告东部冲突阻碍防控，疫情存外溢风险。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+        "publishedAt": "2026-12-26T03:35:49Z"
+      },
+      {
+        "id": "1001b0b543984f7baf44",
+        "title": "How Europe’s security organisation narrowly avoided a breakdown",
+        "summary": "维也纳最后一刻外交妥协使欧安组织免于机构瘫痪，避免欧洲安全架构进一步瓦解。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+        "publishedAt": "2026-12-26T15:05:52Z"
       },
       {
         "id": "9ce1b68cae7c12e2e40a",
@@ -114,30 +138,6 @@
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
         "publishedAt": "2026-12-26T13:25:48Z"
-      },
-      {
-        "id": "9df1a5759dee47c8bb14",
-        "title": "Ebola death toll surpasses 7,000 in DR Congo",
-        "summary": "刚果金埃博拉疫情死亡人数超7000，世卫警告东部冲突阻碍防控，疫情风险外溢。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-        "publishedAt": "2026-12-26T03:35:49Z"
-      },
-      {
-        "id": "389cc60b0cfa204f0f7d",
-        "title": "Western public opinion towards AI defined by distrust, survey finds",
-        "summary": "跨大西洋民调显示欧美公众对AI普遍不信任，多数要求加强监管并放缓发展速度。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-        "publishedAt": "2026-12-26T00:08:11Z"
-      },
-      {
-        "id": "7117e2f771d906f80115",
-        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-        "summary": "尼日利亚圣诞礼品发放现场发生踩踏致21死，前一日南部类似事故已致19人死亡。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-26T12:45:16Z"
       }
     ]
   }
