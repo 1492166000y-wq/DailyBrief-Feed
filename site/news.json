@@ -1,143 +1,143 @@
 {
   "version": 1,
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T06:18:35Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T18:59:10Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦：证监会、央行等部门将谋划出台更多增量政策；江西省委原常委、原常务副省长任珠峰被查；特朗普改口称不会签署芯片管制法案，但会默许其推进生效；商务部称对美两起贸易壁垒调查结论将适时公布；央视曝光多家酒厂偷排废水及物流园通风报信乱象；嫦娥、比亚迪智驾等产业科技动态受关注。",
+    "overview": "国内重点关注美国对古巴军事打击及中方谴责、金融市场波动、经济成绩单、科技与民生政策，以及芯片出口、AI产业动向。",
     "items": [
       {
-        "id": "6f47db1e0749d602ab12",
-        "title": "【早报】证监会、央行等部门将谋划出台更多增量政策；商务部：对美两起贸易壁垒调查结论将适时公布",
-        "summary": "证监会、央行等部门将谋划出台更多增量政策，商务部称对美两起贸易壁垒调查结论将适时公布。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2573840",
-        "publishedAt": "2026-12-28T06:18:35Z"
+        "id": "33f3b97a91710497838c",
+        "title": "特朗普称美军已对古巴发动精确打击",
+        "summary": "特朗普称美军已对古巴发动精确打击，哈瓦那港军事设施受损，国际社会高度关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34802212",
+        "publishedAt": "2026-12-28T18:59:10Z"
       },
       {
-        "id": "614391b17b054db4d478",
-        "title": "江西省委原常委、原常务副省长任珠峰被查",
-        "summary": "江西省委原常委、原常务副省长任珠峰涉嫌严重违纪违法，正接受纪律审查和监察调查。",
+        "id": "1de454ecab4f16829e59",
+        "title": "外交部发言人就美国对古巴发动打击答记者问",
+        "summary": "外交部发言人就美国对古巴发动打击答记者问，中方强烈谴责美方军事行动。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34798190",
-        "publishedAt": "2026-12-28T06:18:35Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34803616",
+        "publishedAt": "2026-12-28T18:59:10Z"
+      },
+      {
+        "id": "8b5e4480afdede798abd",
+        "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
+        "summary": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789038",
+        "publishedAt": "2026-12-28T18:59:10Z"
       },
       {
         "id": "788996a141e03ea5eb15",
         "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
-        "summary": "特朗普再改口称不会签署芯片管制法案，但会默许其推进生效，称法案严重损害美中关系。",
+        "summary": "特朗普再改口称不会签署芯片管制法案，但会默许其推进生效，对华芯片出口政策仍存变数。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3789000",
-        "publishedAt": "2026-12-28T06:18:35Z"
+        "publishedAt": "2026-12-28T18:59:10Z"
       },
       {
-        "id": "26d42bcb0da6bba3f978",
-        "title": "商务部：对美两起贸易壁垒调查结论将适时公布",
-        "summary": "商务部表示，对美两起贸易壁垒调查结论将适时公布，相关调查工作正在推进。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34797541",
-        "publishedAt": "2026-12-28T06:18:35Z"
+        "id": "382645d0d7edb9c3b3fd",
+        "title": "我国经济交出亮眼成绩单",
+        "summary": "我国经济交出亮眼成绩单，多项指标显示经济持续回升向好。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%BA%A4%E5%87%BA%E4%BA%AE%E7%9C%BC%E6%88%90%E7%BB%A9%E5%8D%95%23",
+        "publishedAt": "2026-12-28T18:59:10Z"
       },
       {
-        "id": "fe1e1e7a203f985fe621",
-        "title": "央视曝光多家酒厂偷排废水：有农田发黑撂荒，村民“臭到不敢开窗”",
-        "summary": "央视曝光多家酒厂偷排废水，导致农田发黑撂荒，村民称臭到不敢开窗，引发环保关注。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34798293",
-        "publishedAt": "2026-12-28T06:18:35Z"
-      },
-      {
-        "id": "652a352814a9cd826898",
-        "title": "央视起底“不怕查”的物流园：检查前有人通风报信，商户停工清扫迎检",
-        "summary": "央视起底“不怕查”的物流园：检查前有人通风报信，商户停工清扫迎检，监管漏洞引关注。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34797190",
-        "publishedAt": "2026-12-28T06:18:35Z"
-      },
-      {
-        "id": "d66d8236a8a8bf08bec6",
-        "title": "多部门研究部署，2027年要做这些事",
-        "summary": "多部门研究部署2027年重点工作，涉及经济、民生、安全等多个领域。",
+        "id": "498a74a1e725d1546d55",
+        "title": "万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标",
+        "summary": "OpenAI收入增速放缓，Q4业绩未达内部目标，万亿估值承压。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2573772",
-        "publishedAt": "2026-12-28T06:18:35Z"
+        "url": "https://www.cls.cn/detail/2574638",
+        "publishedAt": "2026-12-28T18:59:10Z"
       },
       {
-        "id": "f632b9453979101d5ae7",
-        "title": "天神之眼C“少赚150亿”、L3级自动驾驶2028年全面就绪 比亚迪智驾分步推进中",
-        "summary": "比亚迪智驾分步推进：天神之眼C“少赚150亿”，L3级自动驾驶2028年全面就绪。",
+        "id": "f117d7bffb1c5a4bdc36",
+        "title": "财政部、税务总局明确契税有关事项",
+        "summary": "财政部、税务总局明确契税有关事项，进一步规范契税征管。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2573784",
-        "publishedAt": "2026-12-28T06:18:35Z"
+        "url": "https://www.cls.cn/detail/2574454",
+        "publishedAt": "2026-12-28T18:59:10Z"
+      },
+      {
+        "id": "4f8612f976dbdad89cef",
+        "title": "多家银行紧急排查“银企直连”安全漏洞，业内：24日后未再听说类似事件，投入加码将成趋势",
+        "summary": "多家银行紧急排查“银企直连”安全漏洞，业内称投入加码将成趋势。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2574861",
+        "publishedAt": "2026-12-28T18:59:10Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻聚焦：特朗普拒签AI芯片出口管制法案但允许其推进；塞尔维亚学生运动支持的总统候选人宣布胜选；以色列空袭黎巴嫩击杀真主党高级军事指挥官，贝鲁特郊区发生爆炸；乌克兰首次仅用国产弹道导弹打击俄罗斯；刚果（金）埃博拉确诊病例突破1.4万例；美国东海岸将遭强风暴袭击；印度银行业面临网络安全事件；澳大利亚部分地区面临极端高温和灾难性火险。",
+    "overview": "国际聚焦美国打击古巴引发的多国反应、地区安全与市场影响，并关注俄乌冲突、塞尔维亚大选、孟加拉国政局及极端天气等事件。",
     "items": [
       {
-        "id": "bb060526fb18393edbda",
-        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "summary": "特朗普称不会签署限制AI芯片出口的法案，认为其损害美中关系，但将允许法案不经签署推进生效。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-27T20:52:41Z"
-      },
-      {
-        "id": "419f443395a1556a27b5",
-        "title": "Serbia's student-led movement declares victory in presidential election",
-        "summary": "塞尔维亚学生运动支持的候选人萨伊奇奇宣布赢得总统选举，初步数据显示得票率83.7%。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-27T19:10:33Z"
-      },
-      {
-        "id": "979a639e5788d27585b1",
-        "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-        "summary": "以色列空袭黎巴嫩击杀真主党高级军事指挥官，为近期最接近贝鲁特的打击，地区紧张加剧。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-        "publishedAt": "2026-12-27T06:56:47Z"
-      },
-      {
-        "id": "b7c8801a7b52468f9204",
-        "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-        "summary": "乌克兰首次仅用国产弹道导弹打击俄罗斯，泽连斯基称系首次使用本国导弹技术。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-27T09:38:00Z"
-      },
-      {
-        "id": "45bd9e5b3c870532c75c",
-        "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-        "summary": "刚果（金）埃博拉确诊病例突破1.4万例，死亡超7000例，疫情形势严峻。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-        "publishedAt": "2026-12-27T11:07:38Z"
-      },
-      {
-        "id": "347150388040fc4e9ddf",
-        "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
-        "summary": "强风暴预计将袭击美国东海岸14州，带来暴雨和大风，或干扰年末假期出行。",
+        "id": "18851d135d472d2c9111",
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "summary": "英国政府对美国打击古巴表示关切，强调维护国际法至关重要，但未直接谴责特朗普。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
-        "publishedAt": "2026-12-27T12:55:45Z"
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "publishedAt": "2026-12-28T10:37:22Z"
       },
       {
-        "id": "1b1ac04c9885d0a8bedd",
-        "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
-        "summary": "印度银行业面临网络安全事件，Saraswat Bank暂停数字服务，Axis Bank亦报告安全漏洞。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-27T21:02:00Z"
-      },
-      {
-        "id": "7679ff1888a98c55ff51",
-        "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-        "summary": "澳大利亚维多利亚州和南澳州面临极端高温和灾难性火险，墨尔本预计达40摄氏度。",
+        "id": "a9aa7a22c32720591a5a",
+        "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+        "summary": "特朗普称美国“可能一路走到底”，多国领导人谴责对古巴空袭，地区紧张升级。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-        "publishedAt": "2026-12-27T21:15:07Z"
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+        "publishedAt": "2026-12-28T09:40:38Z"
+      },
+      {
+        "id": "29196df8b276d466f703",
+        "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+        "summary": "从法国到墨西哥、巴西，国际社会迅速谴责美国对古巴发动“精确打击”。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+        "publishedAt": "2026-12-28T07:00:24Z"
+      },
+      {
+        "id": "41a40044033671e71657",
+        "title": "Major airlines halt flights to Cuba after US air strikes",
+        "summary": "美国空袭古巴后，多家主要航空公司暂停赴古巴航班，并改道避开古巴领空。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+        "publishedAt": "2026-12-28T09:12:17Z"
+      },
+      {
+        "id": "c7755014d0e8fc11e7a3",
+        "title": "Virginia zoo welcomes birth of baby pygmy hippo",
+        "summary": "美国弗吉尼亚州一家动物园迎来侏儒河马幼崽出生，母子平安。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+        "publishedAt": "2026-12-28T09:52:45Z"
+      },
+      {
+        "id": "3bcb92b0f493c8071080",
+        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+        "summary": "英国折扣零售商Poundstretcher接近破产管理，恐危及3000多个工作岗位。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+        "publishedAt": "2026-12-28T09:46:51Z"
+      },
+      {
+        "id": "7a80290212d193789d26",
+        "title": "Why South Korea's students have lost faith in another leader",
+        "summary": "经济困境与司法独立担忧引发韩国学生抗议，对总统李在明的信任面临考验。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-28T09:38:00Z"
+      },
+      {
+        "id": "b5823417dfa4b5e5b53a",
+        "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+        "summary": "地缘政治紧张与美国打击古巴致美股下跌，国防股逆势走强，洛克希德·马丁等小幅上涨。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+        "publishedAt": "2026-12-28T08:35:06Z"
       }
     ]
   }
