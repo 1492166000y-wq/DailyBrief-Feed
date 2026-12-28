@@ -1,119 +1,103 @@
 {
   "version": 1,
   "date": "2026-12-28",
-  "generatedAt": "2026-12-27T23:48:53Z",
+  "generatedAt": "2026-12-28T06:18:35Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内方面，多部门部署资本市场稳市与流动性保障，金融系统曝AI黑客入侵，多地监管与反腐动态受关注，高技术产业引资与外贸数据释放积极信号。",
+    "overview": "国内要闻聚焦：证监会、央行等部门将谋划出台更多增量政策；江西省委原常委、原常务副省长任珠峰被查；特朗普改口称不会签署芯片管制法案，但会默许其推进生效；商务部称对美两起贸易壁垒调查结论将适时公布；央视曝光多家酒厂偷排废水及物流园通风报信乱象；嫦娥、比亚迪智驾等产业科技动态受关注。",
     "items": [
       {
-        "id": "7ad75ce1be9729e90caa",
-        "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
-        "summary": "证监会、央行等多部门发声，加力发挥“国家队”稳市作用，完善稳市机制并提供充足流动性。",
+        "id": "6f47db1e0749d602ab12",
+        "title": "【早报】证监会、央行等部门将谋划出台更多增量政策；商务部：对美两起贸易壁垒调查结论将适时公布",
+        "summary": "证监会、央行等部门将谋划出台更多增量政策，商务部称对美两起贸易壁垒调查结论将适时公布。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2573383",
-        "publishedAt": "2026-12-27T23:48:53Z"
-      },
-      {
-        "id": "7574846d60c08343d3f9",
-        "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
-        "summary": "50多家第三方支付机构遭黑客AI入侵，系国内金融系统首例，高盛此前已警告“AI网安税”。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3788979",
-        "publishedAt": "2026-12-27T23:48:53Z"
+        "url": "https://www.cls.cn/detail/2573840",
+        "publishedAt": "2026-12-28T06:18:35Z"
       },
       {
         "id": "614391b17b054db4d478",
         "title": "江西省委原常委、原常务副省长任珠峰被查",
-        "summary": "江西省委原常委、原常务副省长任珠峰接受审查调查，曾因39死火灾被问责。",
+        "summary": "江西省委原常委、原常务副省长任珠峰涉嫌严重违纪违法，正接受纪律审查和监察调查。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34798190",
-        "publishedAt": "2026-12-27T23:48:53Z"
+        "publishedAt": "2026-12-28T06:18:35Z"
       },
       {
-        "id": "8a9f32007c65abf44c96",
-        "title": "前11个月 高技术产业引资同比增长26.5%",
-        "summary": "前11个月高技术产业实际使用外资同比增长26.5%，显示外资结构持续优化。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7723575584827375635/",
-        "publishedAt": "2026-12-27T23:48:53Z"
-      },
-      {
-        "id": "05e4a635f8fb35531342",
-        "title": "加共体对美国军事威胁古巴表示关切",
-        "summary": "加勒比共同体对美国军事威胁古巴表示关切，呼吁各方保持克制。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7724015654742950410/",
-        "publishedAt": "2026-12-27T23:48:53Z"
-      },
-      {
-        "id": "c3b79110f7f729b21e01",
-        "title": "【早报】工信部：做好光伏、锂电池等的产能调控；国家数据局：研究出台相关政策促进词元生产供给",
-        "summary": "工信部部署光伏、锂电池产能调控，国家数据局将研究政策促进词元生产供给。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2573565",
-        "publishedAt": "2026-12-27T23:48:53Z"
+        "id": "788996a141e03ea5eb15",
+        "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
+        "summary": "特朗普再改口称不会签署芯片管制法案，但会默许其推进生效，称法案严重损害美中关系。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789000",
+        "publishedAt": "2026-12-28T06:18:35Z"
       },
       {
         "id": "26d42bcb0da6bba3f978",
         "title": "商务部：对美两起贸易壁垒调查结论将适时公布",
-        "summary": "商务部表示，对美两起贸易壁垒调查结论将适时公布。",
+        "summary": "商务部表示，对美两起贸易壁垒调查结论将适时公布，相关调查工作正在推进。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34797541",
-        "publishedAt": "2026-12-27T23:48:53Z"
+        "publishedAt": "2026-12-28T06:18:35Z"
       },
       {
-        "id": "8e93a857ebf19803caab",
-        "title": "京沪高铁告别和谐号",
-        "summary": "京沪高铁告别“和谐号”列车，运行车型迎来更新换代。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E4%BA%AC%E6%B2%AA%E9%AB%98%E9%93%81%E5%91%8A%E5%88%AB%E5%92%8C%E8%B0%90%E5%8F%B7",
-        "publishedAt": "2026-12-27T23:48:53Z"
+        "id": "fe1e1e7a203f985fe621",
+        "title": "央视曝光多家酒厂偷排废水：有农田发黑撂荒，村民“臭到不敢开窗”",
+        "summary": "央视曝光多家酒厂偷排废水，导致农田发黑撂荒，村民称臭到不敢开窗，引发环保关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34798293",
+        "publishedAt": "2026-12-28T06:18:35Z"
+      },
+      {
+        "id": "652a352814a9cd826898",
+        "title": "央视起底“不怕查”的物流园：检查前有人通风报信，商户停工清扫迎检",
+        "summary": "央视起底“不怕查”的物流园：检查前有人通风报信，商户停工清扫迎检，监管漏洞引关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34797190",
+        "publishedAt": "2026-12-28T06:18:35Z"
+      },
+      {
+        "id": "d66d8236a8a8bf08bec6",
+        "title": "多部门研究部署，2027年要做这些事",
+        "summary": "多部门研究部署2027年重点工作，涉及经济、民生、安全等多个领域。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2573772",
+        "publishedAt": "2026-12-28T06:18:35Z"
+      },
+      {
+        "id": "f632b9453979101d5ae7",
+        "title": "天神之眼C“少赚150亿”、L3级自动驾驶2028年全面就绪 比亚迪智驾分步推进中",
+        "summary": "比亚迪智驾分步推进：天神之眼C“少赚150亿”，L3级自动驾驶2028年全面就绪。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2573784",
+        "publishedAt": "2026-12-28T06:18:35Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，古巴局势因美方军事施压持续紧张，塞尔维亚学生运动候选人赢得总统选举，黎巴嫩、苏丹、刚果（金）等地冲突与疫情形势严峻。",
+    "overview": "国际要闻聚焦：特朗普拒签AI芯片出口管制法案但允许其推进；塞尔维亚学生运动支持的总统候选人宣布胜选；以色列空袭黎巴嫩击杀真主党高级军事指挥官，贝鲁特郊区发生爆炸；乌克兰首次仅用国产弹道导弹打击俄罗斯；刚果（金）埃博拉确诊病例突破1.4万例；美国东海岸将遭强风暴袭击；印度银行业面临网络安全事件；澳大利亚部分地区面临极端高温和灾难性火险。",
     "items": [
       {
-        "id": "09c989e63a11dc8e9bab",
-        "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-        "summary": "特朗普称美国有机会“解放古巴”，美议员警告勿对古巴动武，地区紧张加剧。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-        "publishedAt": "2026-12-27T13:47:29Z"
+        "id": "bb060526fb18393edbda",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "summary": "特朗普称不会签署限制AI芯片出口的法案，认为其损害美中关系，但将允许法案不经签署推进生效。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-27T20:52:41Z"
       },
       {
-        "id": "edd9991ba31b31d2d4aa",
-        "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-        "summary": "塞尔维亚学生运动支持的化学教授宣布赢得总统选举，初步数据得票率超八成。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-        "publishedAt": "2026-12-27T14:33:48Z"
+        "id": "419f443395a1556a27b5",
+        "title": "Serbia's student-led movement declares victory in presidential election",
+        "summary": "塞尔维亚学生运动支持的候选人萨伊奇奇宣布赢得总统选举，初步数据显示得票率83.7%。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-27T19:10:33Z"
       },
       {
         "id": "979a639e5788d27585b1",
         "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-        "summary": "以色列空袭黎巴嫩击杀真主党高级军事指挥官，为近期最接近贝鲁特的打击。",
+        "summary": "以色列空袭黎巴嫩击杀真主党高级军事指挥官，为近期最接近贝鲁特的打击，地区紧张加剧。",
         "source": "NPR World",
         "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
         "publishedAt": "2026-12-27T06:56:47Z"
-      },
-      {
-        "id": "510e0b951f398920cdd0",
-        "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-        "summary": "加勒比共同体提出在古巴与美国之间斡旋，呼吁克制，特朗普权衡军事行动。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-        "publishedAt": "2026-12-27T11:20:39Z"
-      },
-      {
-        "id": "273963130229d1755b1c",
-        "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-        "summary": "孟加拉国哈西娜预计返国前爆发致命骚乱，一名警察死亡，政府承诺逮捕前总理。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-        "publishedAt": "2026-12-27T15:30:10Z"
       },
       {
         "id": "b7c8801a7b52468f9204",
@@ -132,12 +116,28 @@
         "publishedAt": "2026-12-27T11:07:38Z"
       },
       {
-        "id": "2eb600332d1e203c9822",
-        "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-        "summary": "苏丹宣布埃塞俄比亚为“侵略国”，指控其从领土发动攻击，地区紧张升级。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-        "publishedAt": "2026-12-27T11:27:35Z"
+        "id": "347150388040fc4e9ddf",
+        "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+        "summary": "强风暴预计将袭击美国东海岸14州，带来暴雨和大风，或干扰年末假期出行。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+        "publishedAt": "2026-12-27T12:55:45Z"
+      },
+      {
+        "id": "1b1ac04c9885d0a8bedd",
+        "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+        "summary": "印度银行业面临网络安全事件，Saraswat Bank暂停数字服务，Axis Bank亦报告安全漏洞。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-27T21:02:00Z"
+      },
+      {
+        "id": "7679ff1888a98c55ff51",
+        "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+        "summary": "澳大利亚维多利亚州和南澳州面临极端高温和灾难性火险，墨尔本预计达40摄氏度。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+        "publishedAt": "2026-12-27T21:15:07Z"
       }
     ]
   }
