@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T02:56:20Z",
+  "generatedAt": "2026-12-29T12:27:37Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内新闻聚焦美国对古巴军事打击引发的外交与市场连锁反应，以及俄导弹误入芬兰、网络与数据安全、产业科技动态等议题。",
+    "overview": "国内关注美古冲突外溢与多部门回应，宏观层面聚焦2027年政策、银行风险及央企增持回购，科技与民生议题同步升温。",
     "items": [
       {
-        "id": "1de454ecab4f16829e59",
-        "title": "外交部发言人就美国对古巴发动打击答记者问",
-        "summary": "外交部发言人就美国对古巴发动打击答记者问，表明中方立场。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34803616",
-        "publishedAt": "2026-12-29T02:56:20Z"
-      },
-      {
-        "id": "62cac8b847480ffc72fe",
-        "title": "应中俄要求 联合国安理会紧急开会",
-        "summary": "应中俄要求，联合国安理会就美国打击古巴举行紧急会议。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%BA%94%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82+%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E7%B4%A7%E6%80%A5%E5%BC%80%E4%BC%9A",
-        "publishedAt": "2026-12-29T02:56:20Z"
+        "id": "0d798ca72bdca8bd7ea0",
+        "title": "中方：美方应立即停止对古巴军事行动",
+        "summary": "中方回应美对古巴军事行动，要求美方立即停止相关军事行为。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7724634381142347290/",
+        "publishedAt": "2026-12-29T12:27:37Z"
       },
       {
         "id": "1131204ca0f31901937b",
         "title": "古巴宣布与美国断交，要求美外交人员立即撤离",
-        "summary": "古巴宣布与美国断交，并要求美外交人员立即撤离。",
+        "summary": "古巴宣布与美断交并要求美外交人员立即撤离，双边关系骤紧。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34804350",
-        "publishedAt": "2026-12-29T02:56:20Z"
+        "publishedAt": "2026-12-29T12:27:37Z"
       },
       {
-        "id": "e0b7097370eeb2bc1c2b",
-        "title": "普京：俄导弹因技术故障误入芬兰",
-        "summary": "普京称俄导弹因技术故障误入芬兰，事件引发地区安全关注。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7724379484895510568/",
-        "publishedAt": "2026-12-29T02:56:20Z"
-      },
-      {
-        "id": "4f8612f976dbdad89cef",
-        "title": "多家银行紧急排查“银企直连”安全漏洞，业内：24日后未再听说类似事件，投入加码将成趋势",
-        "summary": "多家银行紧急排查“银企直连”安全漏洞，业内预计安全投入将加码。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2574861",
-        "publishedAt": "2026-12-29T02:56:20Z"
-      },
-      {
-        "id": "c236278486dc658a3f73",
-        "title": "美股收盘：美国空袭古巴引发避险情绪 三大指数集体收跌",
-        "summary": "美国空袭古巴引发避险情绪，美股三大指数集体收跌。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2575017",
-        "publishedAt": "2026-12-29T02:56:20Z"
-      },
-      {
-        "id": "0d1e2908fc0aab59baef",
-        "title": "台积电被曝敲定2027年涨价方案：先进制程涨幅5%-10%，2纳米订单排到2028年，连续四年涨价预期升温",
-        "summary": "台积电被曝敲定2027年涨价方案，先进制程涨幅5%至10%。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789041",
-        "publishedAt": "2026-12-29T02:56:20Z"
-      },
-      {
-        "id": "8ad839f0074039d6ac3f",
-        "title": "多家外航收紧充电宝登机规定：超3万毫安时将禁止携带，严禁机上充电",
-        "summary": "多家外航收紧充电宝登机规定，超3万毫安时将禁止携带。",
+        "id": "47c08312efc9bc563991",
+        "title": "王毅：反对美国任意对古巴使用武力，谴责一切公然违反国际法的行径",
+        "summary": "王毅反对美任意对古巴使用武力，谴责违反国际法的行径。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34803670",
-        "publishedAt": "2026-12-29T02:56:20Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34802076",
+        "publishedAt": "2026-12-29T12:27:37Z"
+      },
+      {
+        "id": "7a962d7abbc9d40dada1",
+        "title": "2027年“两新”政策“上新”",
+        "summary": "2027年“两新”政策“上新”，扩大设备更新与消费品以旧换新支持。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2575978",
+        "publishedAt": "2026-12-29T12:27:37Z"
+      },
+      {
+        "id": "45eccc7d4cd42b02302e",
+        "title": "国资委：持续督导中央企业及控股上市公司积极落实增持回购计划",
+        "summary": "国资委持续督导央企及控股上市公司落实增持回购计划。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2575964",
+        "publishedAt": "2026-12-29T12:27:37Z"
+      },
+      {
+        "id": "8caf4020cc6040c9ba77",
+        "title": "公安部刑侦局：银企直联遭AI攻击，请企事业单位立即排查安全风险",
+        "summary": "公安部刑侦局警示银企直联遭AI攻击，要求企事业单位立即排查。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789120",
+        "publishedAt": "2026-12-29T12:27:37Z"
+      },
+      {
+        "id": "11b888f5168e85b3c451",
+        "title": "上海：建设面向智能体的词元（Token）工厂",
+        "summary": "上海提出建设面向智能体的词元工厂，布局智能体基础设施。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34806540",
+        "publishedAt": "2026-12-29T12:27:37Z"
+      },
+      {
+        "id": "f00448105335e9544bbf",
+        "title": "摩尔线程官宣全国产化“庐山”工程 新一代GPU支撑“国芯训国模”落地",
+        "summary": "摩尔线程官宣全国产化“庐山”工程，新一代GPU支撑国芯训国模。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2575576",
+        "publishedAt": "2026-12-29T12:27:37Z"
       }
     ]
   },
   "global": {
-    "overview": "国际新闻以美国空袭古巴后的地缘政治震荡为核心，涵盖全球市场反应、国际谴责、地区冲突与科技安全事件。",
+    "overview": "全球焦点高度集中于美国空袭古巴及其连锁反应，国际谴责、联合国紧急磋商与市场波动并行，另有苏丹冲突、加沙洪灾等风险。",
     "items": [
       {
-        "id": "3df6b8451353479f0c58",
-        "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-        "summary": "特朗普称美国“可能走到底”，多国领导人谴责对古巴空袭。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-        "publishedAt": "2026-12-28T16:42:34Z"
-      },
-      {
-        "id": "3bcb92b0f493c8071080",
-        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-        "summary": "英国折扣零售商Poundstretcher接近破产管理，恐危及数千岗位。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-        "publishedAt": "2026-12-28T09:46:51Z"
-      },
-      {
-        "id": "ba5d59094a070e9dc354",
-        "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-        "summary": "亚洲股市攀升，投资者淡化美国打击古巴的影响。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-        "publishedAt": "2026-12-28T18:30:44Z"
-      },
-      {
-        "id": "29196df8b276d466f703",
-        "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-        "summary": "从法国到墨西哥、巴西，国际社会迅速谴责美国对古巴的“精确打击”。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-        "publishedAt": "2026-12-28T07:00:24Z"
-      },
-      {
-        "id": "ebefeaafcb9d7e5ddeed",
-        "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-        "summary": "苏丹边境战事致数千人逃离，联合国警告埃塞俄比亚紧张局势升级。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-        "publishedAt": "2026-12-28T18:11:39Z"
-      },
-      {
-        "id": "41a40044033671e71657",
-        "title": "Major airlines halt flights to Cuba after US air strikes",
-        "summary": "美国空袭古巴后，多家主要航空公司暂停赴古巴航班并改道。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-        "publishedAt": "2026-12-28T09:12:17Z"
-      },
-      {
-        "id": "8ee11316ef9f09df2e07",
-        "title": "Major breach of Ansible's official registry",
-        "summary": "Ansible官方注册库发生重大安全 breach，引发供应链安全担忧。",
-        "source": "Hacker News",
-        "url": "https://lava.security/blog/ansible-galaxy-compromise",
-        "publishedAt": "2026-12-28T09:00:54Z"
-      },
-      {
-        "id": "7163f667e7a388db3eb7",
-        "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-        "summary": "普京就俄导弹误入芬兰领空致歉，并会晤到访的斯洛伐克总理菲佐。",
+        "id": "152bc95825a941c14bac",
+        "title": "Hasina's failed return poses a dilemma for India",
+        "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India",
         "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-28T11:26:00Z"
+        "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-29T04:24:00Z"
+      },
+      {
+        "id": "ff3358207ba6507ce245",
+        "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+        "summary": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "publishedAt": "2026-12-29T04:12:57Z"
+      },
+      {
+        "id": "893356769f3aa0621990",
+        "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+        "summary": "British foreign secretary says he has seen no evidence to ‘justify this military",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+        "publishedAt": "2026-12-29T04:12:12Z"
+      },
+      {
+        "id": "8cc5eed61fb1cc14723a",
+        "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+        "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but ther",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+        "publishedAt": "2026-12-29T04:08:45Z"
+      },
+      {
+        "id": "3f399e904924bdb9d9aa",
+        "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+        "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, ",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+        "publishedAt": "2026-12-29T04:07:57Z"
+      },
+      {
+        "id": "38da48106ac5eab456cf",
+        "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+        "summary": "In-depth interviews suggest genre’s popularity stems from its ability to shine l",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+        "publishedAt": "2026-12-29T04:04:52Z"
+      },
+      {
+        "id": "671c41737278d915854e",
+        "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+        "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on ",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+        "publishedAt": "2026-12-29T03:55:12Z"
+      },
+      {
+        "id": "a4cc432c3c8902611b08",
+        "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+        "summary": "Viral social media posts claim to show US strike on Cuba, featuring footage of e",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-29T03:51:00Z"
       }
     ]
   }
