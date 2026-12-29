@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-29",
-  "generatedAt": "2026-12-28T18:59:10Z",
+  "generatedAt": "2026-12-29T02:56:20Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内重点关注美国对古巴军事打击及中方谴责、金融市场波动、经济成绩单、科技与民生政策，以及芯片出口、AI产业动向。",
+    "overview": "国内新闻聚焦美国对古巴军事打击引发的外交与市场连锁反应，以及俄导弹误入芬兰、网络与数据安全、产业科技动态等议题。",
     "items": [
-      {
-        "id": "33f3b97a91710497838c",
-        "title": "特朗普称美军已对古巴发动精确打击",
-        "summary": "特朗普称美军已对古巴发动精确打击，哈瓦那港军事设施受损，国际社会高度关注。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34802212",
-        "publishedAt": "2026-12-28T18:59:10Z"
-      },
       {
         "id": "1de454ecab4f16829e59",
         "title": "外交部发言人就美国对古巴发动打击答记者问",
-        "summary": "外交部发言人就美国对古巴发动打击答记者问，中方强烈谴责美方军事行动。",
+        "summary": "外交部发言人就美国对古巴发动打击答记者问，表明中方立场。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34803616",
-        "publishedAt": "2026-12-28T18:59:10Z"
+        "publishedAt": "2026-12-29T02:56:20Z"
       },
       {
-        "id": "8b5e4480afdede798abd",
-        "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
-        "summary": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789038",
-        "publishedAt": "2026-12-28T18:59:10Z"
+        "id": "62cac8b847480ffc72fe",
+        "title": "应中俄要求 联合国安理会紧急开会",
+        "summary": "应中俄要求，联合国安理会就美国打击古巴举行紧急会议。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%BA%94%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82+%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E7%B4%A7%E6%80%A5%E5%BC%80%E4%BC%9A",
+        "publishedAt": "2026-12-29T02:56:20Z"
       },
       {
-        "id": "788996a141e03ea5eb15",
-        "title": "6天4变？特朗普“再改口”：不会签署芯片管制法案，但会默许其推进生效",
-        "summary": "特朗普再改口称不会签署芯片管制法案，但会默许其推进生效，对华芯片出口政策仍存变数。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789000",
-        "publishedAt": "2026-12-28T18:59:10Z"
+        "id": "1131204ca0f31901937b",
+        "title": "古巴宣布与美国断交，要求美外交人员立即撤离",
+        "summary": "古巴宣布与美国断交，并要求美外交人员立即撤离。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34804350",
+        "publishedAt": "2026-12-29T02:56:20Z"
       },
       {
-        "id": "382645d0d7edb9c3b3fd",
-        "title": "我国经济交出亮眼成绩单",
-        "summary": "我国经济交出亮眼成绩单，多项指标显示经济持续回升向好。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%BA%A4%E5%87%BA%E4%BA%AE%E7%9C%BC%E6%88%90%E7%BB%A9%E5%8D%95%23",
-        "publishedAt": "2026-12-28T18:59:10Z"
-      },
-      {
-        "id": "498a74a1e725d1546d55",
-        "title": "万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标",
-        "summary": "OpenAI收入增速放缓，Q4业绩未达内部目标，万亿估值承压。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2574638",
-        "publishedAt": "2026-12-28T18:59:10Z"
-      },
-      {
-        "id": "f117d7bffb1c5a4bdc36",
-        "title": "财政部、税务总局明确契税有关事项",
-        "summary": "财政部、税务总局明确契税有关事项，进一步规范契税征管。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2574454",
-        "publishedAt": "2026-12-28T18:59:10Z"
+        "id": "e0b7097370eeb2bc1c2b",
+        "title": "普京：俄导弹因技术故障误入芬兰",
+        "summary": "普京称俄导弹因技术故障误入芬兰，事件引发地区安全关注。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7724379484895510568/",
+        "publishedAt": "2026-12-29T02:56:20Z"
       },
       {
         "id": "4f8612f976dbdad89cef",
         "title": "多家银行紧急排查“银企直连”安全漏洞，业内：24日后未再听说类似事件，投入加码将成趋势",
-        "summary": "多家银行紧急排查“银企直连”安全漏洞，业内称投入加码将成趋势。",
+        "summary": "多家银行紧急排查“银企直连”安全漏洞，业内预计安全投入将加码。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2574861",
-        "publishedAt": "2026-12-28T18:59:10Z"
+        "publishedAt": "2026-12-29T02:56:20Z"
+      },
+      {
+        "id": "c236278486dc658a3f73",
+        "title": "美股收盘：美国空袭古巴引发避险情绪 三大指数集体收跌",
+        "summary": "美国空袭古巴引发避险情绪，美股三大指数集体收跌。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2575017",
+        "publishedAt": "2026-12-29T02:56:20Z"
+      },
+      {
+        "id": "0d1e2908fc0aab59baef",
+        "title": "台积电被曝敲定2027年涨价方案：先进制程涨幅5%-10%，2纳米订单排到2028年，连续四年涨价预期升温",
+        "summary": "台积电被曝敲定2027年涨价方案，先进制程涨幅5%至10%。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789041",
+        "publishedAt": "2026-12-29T02:56:20Z"
+      },
+      {
+        "id": "8ad839f0074039d6ac3f",
+        "title": "多家外航收紧充电宝登机规定：超3万毫安时将禁止携带，严禁机上充电",
+        "summary": "多家外航收紧充电宝登机规定，超3万毫安时将禁止携带。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34803670",
+        "publishedAt": "2026-12-29T02:56:20Z"
       }
     ]
   },
   "global": {
-    "overview": "国际聚焦美国打击古巴引发的多国反应、地区安全与市场影响，并关注俄乌冲突、塞尔维亚大选、孟加拉国政局及极端天气等事件。",
+    "overview": "国际新闻以美国空袭古巴后的地缘政治震荡为核心，涵盖全球市场反应、国际谴责、地区冲突与科技安全事件。",
     "items": [
       {
-        "id": "18851d135d472d2c9111",
-        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-        "summary": "英国政府对美国打击古巴表示关切，强调维护国际法至关重要，但未直接谴责特朗普。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-        "publishedAt": "2026-12-28T10:37:22Z"
-      },
-      {
-        "id": "a9aa7a22c32720591a5a",
-        "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-        "summary": "特朗普称美国“可能一路走到底”，多国领导人谴责对古巴空袭，地区紧张升级。",
+        "id": "3df6b8451353479f0c58",
+        "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+        "summary": "特朗普称美国“可能走到底”，多国领导人谴责对古巴空袭。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-        "publishedAt": "2026-12-28T09:40:38Z"
-      },
-      {
-        "id": "29196df8b276d466f703",
-        "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-        "summary": "从法国到墨西哥、巴西，国际社会迅速谴责美国对古巴发动“精确打击”。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-        "publishedAt": "2026-12-28T07:00:24Z"
-      },
-      {
-        "id": "41a40044033671e71657",
-        "title": "Major airlines halt flights to Cuba after US air strikes",
-        "summary": "美国空袭古巴后，多家主要航空公司暂停赴古巴航班，并改道避开古巴领空。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-        "publishedAt": "2026-12-28T09:12:17Z"
-      },
-      {
-        "id": "c7755014d0e8fc11e7a3",
-        "title": "Virginia zoo welcomes birth of baby pygmy hippo",
-        "summary": "美国弗吉尼亚州一家动物园迎来侏儒河马幼崽出生，母子平安。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
-        "publishedAt": "2026-12-28T09:52:45Z"
+        "publishedAt": "2026-12-28T16:42:34Z"
       },
       {
         "id": "3bcb92b0f493c8071080",
         "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-        "summary": "英国折扣零售商Poundstretcher接近破产管理，恐危及3000多个工作岗位。",
+        "summary": "英国折扣零售商Poundstretcher接近破产管理，恐危及数千岗位。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
         "publishedAt": "2026-12-28T09:46:51Z"
       },
       {
-        "id": "7a80290212d193789d26",
-        "title": "Why South Korea's students have lost faith in another leader",
-        "summary": "经济困境与司法独立担忧引发韩国学生抗议，对总统李在明的信任面临考验。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-28T09:38:00Z"
+        "id": "ba5d59094a070e9dc354",
+        "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+        "summary": "亚洲股市攀升，投资者淡化美国打击古巴的影响。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+        "publishedAt": "2026-12-28T18:30:44Z"
       },
       {
-        "id": "b5823417dfa4b5e5b53a",
-        "title": "US markets dip amid geopolitical tensions and Cuba military strike",
-        "summary": "地缘政治紧张与美国打击古巴致美股下跌，国防股逆势走强，洛克希德·马丁等小幅上涨。",
+        "id": "29196df8b276d466f703",
+        "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+        "summary": "从法国到墨西哥、巴西，国际社会迅速谴责美国对古巴的“精确打击”。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+        "publishedAt": "2026-12-28T07:00:24Z"
+      },
+      {
+        "id": "ebefeaafcb9d7e5ddeed",
+        "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+        "summary": "苏丹边境战事致数千人逃离，联合国警告埃塞俄比亚紧张局势升级。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
-        "publishedAt": "2026-12-28T08:35:06Z"
+        "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+        "publishedAt": "2026-12-28T18:11:39Z"
+      },
+      {
+        "id": "41a40044033671e71657",
+        "title": "Major airlines halt flights to Cuba after US air strikes",
+        "summary": "美国空袭古巴后，多家主要航空公司暂停赴古巴航班并改道。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+        "publishedAt": "2026-12-28T09:12:17Z"
+      },
+      {
+        "id": "8ee11316ef9f09df2e07",
+        "title": "Major breach of Ansible's official registry",
+        "summary": "Ansible官方注册库发生重大安全 breach，引发供应链安全担忧。",
+        "source": "Hacker News",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "publishedAt": "2026-12-28T09:00:54Z"
+      },
+      {
+        "id": "7163f667e7a388db3eb7",
+        "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+        "summary": "普京就俄导弹误入芬兰领空致歉，并会晤到访的斯洛伐克总理菲佐。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-28T11:26:00Z"
       }
     ]
   }
