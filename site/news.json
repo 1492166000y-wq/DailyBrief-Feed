@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2026-12-30",
-  "generatedAt": "2026-12-29T21:11:29Z",
+  "generatedAt": "2026-12-30T02:40:37Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内焦点：国资委出手稳市并定调考核激励，2027年消费品以旧换新及国补政策优化，上海布局智能体词元工厂，公安部警示银企直联AI攻击风险。",
+    "overview": "国内要闻聚焦习近平新年贺词、央企稳市机制深化及2027年“国补”政策调整，同时关注AI安全风险与重点产业政策动向。",
     "items": [
       {
-        "id": "49402eb18276e85af404",
-        "title": "国资委健全央企稳市常态化：加大回购增持力度，稳市见效考核加分，符合条件可容错免责",
-        "summary": "国资委健全央企稳市常态化机制，加大回购增持力度，稳市见效考核加分，符合条件可容错免责。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789135",
-        "publishedAt": "2026-12-29T21:11:29Z"
+        "id": "5b78f5226607503a8668",
+        "title": "习近平将发表新年贺词",
+        "summary": "习近平将发表新年贺词，回顾一年成就并展望未来发展。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7724910410935091236/",
+        "publishedAt": "2026-12-30T02:40:37Z"
       },
       {
-        "id": "74252d1f46a292292d1d",
-        "title": "2027年消费品以旧换新优化调整的主要考虑是什么？国家发改委回应",
-        "summary": "国家发改委回应2027年消费品以旧换新优化调整主要考虑，推动政策精准发力。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2576004",
-        "publishedAt": "2026-12-29T21:11:29Z"
-      },
-      {
-        "id": "11b888f5168e85b3c451",
-        "title": "上海：建设面向智能体的词元（Token）工厂",
-        "summary": "上海提出建设面向智能体的词元（Token）工厂，布局人工智能基础设施。",
+        "id": "bdc1f38325859f8404bd",
+        "title": "国务院国资委就健全中央企业常态化稳市机制答问",
+        "summary": "国资委就健全央企常态化稳市机制答问，明确加大回购增持与考核激励。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34806540",
-        "publishedAt": "2026-12-29T21:11:29Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34810247",
+        "publishedAt": "2026-12-30T02:40:37Z"
+      },
+      {
+        "id": "18965d82565e706804d2",
+        "title": "国资委首度定调，长钱稳市可做考核加分，也可容错免责",
+        "summary": "国资委首度定调长钱稳市：可做考核加分，符合条件可容错免责。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2576171",
+        "publishedAt": "2026-12-30T02:40:37Z"
       },
       {
         "id": "8caf4020cc6040c9ba77",
         "title": "公安部刑侦局：银企直联遭AI攻击，请企事业单位立即排查安全风险",
-        "summary": "公安部刑侦局通报银企直联遭AI攻击，要求企事业单位立即排查安全风险。",
+        "summary": "公安部刑侦局预警：银企直联遭AI攻击，要求企事业单位立即排查安全风险。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3789120",
-        "publishedAt": "2026-12-29T21:11:29Z"
-      },
-      {
-        "id": "062b793ce29faea01cf7",
-        "title": "多家央国企股价跌入1元区 国资委出手",
-        "summary": "多家央国企股价跌入1元区，国资委出手稳定市场预期。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E5%A4%AE%E5%9B%BD%E4%BC%81%E8%82%A1%E4%BB%B7%E8%B7%8C%E5%85%A51%E5%85%83%E5%8C%BA+%E5%9B%BD%E8%B5%84%E5%A7%94%E5%87%BA%E6%89%8B",
-        "publishedAt": "2026-12-29T21:11:29Z"
-      },
-      {
-        "id": "b25dbed973d0c5b6e7fc",
-        "title": "外交部：美方应立即停止对古巴的军事行动，停止一切形式的胁迫施压",
-        "summary": "外交部敦促美方立即停止对古巴军事行动，停止一切形式胁迫施压。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34808505",
-        "publishedAt": "2026-12-29T21:11:29Z"
+        "publishedAt": "2026-12-30T02:40:37Z"
       },
       {
         "id": "710fff283755d5cf54b4",
         "title": "2027年汽车“两新”政策现三大变化、首增“新购”“新能源皮卡”补贴 相关细则有望年内出台",
-        "summary": "2027年汽车“两新”政策现三大变化，首增“新购”及新能源皮卡补贴，细则有望年内出台。",
+        "summary": "2027年汽车“两新”政策三大变化：首增“新购”与新能源皮卡补贴，细则有望年内出台。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2576167",
-        "publishedAt": "2026-12-29T21:11:29Z"
+        "publishedAt": "2026-12-30T02:40:37Z"
+      },
+      {
+        "id": "11b888f5168e85b3c451",
+        "title": "上海：建设面向智能体的词元（Token）工厂",
+        "summary": "上海提出建设面向智能体的词元（Token）工厂，布局AI基础设施。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34806540",
+        "publishedAt": "2026-12-30T02:40:37Z"
+      },
+      {
+        "id": "61357ea2a7a0e86fe48f",
+        "title": "美股收盘：三大指数连续第二日收跌 AI交易再遭冲击 美债收益率升破5%",
+        "summary": "美股三大指数连续第二日收跌，AI交易再遭冲击，美债收益率升破5%。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2576307",
+        "publishedAt": "2026-12-30T02:40:37Z"
       },
       {
         "id": "43d6cb95c6dd21e81802",
         "title": "直击全国单抗集采开标：超300亿市场洗牌！参照药也“拼”报价 企业称“拿出了所有诚意”",
-        "summary": "全国单抗集采开标，超300亿市场洗牌，企业称报价已拿出所有诚意。",
+        "summary": "全国单抗集采开标：超300亿市场洗牌，参照药同台竞价，企业称拿出诚意。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2576183",
-        "publishedAt": "2026-12-29T21:11:29Z"
+        "publishedAt": "2026-12-30T02:40:37Z"
       }
     ]
   },
   "global": {
-    "overview": "国际焦点：美国对古巴军事打击引发联合国安理会多方谴责，拉美国家联合发声；国际空间站完成冷却系统修复；极端天气袭击美国东西海岸。",
+    "overview": "国际热点围绕美国对古巴军事行动引发的安理会紧急会议与多国谴责，并关注谷歌AI代码遭窃、全球科技与安全议题。",
     "items": [
       {
         "id": "9104ab2e8f467a85e748",
         "title": "US isolated as UN security council members condemn attack on Cuba",
-        "summary": "联合国安理会紧急会议上，美国因对古巴军事打击遭盟友及其他大国谴责，外交上陷入孤立。",
+        "summary": "安理会紧急会议上美国遭孤立，多国谴责对古巴袭击违反国际法。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-        "publishedAt": "2026-12-29T12:52:58Z"
+        "publishedAt": "2026-12-29T13:44:29Z"
       },
       {
         "id": "d73b902f6343cab636c6",
         "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-        "summary": "美国在安理会紧急会议上为袭击古巴辩护，中俄强烈批评，联合国秘书长指其违反国际法。",
+        "summary": "美国在联合国紧急会议上为袭击古巴辩护，中俄强烈批评，古特雷斯指其违反国际法。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T12:40:58Z"
+        "publishedAt": "2026-12-29T17:21:28Z"
+      },
+      {
+        "id": "92df4959a71140576889",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "summary": "谷歌称圣诞节黑客入侵中尖端AI代码被盗，事件加剧AI安全担忧。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-29T18:07:18Z"
+      },
+      {
+        "id": "9342da8b90b287f9a729",
+        "title": "Cuba backlash puts distance between US and European allies",
+        "summary": "古巴问题 backlash 使美国与欧洲盟友产生距离，紧急会议凸显分歧。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-29T17:33:11Z"
       },
       {
         "id": "09d7f76b66f505c5a50e",
         "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-        "summary": "巴西、加拿大、墨西哥外长联合谴责美国对古巴袭击，显示拉美国家在不确定性中深化联系。",
+        "summary": "巴西、加拿大、墨西哥外长联合谴责美国对古巴袭击，拉美国家深化协调。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
         "publishedAt": "2026-12-29T10:01:22Z"
       },
       {
-        "id": "5ac346582a27296c40f2",
-        "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-        "summary": "国际空间站宇航员完成第三次太空行走，修复冷却系统，恢复空间站全部功能。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-        "publishedAt": "2026-12-29T13:03:34Z"
-      },
-      {
-        "id": "046fc9ec1fea834f5844",
-        "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-        "summary": "英国首相表示“无法支持”特朗普对古巴打击，但避免直接谴责，部长们呼吁局势降级。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-        "publishedAt": "2026-12-29T10:57:39Z"
-      },
-      {
-        "id": "bd65f446d02821951cb2",
-        "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
-        "summary": "美国东北部遭遇东北风暴致三人死亡，西海岸面临强风暴，多州断电洪水。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
-        "publishedAt": "2026-12-29T10:57:36Z"
-      },
-      {
-        "id": "d1608d24e191024a6ecd",
-        "title": "US expands Tesla door handle probe to almost all vehicles in the country",
-        "summary": "美国监管机构将特斯拉车门把手调查扩大至几乎全部在美车辆，涉及近370万辆。",
+        "id": "18899311c2c8ab85ef4d",
+        "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+        "summary": "美国逮捕一名涉嫌与委内瑞拉马杜罗有关联的商人，指控其在马杜罗执政期间行贿获取合同。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-        "publishedAt": "2026-12-29T10:48:27Z"
+        "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+        "publishedAt": "2026-12-29T17:13:25Z"
       },
       {
-        "id": "07682efe18babce3ef79",
-        "title": "TSMC is looking to raise prices by 5% to 10% next year",
-        "summary": "台积电计划明年涨价5%至10%，或推高个人电脑和手机成本。",
-        "source": "Hacker News",
-        "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-        "publishedAt": "2026-12-29T08:49:53Z"
+        "id": "5d156b565ea97e862c65",
+        "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+        "summary": "美媒报道：对古巴军事行动前数小时，数十个Polymarket新账户下注，引发内幕交易担忧。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+        "publishedAt": "2026-12-29T09:22:00Z"
+      },
+      {
+        "id": "974b323d916111196a52",
+        "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+        "summary": "After already being hit by severe storms last week, parts of the eastern US are ",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-29T18:28:36Z"
       }
     ]
   }
