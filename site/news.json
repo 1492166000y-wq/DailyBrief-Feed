@@ -1,111 +1,95 @@
 {
   "version": 1,
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T02:40:37Z",
+  "generatedAt": "2026-12-30T11:50:40Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦习近平新年贺词、央企稳市机制深化及2027年“国补”政策调整，同时关注AI安全风险与重点产业政策动向。",
+    "overview": "国内时政聚焦人事任免、反腐与平台监管，宏观经济关注资本市场与消费政策，产业科技凸显AI基建与网络安全，民生领域涉及工资发放与档案证明。",
     "items": [
       {
-        "id": "5b78f5226607503a8668",
-        "title": "习近平将发表新年贺词",
-        "summary": "习近平将发表新年贺词，回顾一年成就并展望未来发展。",
+        "id": "122805d5962c45b6e4a9",
+        "title": "洪磊任外交部副部长",
+        "summary": "国务院任命洪磊为外交部副部长，人事调整涉及外交系统重要岗位。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7724910410935091236/",
-        "publishedAt": "2026-12-30T02:40:37Z"
+        "url": "https://www.toutiao.com/trending/7725020768161038390/",
+        "publishedAt": "2026-12-30T11:50:40Z"
       },
       {
-        "id": "bdc1f38325859f8404bd",
-        "title": "国务院国资委就健全中央企业常态化稳市机制答问",
-        "summary": "国资委就健全央企常态化稳市机制答问，明确加大回购增持与考核激励。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34810247",
-        "publishedAt": "2026-12-30T02:40:37Z"
+        "id": "0fae4f122b958ceb056e",
+        "title": "福建省纪委原书记魏晓奎被查",
+        "summary": "福建省纪委原书记魏晓奎涉嫌严重违纪违法，接受审查调查。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%A6%8F%E5%BB%BA%E7%9C%81%E7%BA%AA%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E9%AD%8F%E6%99%93%E5%A5%8E%E8%A2%AB%E6%9F%A5%23",
+        "publishedAt": "2026-12-30T11:50:40Z"
       },
       {
-        "id": "18965d82565e706804d2",
-        "title": "国资委首度定调，长钱稳市可做考核加分，也可容错免责",
-        "summary": "国资委首度定调长钱稳市：可做考核加分，符合条件可容错免责。",
+        "id": "03b983425147287508da",
+        "title": "美团外卖、淘宝闪购、京东外卖被约谈",
+        "summary": "市场监管部门约谈美团外卖、淘宝闪购、京东外卖，规范平台经营行为。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%96%E3%80%81%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E3%80%81%E4%BA%AC%E4%B8%9C%E5%A4%96%E5%8D%96%E8%A2%AB%E7%BA%A6%E8%B0%88",
+        "publishedAt": "2026-12-30T11:50:40Z"
+      },
+      {
+        "id": "56675e1814260d87249b",
+        "title": "中国国新、中国诚通：坚定看好中国资本市场发展前景",
+        "summary": "中国国新、中国诚通表态坚定看好中国资本市场发展前景，发挥国有资本作用。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2576171",
-        "publishedAt": "2026-12-30T02:40:37Z"
+        "url": "https://www.cls.cn/detail/2577404",
+        "publishedAt": "2026-12-30T11:50:40Z"
       },
       {
-        "id": "8caf4020cc6040c9ba77",
-        "title": "公安部刑侦局：银企直联遭AI攻击，请企事业单位立即排查安全风险",
-        "summary": "公安部刑侦局预警：银企直联遭AI攻击，要求企事业单位立即排查安全风险。",
+        "id": "8eeeb61937f4ee43e8e4",
+        "title": "2027年员工工资发放时间规定",
+        "summary": "人社部明确2027年员工工资发放时间规定，保障劳动者薪酬权益。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E6%97%B6%E9%97%B4%E8%A7%84%E5%AE%9A",
+        "publishedAt": "2026-12-30T11:50:40Z"
+      },
+      {
+        "id": "4ebe9bfe25fe1b26afa0",
+        "title": "言短意长丨档案查不到，不能又让群众自证“我妈是我妈”",
+        "summary": "澎湃评论关注档案查不到时群众被要求自证亲属关系，呼吁优化政务服务。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34810710",
+        "publishedAt": "2026-12-30T11:50:40Z"
+      },
+      {
+        "id": "7e9afeed4d5bdfb74b78",
+        "title": "2026营收破万亿！华为2027年战略定调：聚焦AI算力基建，突破供应瓶颈（附全文）",
+        "summary": "华为2026年营收破万亿，定调2027年聚焦AI算力基建并突破供应瓶颈。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789120",
-        "publishedAt": "2026-12-30T02:40:37Z"
+        "url": "https://wallstreetcn.com/articles/3789189",
+        "publishedAt": "2026-12-30T11:50:40Z"
       },
       {
-        "id": "710fff283755d5cf54b4",
-        "title": "2027年汽车“两新”政策现三大变化、首增“新购”“新能源皮卡”补贴 相关细则有望年内出台",
-        "summary": "2027年汽车“两新”政策三大变化：首增“新购”与新能源皮卡补贴，细则有望年内出台。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2576167",
-        "publishedAt": "2026-12-30T02:40:37Z"
-      },
-      {
-        "id": "11b888f5168e85b3c451",
-        "title": "上海：建设面向智能体的词元（Token）工厂",
-        "summary": "上海提出建设面向智能体的词元（Token）工厂，布局AI基础设施。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34806540",
-        "publishedAt": "2026-12-30T02:40:37Z"
-      },
-      {
-        "id": "61357ea2a7a0e86fe48f",
-        "title": "美股收盘：三大指数连续第二日收跌 AI交易再遭冲击 美债收益率升破5%",
-        "summary": "美股三大指数连续第二日收跌，AI交易再遭冲击，美债收益率升破5%。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2576307",
-        "publishedAt": "2026-12-30T02:40:37Z"
-      },
-      {
-        "id": "43d6cb95c6dd21e81802",
-        "title": "直击全国单抗集采开标：超300亿市场洗牌！参照药也“拼”报价 企业称“拿出了所有诚意”",
-        "summary": "全国单抗集采开标：超300亿市场洗牌，参照药同台竞价，企业称拿出诚意。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2576183",
-        "publishedAt": "2026-12-30T02:40:37Z"
+        "id": "8e70843686fb47ab8b26",
+        "title": "谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响",
+        "summary": "谷歌遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789156",
+        "publishedAt": "2026-12-30T11:50:40Z"
       }
     ]
   },
   "global": {
-    "overview": "国际热点围绕美国对古巴军事行动引发的安理会紧急会议与多国谴责，并关注谷歌AI代码遭窃、全球科技与安全议题。",
+    "overview": "国际时政围绕美国对古巴军事行动引发多方谴责与联合国安理会紧急会议，俄乌冲突持续，德国建筑坍塌与俄罗斯关联纵火案受调查，科技领域关注谷歌AI代码被盗。",
     "items": [
       {
         "id": "9104ab2e8f467a85e748",
         "title": "US isolated as UN security council members condemn attack on Cuba",
-        "summary": "安理会紧急会议上美国遭孤立，多国谴责对古巴袭击违反国际法。",
+        "summary": "联合国安理会紧急会议上美国遭孤立，多国谴责对古巴袭击违反国际法。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
         "publishedAt": "2026-12-29T13:44:29Z"
       },
       {
-        "id": "d73b902f6343cab636c6",
-        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-        "summary": "美国在联合国紧急会议上为袭击古巴辩护，中俄强烈批评，古特雷斯指其违反国际法。",
+        "id": "f0a19c58bdc3f2f88017",
+        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+        "summary": "特朗普称美方在打击后每日与古巴对话，联合国秘书长批评袭击违反国际法。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T17:21:28Z"
-      },
-      {
-        "id": "92df4959a71140576889",
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "summary": "谷歌称圣诞节黑客入侵中尖端AI代码被盗，事件加剧AI安全担忧。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T18:07:18Z"
-      },
-      {
-        "id": "9342da8b90b287f9a729",
-        "title": "Cuba backlash puts distance between US and European allies",
-        "summary": "古巴问题 backlash 使美国与欧洲盟友产生距离，紧急会议凸显分歧。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T17:33:11Z"
+        "publishedAt": "2026-12-29T23:34:28Z"
       },
       {
         "id": "09d7f76b66f505c5a50e",
@@ -116,28 +100,44 @@
         "publishedAt": "2026-12-29T10:01:22Z"
       },
       {
-        "id": "18899311c2c8ab85ef4d",
-        "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-        "summary": "美国逮捕一名涉嫌与委内瑞拉马杜罗有关联的商人，指控其在马杜罗执政期间行贿获取合同。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-        "publishedAt": "2026-12-29T17:13:25Z"
-      },
-      {
-        "id": "5d156b565ea97e862c65",
-        "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-        "summary": "美媒报道：对古巴军事行动前数小时，数十个Polymarket新账户下注，引发内幕交易担忧。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-        "publishedAt": "2026-12-29T09:22:00Z"
-      },
-      {
-        "id": "974b323d916111196a52",
-        "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-        "summary": "After already being hit by severe storms last week, parts of the eastern US are ",
+        "id": "ea93c4d0c64b2bf9de0e",
+        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+        "summary": "俄乌在新年停火前发动致命打击，双方原定进行大规模换俘。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T18:28:36Z"
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T03:29:11Z"
+      },
+      {
+        "id": "ab4f1b9c689dd91802e2",
+        "title": "Resident investigated after eight killed in German building collapse",
+        "summary": "德国勒沃库森建筑坍塌致八人死亡，含一名七岁女孩，警方调查爆炸嫌疑。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T03:30:30Z"
+      },
+      {
+        "id": "3d3290972ac5a8703448",
+        "title": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+        "summary": "德国联邦检察官接手涉俄纵火阴谋调查，两名拉脱维亚人被指受莫斯科指使。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-30T03:30:00Z"
+      },
+      {
+        "id": "92df4959a71140576889",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "summary": "谷歌称圣诞节黑客入侵并盗取尖端AI代码，事件与先进AI系统风险相关。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T02:47:35Z"
+      },
+      {
+        "id": "35fcf80720fdaded7837",
+        "title": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
+        "summary": "土耳其称俄制S-400已运离该国，或为从美国购买F-35战机扫清障碍。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-30T01:01:00Z"
       }
     ]
   }
