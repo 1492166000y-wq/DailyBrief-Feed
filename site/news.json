@@ -1,80 +1,104 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T17:52:51Z",
+  "generatedAt": "2026-12-31T23:32:31Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内要闻聚焦新年贺词、金融立法、就业与资本市场政策，以及美联储信号对市场的影响。",
+    "overview": "国内聚焦新年贺词、宏观政策与资本市场收官表现，同时关注就业战略、金融监管及科技产业动态。",
     "items": [
       {
-        "id": "55608c99272f2e3808c4",
-        "title": "国家主席习近平发表二〇二七年新年贺词",
-        "summary": "国家主席习近平发表二〇二七年新年贺词，回顾成就并展望新年。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2578821",
-        "publishedAt": "2026-12-31T17:52:51Z"
-      },
-      {
-        "id": "167679a2948224c3d24a",
-        "title": "三部金融领域重要法律完成制定修改",
-        "summary": "三部金融领域重要法律完成制定修改，完善金融监管与市场法治。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2578417",
-        "publishedAt": "2026-12-31T17:52:51Z"
-      },
-      {
-        "id": "515ced02d762e48f8d38",
-        "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
-        "summary": "美联储纪要显示几乎全体认为仍需加息，多数指出通胀回落停滞。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789260",
-        "publishedAt": "2026-12-31T17:52:51Z"
+        "id": "3c4aeca9fea587816413",
+        "title": "直播丨国家主席习近平发表二〇二七年新年贺词",
+        "summary": "国家主席习近平发表二〇二七年新年贺词，回顾成就并展望新年，引发广泛关注。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34813139",
+        "publishedAt": "2026-12-31T23:32:31Z"
       },
       {
         "id": "02ebba6900b70e3ed823",
         "title": "国常会：要深入实施就业优先战略，把促进高质量充分就业放在更加重要的位置",
-        "summary": "国常会部署就业优先战略，将高质量充分就业置于更重要位置。",
+        "summary": "国常会部署就业优先战略，强调把促进高质量充分就业放在更加重要位置。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2578885",
-        "publishedAt": "2026-12-31T17:52:51Z"
+        "publishedAt": "2026-12-31T23:32:31Z"
       },
       {
         "id": "0035de053d7b1b86a8f6",
         "title": "先行赔付21条出台，证监会明确从出资到追偿全流程规范",
-        "summary": "证监会出台先行赔付21条，规范从出资到追偿全流程。",
+        "summary": "证监会出台先行赔付21条，明确从出资到追偿全流程规范，强化投资者保护。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2578915",
-        "publishedAt": "2026-12-31T17:52:51Z"
+        "publishedAt": "2026-12-31T23:32:31Z"
       },
       {
         "id": "4c625aceceb230aaeb03",
         "title": "A股2026年收官：三大股指全线收涨，超4700股飘红",
-        "summary": "A股2026年收官，三大股指全线收涨，超4700只个股飘红。",
+        "summary": "A股2026年收官，三大股指全线收涨，超4700股飘红，市场情绪回暖。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34823971",
-        "publishedAt": "2026-12-31T17:52:51Z"
+        "publishedAt": "2026-12-31T23:32:31Z"
       },
       {
-        "id": "a2a57e892a95451d15fc",
-        "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
-        "summary": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美元涨破107。",
+        "id": "515ced02d762e48f8d38",
+        "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
+        "summary": "美联储纪要显示几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789207",
-        "publishedAt": "2026-12-31T17:52:51Z"
+        "url": "https://wallstreetcn.com/articles/3789260",
+        "publishedAt": "2026-12-31T23:32:31Z"
       },
       {
-        "id": "a2e3a36f7bf3a4871995",
-        "title": "一批国家标准2027年1月1日起实施，含儿童手表、汽车门把手、汽车辅助驾驶等",
-        "summary": "一批国家标准自2027年1月1日起实施，涉及儿童手表、汽车门把手等。",
+        "id": "9debf490bbdb737574fa",
+        "title": "美相关法案将禁止中国汽车在美销售，外交部：强烈不满，坚决反对",
+        "summary": "美相关法案将禁止中国汽车在美销售，外交部表示强烈不满并坚决反对。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34826077",
-        "publishedAt": "2026-12-31T17:52:51Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34823734",
+        "publishedAt": "2026-12-31T23:32:31Z"
+      },
+      {
+        "id": "f69d7173d7a62404a71d",
+        "title": "俄宣布新年期间特别军事行动全线临时停火",
+        "summary": "俄宣布新年期间特别军事行动全线临时停火，乌方指停火首日仍有3人死亡。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8zIQzPul1VI",
+        "publishedAt": "2026-12-31T23:32:31Z"
+      },
+      {
+        "id": "6549a3609e125452fd59",
+        "title": "LME铜价大涨5%，COMEX铜价飙升18%！美国对精炼铜开征15%进口税",
+        "summary": "LME铜价大涨5%，COMEX铜价飙升18%，美国对精炼铜开征15%进口税。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789292",
+        "publishedAt": "2026-12-31T23:32:31Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻关注美伊军事风险、俄乌停火与换俘、美国对古巴行动及多国谴责、加州风暴和克什米尔雪崩。",
+    "overview": "国际重点呈现美国贸易与外交政策调整、俄乌停火与换俘、中东局势及全球能源与气候风险。",
     "items": [
+      {
+        "id": "55fa546ee2af217899ad",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "特朗普提高对加拿大汽车关税，贸易战升级，专家称或冲击北美汽车产业链。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-31T15:26:28Z"
+      },
+      {
+        "id": "e632dad5a32097284ecf",
+        "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+        "summary": "乌克兰人在停电与袭击威胁中迎接新年，48小时停火结束后冲突恐再起。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+        "publishedAt": "2026-12-31T14:45:18Z"
+      },
+      {
+        "id": "218a65fe1cab5fc8d2f5",
+        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+        "summary": "俄乌在停火期间交换更多战俘，双方互相指责违反停火，乌称首日3人死亡。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-31T12:15:31Z"
+      },
       {
         "id": "7767c19e12275084cbd5",
         "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -82,22 +106,6 @@
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-31T04:33:17Z"
-      },
-      {
-        "id": "070da862eb8ee172be73",
-        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-        "summary": "特朗普被指权衡对伊朗新打击，国际油价应声上涨，布伦特原油年涨45%。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-        "publishedAt": "2026-12-31T09:05:15Z"
-      },
-      {
-        "id": "96c4fd735a20ac8ce600",
-        "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-        "summary": "俄乌互相指责违反停火，同时交换700名战俘，和谈仍陷僵局。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-        "publishedAt": "2026-12-31T08:05:31Z"
       },
       {
         "id": "9104ab2e8f467a85e748",
@@ -108,22 +116,6 @@
         "publishedAt": "2026-12-29T13:44:29Z"
       },
       {
-        "id": "09d7f76b66f505c5a50e",
-        "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-        "summary": "巴西、加拿大、墨西哥外长联合谴责美国袭击古巴，拉美协调立场。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-        "publishedAt": "2026-12-29T10:01:22Z"
-      },
-      {
-        "id": "f6ac478ae67cd5de6884",
-        "title": "Potentially catastrophic New Year’s storm threatens southern California",
-        "summary": "加州南部面临潜在灾难性新年风暴，发布疏散令，庆祝活动推迟。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-        "publishedAt": "2026-12-31T07:24:22Z"
-      },
-      {
         "id": "d41553df957927efe9f4",
         "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
         "summary": "印控克什米尔雪崩掩埋村庄，恐致至少65人死亡，救援持续进行。",
@@ -132,12 +124,20 @@
         "publishedAt": "2026-12-31T06:46:28Z"
       },
       {
-        "id": "f9167e6e3e1ea900f1d0",
-        "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-        "summary": "巴拿马前总统马蒂内利因洗钱罪被判10年，涉巴西奥德布雷希特贿赂。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-        "publishedAt": "2026-12-31T08:58:52Z"
+        "id": "f6ac478ae67cd5de6884",
+        "title": "Potentially catastrophic New Year’s storm threatens southern California",
+        "summary": "新年风暴威胁南加州，预报称或带来极端降雨和洪水，多地发布疏散令。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+        "publishedAt": "2026-12-31T11:56:16Z"
+      },
+      {
+        "id": "1bbd5677c9b12bab3945",
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "summary": "ChatGPT桌面端被指在关闭训练和分析情况下上传本地代码，引发隐私担忧。",
+        "source": "Hacker News",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "publishedAt": "2026-12-31T07:01:25Z"
       }
     ]
   }
