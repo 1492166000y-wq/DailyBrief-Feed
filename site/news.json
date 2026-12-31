@@ -1,84 +1,84 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "generatedAt": "2026-12-30T19:28:50Z",
+  "generatedAt": "2026-12-31T01:01:36Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "年末国内时政与宏观政策集中释放：央企稳市、明年新规、工资发放要求与行业监管构成主线，反腐、资本市场与产业科技动态同步推进。",
+    "overview": "国内聚焦资本市场国家队增持、美联储加息信号、古巴局势外交回应、外卖补贴新规及多起社会与科技事件。",
     "items": [
-      {
-        "id": "12f09f4418c662f4a75f",
-        "title": "人社部明确2027年工资发放要求",
-        "summary": "人社部明确2027年工资发放要求，涉及收入支付规范，关系劳动者权益与企业用工合规。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7722066651323269683/",
-        "publishedAt": "2026-12-30T19:28:50Z"
-      },
       {
         "id": "3f2dd52d901d5e297944",
         "title": "“国家队”发声！中国国新、中国诚通：继续增持中国股票资产",
-        "summary": "中国国新、中国诚通表态继续增持中国股票资产，以常态化稳市角色引入长期资本。",
+        "summary": "中国国新、中国诚通宣布继续增持股票资产，坚定看好资本市场。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3789227",
-        "publishedAt": "2026-12-30T19:28:50Z"
+        "publishedAt": "2026-12-31T01:01:36Z"
       },
       {
-        "id": "ad04ea26c563246ef8bc",
-        "title": "2027年这些新规将影响你我",
-        "summary": "2027年一批新规将施行，涉及民生、市场与公共服务，被梳理为来年政策看点。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%96%B0%E8%A7%84%E5%B0%86%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91%23",
-        "publishedAt": "2026-12-30T19:28:50Z"
-      },
-      {
-        "id": "37afbd4ce4d4190e848a",
-        "title": "福建省委原常委、省纪委原书记魏晓奎被查",
-        "summary": "福建省委原常委、省纪委原书记魏晓奎被查，反映纪检监察系统自身反腐持续深化。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34815302",
-        "publishedAt": "2026-12-30T19:28:50Z"
-      },
-      {
-        "id": "ec50bf1956ea849be9a7",
-        "title": "外卖补贴“十条”落地！禁止长期大额补贴，不得让商家骑手承担补贴成本",
-        "summary": "外卖补贴“十条”落地，禁止长期大额补贴，不得让商家骑手承担补贴成本，规范平台竞争。",
+        "id": "515ced02d762e48f8d38",
+        "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
+        "summary": "美联储纪要显示几乎全体官员认为仍需加息，多数指通胀回落停滞。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789237",
-        "publishedAt": "2026-12-30T19:28:50Z"
+        "url": "https://wallstreetcn.com/articles/3789260",
+        "publishedAt": "2026-12-31T01:01:36Z"
       },
       {
-        "id": "4215725c33fa21056a0e",
-        "title": "美团外卖、淘宝闪购被罚款200万元",
-        "summary": "美团外卖、淘宝闪购因平台经营问题被罚款200万元，指向平台监管持续加码。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%96%E3%80%81%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E8%A2%AB%E7%BD%9A%E6%AC%BE200%E4%B8%87%E5%85%83",
-        "publishedAt": "2026-12-30T19:28:50Z"
+        "id": "0a226a9c0c98e6aa17ee",
+        "title": "金正恩：中国国际地位和影响力日益提升，令朝鲜鼓舞",
+        "summary": "金正恩称中国国际地位和影响力日益提升，令朝鲜鼓舞。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8zIUitp2DLd",
+        "publishedAt": "2026-12-31T01:01:36Z"
+      },
+      {
+        "id": "ff9e9ff8d955cb8333cd",
+        "title": "外卖补贴“十条”落地！平台不得强制商家、骑手承担补贴成本",
+        "summary": "外卖补贴“十条”落地，平台不得强制商家、骑手承担补贴成本。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34816936",
+        "publishedAt": "2026-12-31T01:01:36Z"
+      },
+      {
+        "id": "ddf6f91f23fdb4eb7ddb",
+        "title": "古巴强硬回应：绝不投降！投降就背叛了革命先辈",
+        "summary": "古巴强硬回应美国施压，称绝不投降，投降就背叛革命先辈。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8zIPKsQGOUt",
+        "publishedAt": "2026-12-31T01:01:36Z"
       },
       {
         "id": "c31fd0186471dd7937a6",
         "title": "大理通报“女孩在精神病专科医院住院期间被猥亵”：嫌疑人被公诉，涉事院长、民警等被立案审查",
-        "summary": "大理通报女孩在精神病专科医院住院期间被猥亵案：嫌疑人被公诉，院长及民警等被立案审查。",
+        "summary": "大理通报女孩在精神病医院被猥亵案，嫌疑人被公诉，院长、民警等被立案审查。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34815844",
-        "publishedAt": "2026-12-30T19:28:50Z"
+        "publishedAt": "2026-12-31T01:01:36Z"
       },
       {
-        "id": "122805d5962c45b6e4a9",
-        "title": "洪磊任外交部副部长",
-        "summary": "洪磊任外交部副部长，属外交部高层人事调整，将影响外交事务分工布局。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7725020768161038390/",
-        "publishedAt": "2026-12-30T19:28:50Z"
+        "id": "f69d7173d7a62404a71d",
+        "title": "俄宣布新年期间特别军事行动全线临时停火",
+        "summary": "俄宣布新年期间特别军事行动全线临时停火。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8zIQzPul1VI",
+        "publishedAt": "2026-12-31T01:01:36Z"
+      },
+      {
+        "id": "7e9afeed4d5bdfb74b78",
+        "title": "2026营收破万亿！华为2027年战略定调：聚焦AI算力基建，突破供应瓶颈（附全文）",
+        "summary": "华为2026年营收破万亿，2027年战略聚焦AI算力基建与突破供应瓶颈。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789189",
+        "publishedAt": "2026-12-31T01:01:36Z"
       }
     ]
   },
   "global": {
-    "overview": "国际焦点集中于美国对古巴军事行动引发的外交反弹、俄乌在停火前相互打击，以及Snap儿童安全和解、谷歌AI代码失窃等科技治理议题。",
+    "overview": "国际关注美国对古巴军事行动引发多方谴责、加州风暴致玫瑰游行延期、苏丹冲突与俄乌停火进展。",
     "items": [
       {
         "id": "9104ab2e8f467a85e748",
         "title": "US isolated as UN security council members condemn attack on Cuba",
-        "summary": "联合国安理会紧急会议上美国因对古巴袭击遭孤立，多国谴责其违反国际法。",
+        "summary": "联合国安理会紧急会议上，美国因袭击古巴遭多国谴责孤立。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
         "publishedAt": "2026-12-29T13:44:29Z"
@@ -86,58 +86,58 @@
       {
         "id": "09d7f76b66f505c5a50e",
         "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-        "summary": "巴西、加拿大、墨西哥外长联合谴责美国袭击古巴，拉美国家协调立场升温。",
+        "summary": "巴西、加拿大、墨西哥外长联合谴责美国袭击古巴，拉美协调立场。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
         "publishedAt": "2026-12-29T10:01:22Z"
       },
       {
-        "id": "dbe8d826920db29bee5b",
-        "title": "Germany questions legality of US strikes on Cuba",
-        "summary": "德国质疑美国对古巴打击的合法性，称其缺乏国际法依据，欧洲批评增多。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-        "publishedAt": "2026-12-30T07:02:12Z"
+        "id": "519e4b0620959334a41a",
+        "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+        "summary": "加州“危及生命”风暴来袭，玫瑰游行137年来首次因天气延期。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+        "publishedAt": "2026-12-30T16:11:28Z"
       },
       {
-        "id": "facd983558727a67be58",
-        "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-        "summary": "瑞士提出斡旋美古危机，延续其长期在华盛顿与哈瓦那之间的外交中介角色。",
+        "id": "310af312d085f29daabf",
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+        "summary": "半岛电视台摄影师在苏丹东部酒店遭无人机袭击身亡。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-        "publishedAt": "2026-12-30T08:51:37Z"
+        "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+        "publishedAt": "2026-12-30T16:40:46Z"
       },
       {
-        "id": "a753d5de3a3ca38189ad",
-        "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
-        "summary": "俄乌新年停火前夕互施大规模导弹与无人机袭击，特朗普称普京希望结束战争。",
+        "id": "d3a66f8879eb8f1eacee",
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "summary": "俄在停火期开始前对乌发动大规模导弹和无人机袭击。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-        "publishedAt": "2026-12-30T08:02:46Z"
-      },
-      {
-        "id": "84012fb35da169cc4d40",
-        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
-        "summary": "Snap同意支付至多5亿美元和解多州儿童隐私诉讼，并承诺增加青少年安全功能。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
-        "publishedAt": "2026-12-30T08:26:17Z"
+        "publishedAt": "2026-12-30T15:18:16Z"
       },
       {
         "id": "92df4959a71140576889",
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "summary": "谷歌称圣诞节遭黑客入侵、尖端AI代码被盗，凸显前沿AI系统面临的安全风险。",
+        "summary": "谷歌称圣诞节遭黑客入侵，尖端AI代码被盗。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-30T02:47:35Z"
       },
       {
-        "id": "35fcf80720fdaded7837",
-        "title": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-        "summary": "土耳其称俄制S-400已运离该国，或为从美国采购F-35战机扫清障碍。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2026-12-30T01:01:00Z"
+        "id": "84012fb35da169cc4d40",
+        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+        "summary": "Snap同意支付至多5亿美元和解儿童隐私诉讼，并增加青少年安全功能。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+        "publishedAt": "2026-12-30T08:26:17Z"
+      },
+      {
+        "id": "2444badc91a06cf004f5",
+        "title": "Greece to enforce social media ban for under-15s from January 1",
+        "summary": "希腊将从1月1日起对15岁以下人群实施社交媒体禁令。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+        "publishedAt": "2026-12-30T12:35:04Z"
       }
     ]
   }
