@@ -1,34 +1,42 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T01:01:36Z",
+  "generatedAt": "2026-12-31T09:21:54Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦资本市场国家队增持、美联储加息信号、古巴局势外交回应、外卖补贴新规及多起社会与科技事件。",
+    "overview": "国内时政聚焦2027年全国两会时间公布、国防部重申藏南领土主权及中方回应美方汽车禁令。宏观与产业方面，美团等平台外卖补贴新规落地、三部金融法律完成制定修改、“国家队”继续增持股票资产。科技领域关注AI算力出口收紧、模型安全与网络攻击防范。",
     "items": [
+      {
+        "id": "d0e9392a333f32718590",
+        "title": "2027年全国两会召开时间公布",
+        "summary": "2027年全国两会召开时间公布，将按既定议程审议政府工作报告等。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7725362616503340584/",
+        "publishedAt": "2026-12-31T09:21:54Z"
+      },
+      {
+        "id": "6b2e9eb817519ba0d4c7",
+        "title": "国防部：藏南地区是中国领土",
+        "summary": "国防部重申藏南地区是中国领土，强调中方维护主权权益立场。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E8%97%8F%E5%8D%97%E5%9C%B0%E5%8C%BA%E6%98%AF%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%9C%9F",
+        "publishedAt": "2026-12-31T09:21:54Z"
+      },
+      {
+        "id": "8ee3c36061d187160e28",
+        "title": "中方回应“特朗普签署中国汽车禁令”",
+        "summary": "中方回应特朗普签署中国汽车禁令，表示将采取必要措施维护权益。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7725364479608753693/",
+        "publishedAt": "2026-12-31T09:21:54Z"
+      },
       {
         "id": "3f2dd52d901d5e297944",
         "title": "“国家队”发声！中国国新、中国诚通：继续增持中国股票资产",
-        "summary": "中国国新、中国诚通宣布继续增持股票资产，坚定看好资本市场。",
+        "summary": "中国国新、中国诚通表态继续增持中国股票资产，释放稳定市场信号。",
         "source": "华尔街见闻",
         "url": "https://wallstreetcn.com/articles/3789227",
-        "publishedAt": "2026-12-31T01:01:36Z"
-      },
-      {
-        "id": "515ced02d762e48f8d38",
-        "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
-        "summary": "美联储纪要显示几乎全体官员认为仍需加息，多数指通胀回落停滞。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789260",
-        "publishedAt": "2026-12-31T01:01:36Z"
-      },
-      {
-        "id": "0a226a9c0c98e6aa17ee",
-        "title": "金正恩：中国国际地位和影响力日益提升，令朝鲜鼓舞",
-        "summary": "金正恩称中国国际地位和影响力日益提升，令朝鲜鼓舞。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8zIUitp2DLd",
-        "publishedAt": "2026-12-31T01:01:36Z"
+        "publishedAt": "2026-12-31T09:21:54Z"
       },
       {
         "id": "ff9e9ff8d955cb8333cd",
@@ -36,49 +44,49 @@
         "summary": "外卖补贴“十条”落地，平台不得强制商家、骑手承担补贴成本。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34816936",
-        "publishedAt": "2026-12-31T01:01:36Z"
+        "publishedAt": "2026-12-31T09:21:54Z"
       },
       {
-        "id": "ddf6f91f23fdb4eb7ddb",
-        "title": "古巴强硬回应：绝不投降！投降就背叛了革命先辈",
-        "summary": "古巴强硬回应美国施压，称绝不投降，投降就背叛革命先辈。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8zIPKsQGOUt",
-        "publishedAt": "2026-12-31T01:01:36Z"
+        "id": "167679a2948224c3d24a",
+        "title": "三部金融领域重要法律完成制定修改",
+        "summary": "三部金融领域重要法律完成制定修改，金融法治体系进一步完善。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2578417",
+        "publishedAt": "2026-12-31T09:21:54Z"
       },
       {
-        "id": "c31fd0186471dd7937a6",
-        "title": "大理通报“女孩在精神病专科医院住院期间被猥亵”：嫌疑人被公诉，涉事院长、民警等被立案审查",
-        "summary": "大理通报女孩在精神病医院被猥亵案，嫌疑人被公诉，院长、民警等被立案审查。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34815844",
-        "publishedAt": "2026-12-31T01:01:36Z"
+        "id": "6fcbce8fcd22fb94c7e9",
+        "title": "美国精炼铜关税正式落地 自明年1月1日起加征15%关税！",
+        "summary": "美国自明年1月1日起对精炼铜加征15%关税，全球铜贸易格局或受扰动。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2578186",
+        "publishedAt": "2026-12-31T09:21:54Z"
       },
       {
-        "id": "f69d7173d7a62404a71d",
-        "title": "俄宣布新年期间特别军事行动全线临时停火",
-        "summary": "俄宣布新年期间特别军事行动全线临时停火。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8zIQzPul1VI",
-        "publishedAt": "2026-12-31T01:01:36Z"
-      },
-      {
-        "id": "7e9afeed4d5bdfb74b78",
-        "title": "2026营收破万亿！华为2027年战略定调：聚焦AI算力基建，突破供应瓶颈（附全文）",
-        "summary": "华为2026年营收破万亿，2027年战略聚焦AI算力基建与突破供应瓶颈。",
+        "id": "a1ecf9ecd051b266c50c",
+        "title": "美国收紧AI算力出口，东南亚数据中心半价甩卖",
+        "summary": "美国收紧AI算力出口，东南亚数据中心出现半价甩卖，算力链承压。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789189",
-        "publishedAt": "2026-12-31T01:01:36Z"
+        "url": "https://wallstreetcn.com/articles/3789208",
+        "publishedAt": "2026-12-31T09:21:54Z"
       }
     ]
   },
   "global": {
-    "overview": "国际关注美国对古巴军事行动引发多方谴责、加州风暴致玫瑰游行延期、苏丹冲突与俄乌停火进展。",
+    "overview": "国际要闻包括俄美乌三方会谈敲定、俄乌新年停火生效及美对古巴军事行动引发多国谴责。美国对精炼铜加征关税推升铜价，特朗普签署法案禁止中国汽车入美。技术领域，谷歌AI代码被盗、法国遭遇AI驱动网络攻击、希腊实施青少年社媒禁令。",
     "items": [
+      {
+        "id": "b89fb4678ec3f1c3e85f",
+        "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+        "summary": "俄乌新年停火初步显现维持迹象，双方此前仍发生致命交火。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T22:49:42Z"
+      },
       {
         "id": "9104ab2e8f467a85e748",
         "title": "US isolated as UN security council members condemn attack on Cuba",
-        "summary": "联合国安理会紧急会议上，美国因袭击古巴遭多国谴责孤立。",
+        "summary": "联合国安理会紧急会议上，美国因袭击古巴遭多国谴责而陷入孤立。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
         "publishedAt": "2026-12-29T13:44:29Z"
@@ -92,52 +100,44 @@
         "publishedAt": "2026-12-29T10:01:22Z"
       },
       {
-        "id": "519e4b0620959334a41a",
-        "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
-        "summary": "加州“危及生命”风暴来袭，玫瑰游行137年来首次因天气延期。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
-        "publishedAt": "2026-12-30T16:11:28Z"
-      },
-      {
-        "id": "310af312d085f29daabf",
-        "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-        "summary": "半岛电视台摄影师在苏丹东部酒店遭无人机袭击身亡。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-        "publishedAt": "2026-12-30T16:40:46Z"
-      },
-      {
-        "id": "d3a66f8879eb8f1eacee",
-        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-        "summary": "俄在停火期开始前对乌发动大规模导弹和无人机袭击。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-        "publishedAt": "2026-12-30T15:18:16Z"
+        "id": "73095b841d8df7945d10",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "summary": "特朗普签署法案禁止中国汽车进入美国市场至2042年，中方表示将维权。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T23:20:23Z"
       },
       {
         "id": "92df4959a71140576889",
         "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "summary": "谷歌称圣诞节遭黑客入侵，尖端AI代码被盗。",
+        "summary": "谷歌称圣诞节遭黑客入侵，尖端AI代码被盗，正评估安全影响。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-30T02:47:35Z"
       },
       {
-        "id": "84012fb35da169cc4d40",
-        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
-        "summary": "Snap同意支付至多5亿美元和解儿童隐私诉讼，并增加青少年安全功能。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
-        "publishedAt": "2026-12-30T08:26:17Z"
+        "id": "9da7db29e0d443f00525",
+        "title": "Dozens feared dead after avalanche buries Kashmir village",
+        "summary": "Rescue teams are trying to reach the area and the death toll has not yet been co",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-31T01:06:05Z"
       },
       {
-        "id": "2444badc91a06cf004f5",
-        "title": "Greece to enforce social media ban for under-15s from January 1",
-        "summary": "希腊将从1月1日起对15岁以下人群实施社交媒体禁令。",
+        "id": "684ff9494fb10ef64291",
+        "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+        "summary": "Around 60 people are feared killed by an avalanche in Gurez village of the dispu",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-        "publishedAt": "2026-12-30T12:35:04Z"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+        "publishedAt": "2026-12-31T01:03:59Z"
+      },
+      {
+        "id": "36a8e3644a848ca6f81e",
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "summary": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "publishedAt": "2026-12-31T01:00:47Z"
       }
     ]
   }
