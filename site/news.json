@@ -1,87 +1,103 @@
 {
   "version": 1,
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T09:21:54Z",
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T17:52:51Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内时政聚焦2027年全国两会时间公布、国防部重申藏南领土主权及中方回应美方汽车禁令。宏观与产业方面，美团等平台外卖补贴新规落地、三部金融法律完成制定修改、“国家队”继续增持股票资产。科技领域关注AI算力出口收紧、模型安全与网络攻击防范。",
+    "overview": "国内要闻聚焦新年贺词、金融立法、就业与资本市场政策，以及美联储信号对市场的影响。",
     "items": [
       {
-        "id": "d0e9392a333f32718590",
-        "title": "2027年全国两会召开时间公布",
-        "summary": "2027年全国两会召开时间公布，将按既定议程审议政府工作报告等。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7725362616503340584/",
-        "publishedAt": "2026-12-31T09:21:54Z"
-      },
-      {
-        "id": "6b2e9eb817519ba0d4c7",
-        "title": "国防部：藏南地区是中国领土",
-        "summary": "国防部重申藏南地区是中国领土，强调中方维护主权权益立场。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E8%97%8F%E5%8D%97%E5%9C%B0%E5%8C%BA%E6%98%AF%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%9C%9F",
-        "publishedAt": "2026-12-31T09:21:54Z"
-      },
-      {
-        "id": "8ee3c36061d187160e28",
-        "title": "中方回应“特朗普签署中国汽车禁令”",
-        "summary": "中方回应特朗普签署中国汽车禁令，表示将采取必要措施维护权益。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7725364479608753693/",
-        "publishedAt": "2026-12-31T09:21:54Z"
-      },
-      {
-        "id": "3f2dd52d901d5e297944",
-        "title": "“国家队”发声！中国国新、中国诚通：继续增持中国股票资产",
-        "summary": "中国国新、中国诚通表态继续增持中国股票资产，释放稳定市场信号。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789227",
-        "publishedAt": "2026-12-31T09:21:54Z"
-      },
-      {
-        "id": "ff9e9ff8d955cb8333cd",
-        "title": "外卖补贴“十条”落地！平台不得强制商家、骑手承担补贴成本",
-        "summary": "外卖补贴“十条”落地，平台不得强制商家、骑手承担补贴成本。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34816936",
-        "publishedAt": "2026-12-31T09:21:54Z"
+        "id": "55608c99272f2e3808c4",
+        "title": "国家主席习近平发表二〇二七年新年贺词",
+        "summary": "国家主席习近平发表二〇二七年新年贺词，回顾成就并展望新年。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2578821",
+        "publishedAt": "2026-12-31T17:52:51Z"
       },
       {
         "id": "167679a2948224c3d24a",
         "title": "三部金融领域重要法律完成制定修改",
-        "summary": "三部金融领域重要法律完成制定修改，金融法治体系进一步完善。",
+        "summary": "三部金融领域重要法律完成制定修改，完善金融监管与市场法治。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2578417",
-        "publishedAt": "2026-12-31T09:21:54Z"
+        "publishedAt": "2026-12-31T17:52:51Z"
       },
       {
-        "id": "6fcbce8fcd22fb94c7e9",
-        "title": "美国精炼铜关税正式落地 自明年1月1日起加征15%关税！",
-        "summary": "美国自明年1月1日起对精炼铜加征15%关税，全球铜贸易格局或受扰动。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2578186",
-        "publishedAt": "2026-12-31T09:21:54Z"
-      },
-      {
-        "id": "a1ecf9ecd051b266c50c",
-        "title": "美国收紧AI算力出口，东南亚数据中心半价甩卖",
-        "summary": "美国收紧AI算力出口，东南亚数据中心出现半价甩卖，算力链承压。",
+        "id": "515ced02d762e48f8d38",
+        "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
+        "summary": "美联储纪要显示几乎全体认为仍需加息，多数指出通胀回落停滞。",
         "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789208",
-        "publishedAt": "2026-12-31T09:21:54Z"
+        "url": "https://wallstreetcn.com/articles/3789260",
+        "publishedAt": "2026-12-31T17:52:51Z"
+      },
+      {
+        "id": "02ebba6900b70e3ed823",
+        "title": "国常会：要深入实施就业优先战略，把促进高质量充分就业放在更加重要的位置",
+        "summary": "国常会部署就业优先战略，将高质量充分就业置于更重要位置。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2578885",
+        "publishedAt": "2026-12-31T17:52:51Z"
+      },
+      {
+        "id": "0035de053d7b1b86a8f6",
+        "title": "先行赔付21条出台，证监会明确从出资到追偿全流程规范",
+        "summary": "证监会出台先行赔付21条，规范从出资到追偿全流程。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2578915",
+        "publishedAt": "2026-12-31T17:52:51Z"
+      },
+      {
+        "id": "4c625aceceb230aaeb03",
+        "title": "A股2026年收官：三大股指全线收涨，超4700股飘红",
+        "summary": "A股2026年收官，三大股指全线收涨，超4700只个股飘红。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34823971",
+        "publishedAt": "2026-12-31T17:52:51Z"
+      },
+      {
+        "id": "a2a57e892a95451d15fc",
+        "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
+        "summary": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美元涨破107。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789207",
+        "publishedAt": "2026-12-31T17:52:51Z"
+      },
+      {
+        "id": "a2e3a36f7bf3a4871995",
+        "title": "一批国家标准2027年1月1日起实施，含儿童手表、汽车门把手、汽车辅助驾驶等",
+        "summary": "一批国家标准自2027年1月1日起实施，涉及儿童手表、汽车门把手等。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34826077",
+        "publishedAt": "2026-12-31T17:52:51Z"
       }
     ]
   },
   "global": {
-    "overview": "国际要闻包括俄美乌三方会谈敲定、俄乌新年停火生效及美对古巴军事行动引发多国谴责。美国对精炼铜加征关税推升铜价，特朗普签署法案禁止中国汽车入美。技术领域，谷歌AI代码被盗、法国遭遇AI驱动网络攻击、希腊实施青少年社媒禁令。",
+    "overview": "国际要闻关注美伊军事风险、俄乌停火与换俘、美国对古巴行动及多国谴责、加州风暴和克什米尔雪崩。",
     "items": [
       {
-        "id": "b89fb4678ec3f1c3e85f",
-        "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-        "summary": "俄乌新年停火初步显现维持迹象，双方此前仍发生致命交火。",
+        "id": "7767c19e12275084cbd5",
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "summary": "伊朗称已“锁定目标”备战，此前特朗普据报考虑大规模打击，油价跳涨。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-30T22:49:42Z"
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-31T04:33:17Z"
+      },
+      {
+        "id": "070da862eb8ee172be73",
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "summary": "特朗普被指权衡对伊朗新打击，国际油价应声上涨，布伦特原油年涨45%。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "publishedAt": "2026-12-31T09:05:15Z"
+      },
+      {
+        "id": "96c4fd735a20ac8ce600",
+        "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+        "summary": "俄乌互相指责违反停火，同时交换700名战俘，和谈仍陷僵局。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+        "publishedAt": "2026-12-31T08:05:31Z"
       },
       {
         "id": "9104ab2e8f467a85e748",
@@ -100,44 +116,28 @@
         "publishedAt": "2026-12-29T10:01:22Z"
       },
       {
-        "id": "73095b841d8df7945d10",
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "summary": "特朗普签署法案禁止中国汽车进入美国市场至2042年，中方表示将维权。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-30T23:20:23Z"
-      },
-      {
-        "id": "92df4959a71140576889",
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "summary": "谷歌称圣诞节遭黑客入侵，尖端AI代码被盗，正评估安全影响。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-30T02:47:35Z"
-      },
-      {
-        "id": "9da7db29e0d443f00525",
-        "title": "Dozens feared dead after avalanche buries Kashmir village",
-        "summary": "Rescue teams are trying to reach the area and the death toll has not yet been co",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-31T01:06:05Z"
-      },
-      {
-        "id": "684ff9494fb10ef64291",
-        "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-        "summary": "Around 60 people are feared killed by an avalanche in Gurez village of the dispu",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-        "publishedAt": "2026-12-31T01:03:59Z"
-      },
-      {
-        "id": "36a8e3644a848ca6f81e",
-        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
-        "summary": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and",
+        "id": "f6ac478ae67cd5de6884",
+        "title": "Potentially catastrophic New Year’s storm threatens southern California",
+        "summary": "加州南部面临潜在灾难性新年风暴，发布疏散令，庆祝活动推迟。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
-        "publishedAt": "2026-12-31T01:00:47Z"
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+        "publishedAt": "2026-12-31T07:24:22Z"
+      },
+      {
+        "id": "d41553df957927efe9f4",
+        "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+        "summary": "印控克什米尔雪崩掩埋村庄，恐致至少65人死亡，救援持续进行。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+        "publishedAt": "2026-12-31T06:46:28Z"
+      },
+      {
+        "id": "f9167e6e3e1ea900f1d0",
+        "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+        "summary": "巴拿马前总统马蒂内利因洗钱罪被判10年，涉巴西奥德布雷希特贿赂。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+        "publishedAt": "2026-12-31T08:58:52Z"
       }
     ]
   }
