@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T23:32:31Z",
+  "generatedAt": "2027-01-01T06:47:31Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内聚焦新年贺词、宏观政策与资本市场收官表现，同时关注就业战略、金融监管及科技产业动态。",
+    "overview": "国内焦点集中于习近平二〇二七年新年贺词及“六个网”等表述，国常会部署就业优先战略；外交方面，中方强烈反对美国禁售中国汽车法案并称将反制。资本市场方面，A股2026年收官三大股指收涨，公募业绩榜单显示六成产品亏损；产业科技方面，特斯拉第三代Optimus首秀受关注，手机国补退出后多家厂商降价。",
     "items": [
       {
-        "id": "3c4aeca9fea587816413",
-        "title": "直播丨国家主席习近平发表二〇二七年新年贺词",
-        "summary": "国家主席习近平发表二〇二七年新年贺词，回顾成就并展望新年，引发广泛关注。",
+        "id": "f5110c1a052bcbfaa295",
+        "title": "视频丨国家主席习近平发表二〇二七年新年贺词",
+        "summary": "国家主席习近平发表二〇二七年新年贺词，回顾过去一年成就，号召奋进新征程，多个平台同步转载。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34813139",
-        "publishedAt": "2026-12-31T23:32:31Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34826298",
+        "publishedAt": "2027-01-01T06:47:31Z"
       },
       {
         "id": "02ebba6900b70e3ed823",
         "title": "国常会：要深入实施就业优先战略，把促进高质量充分就业放在更加重要的位置",
-        "summary": "国常会部署就业优先战略，强调把促进高质量充分就业放在更加重要位置。",
+        "summary": "国务院常务会议部署就业工作，要求深入实施就业优先战略，把促进高质量充分就业放在更重要位置。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2578885",
-        "publishedAt": "2026-12-31T23:32:31Z"
-      },
-      {
-        "id": "0035de053d7b1b86a8f6",
-        "title": "先行赔付21条出台，证监会明确从出资到追偿全流程规范",
-        "summary": "证监会出台先行赔付21条，明确从出资到追偿全流程规范，强化投资者保护。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2578915",
-        "publishedAt": "2026-12-31T23:32:31Z"
-      },
-      {
-        "id": "4c625aceceb230aaeb03",
-        "title": "A股2026年收官：三大股指全线收涨，超4700股飘红",
-        "summary": "A股2026年收官，三大股指全线收涨，超4700股飘红，市场情绪回暖。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34823971",
-        "publishedAt": "2026-12-31T23:32:31Z"
-      },
-      {
-        "id": "515ced02d762e48f8d38",
-        "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
-        "summary": "美联储纪要显示几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789260",
-        "publishedAt": "2026-12-31T23:32:31Z"
+        "publishedAt": "2027-01-01T06:47:31Z"
       },
       {
         "id": "9debf490bbdb737574fa",
         "title": "美相关法案将禁止中国汽车在美销售，外交部：强烈不满，坚决反对",
-        "summary": "美相关法案将禁止中国汽车在美销售，外交部表示强烈不满并坚决反对。",
+        "summary": "美国相关法案将禁止中国汽车在美销售，外交部表示强烈不满、坚决反对，称将维护自身正当权益。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34823734",
-        "publishedAt": "2026-12-31T23:32:31Z"
+        "publishedAt": "2027-01-01T06:47:31Z"
       },
       {
-        "id": "f69d7173d7a62404a71d",
-        "title": "俄宣布新年期间特别军事行动全线临时停火",
-        "summary": "俄宣布新年期间特别军事行动全线临时停火，乌方指停火首日仍有3人死亡。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8zIQzPul1VI",
-        "publishedAt": "2026-12-31T23:32:31Z"
+        "id": "4c625aceceb230aaeb03",
+        "title": "A股2026年收官：三大股指全线收涨，超4700股飘红",
+        "summary": "A股2026年收官，三大股指全线收涨，超过4700只个股飘红，市场交投活跃。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34823971",
+        "publishedAt": "2027-01-01T06:47:31Z"
       },
       {
-        "id": "6549a3609e125452fd59",
-        "title": "LME铜价大涨5%，COMEX铜价飙升18%！美国对精炼铜开征15%进口税",
-        "summary": "LME铜价大涨5%，COMEX铜价飙升18%，美国对精炼铜开征15%进口税。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789292",
-        "publishedAt": "2026-12-31T23:32:31Z"
+        "id": "e887cf7f40e40f0f869b",
+        "title": "2026公募业绩榜单出炉：杨宗昌包揽冠亚基，全市场六成产品亏损",
+        "summary": "2026年公募基金业绩榜单出炉，杨宗昌包揽冠亚军，但全市场约六成产品出现亏损。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2579110",
+        "publishedAt": "2027-01-01T06:47:31Z"
+      },
+      {
+        "id": "8d1aae0d10f204552926",
+        "title": "129万抗癌针进医保 降价超100万",
+        "summary": "一款原价逾百万元的抗癌针纳入医保，价格降幅超过100万元，患者负担有望大幅减轻。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87",
+        "publishedAt": "2027-01-01T06:47:31Z"
+      },
+      {
+        "id": "811a8fc26098062f77a5",
+        "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
+        "summary": "特斯拉第三代Optimus人形机器人首秀，球场穿裆过人动作引发网民热议。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2579128",
+        "publishedAt": "2027-01-01T06:47:31Z"
+      },
+      {
+        "id": "98802743bf7ce77b73b6",
+        "title": "手机国补退出多家厂商降价",
+        "summary": "手机国家补贴政策退出后，多家厂商下调产品售价，以应对消费需求变化。",
+        "source": "微博",
+        "url": "https://s.weibo.com/weibo?q=%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%A4%9A%E5%AE%B6%E5%8E%82%E5%95%86%E9%99%8D%E4%BB%B7",
+        "publishedAt": "2027-01-01T06:47:31Z"
       }
     ]
   },
   "global": {
-    "overview": "国际重点呈现美国贸易与外交政策调整、俄乌停火与换俘、中东局势及全球能源与气候风险。",
+    "overview": "国际焦点围绕美国对外政策：特朗普宣布从古巴撤侨并重启冷战时期反共法律，同时称尚未决定是否再打击伊朗，油价盘中跳涨。俄乌停火结束后民众面临停电与袭击威胁，双方在停火期内交换战俘。英国立法终身禁止向2008年后出生者售烟，成为全球第二个实施代际禁售的国家；地缘上，美对加拿大汽车加征关税至35%，印度克什米尔雪崩恐致至少60人死亡。",
     "items": [
       {
-        "id": "55fa546ee2af217899ad",
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "summary": "特朗普提高对加拿大汽车关税，贸易战升级，专家称或冲击北美汽车产业链。",
+        "id": "570c10d29128694f7c8e",
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "summary": "特朗普称美国正从古巴撤侨，并提及以色列情报称古巴可能威胁其佛罗里达庄园，以方前总理否认知情。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-31T15:26:28Z"
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-31T13:46:27Z"
+      },
+      {
+        "id": "423e396a017368376390",
+        "title": "Trump revives anti-communist Cold War law to",
+        "summary": "特朗普重启鲜用的冷战时期反共法律，批评者担忧该法将限制美国政治异见，构成对言论自由的攻击。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-31T22:10:00Z"
+      },
+      {
+        "id": "76d6adfe01c2f6a9adc6",
+        "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+        "summary": "特朗普表示暂无立即打击伊朗计划，德黑兰称“已准备好战争”，地区外交斡旋加紧。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+        "publishedAt": "2026-12-31T16:16:17Z"
       },
       {
         "id": "e632dad5a32097284ecf",
         "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-        "summary": "乌克兰人在停电与袭击威胁中迎接新年，48小时停火结束后冲突恐再起。",
+        "summary": "乌克兰民众在停电与袭击威胁中迎接新年，48小时停火结束后冲突恐再度升级。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
         "publishedAt": "2026-12-31T14:45:18Z"
       },
       {
+        "id": "25fb3bd21be034cebfec",
+        "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+        "summary": "英国立法永久禁止向2008年后出生者出售香烟，成为全球第二个实施代际禁烟令的国家。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+        "publishedAt": "2026-12-31T21:00:10Z"
+      },
+      {
+        "id": "55fa546ee2af217899ad",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "特朗普将加拿大汽车及零部件关税从25%上调至35%，贸易战升级，专家警告北美汽车供应链受扰。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-31T20:10:27Z"
+      },
+      {
+        "id": "e12b222b1921b917641e",
+        "title": "India news: Race to find 34 people missing under snow in Kashmir",
+        "summary": "印控克什米尔雪崩掩埋村庄，恐致至少65人死亡，救援因暴雪和低能见度受阻。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2026-12-31T21:22:00Z"
+      },
+      {
         "id": "218a65fe1cab5fc8d2f5",
         "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-        "summary": "俄乌在停火期间交换更多战俘，双方互相指责违反停火，乌称首日3人死亡。",
+        "summary": "俄乌在停火期内交换更多战俘，双方互相指责违反停火，乌方称停火首日已有3人死亡。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-31T12:15:31Z"
-      },
-      {
-        "id": "7767c19e12275084cbd5",
-        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-        "summary": "伊朗称已“锁定目标”备战，此前特朗普据报考虑大规模打击，油价跳涨。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-31T04:33:17Z"
-      },
-      {
-        "id": "9104ab2e8f467a85e748",
-        "title": "US isolated as UN security council members condemn attack on Cuba",
-        "summary": "联合国安理会紧急会议上，美国因袭击古巴遭多国谴责而陷入孤立。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-        "publishedAt": "2026-12-29T13:44:29Z"
-      },
-      {
-        "id": "d41553df957927efe9f4",
-        "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-        "summary": "印控克什米尔雪崩掩埋村庄，恐致至少65人死亡，救援持续进行。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-        "publishedAt": "2026-12-31T06:46:28Z"
-      },
-      {
-        "id": "f6ac478ae67cd5de6884",
-        "title": "Potentially catastrophic New Year’s storm threatens southern California",
-        "summary": "新年风暴威胁南加州，预报称或带来极端降雨和洪水，多地发布疏散令。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-        "publishedAt": "2026-12-31T11:56:16Z"
-      },
-      {
-        "id": "1bbd5677c9b12bab3945",
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "summary": "ChatGPT桌面端被指在关闭训练和分析情况下上传本地代码，引发隐私担忧。",
-        "source": "Hacker News",
-        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "publishedAt": "2026-12-31T07:01:25Z"
       }
     ]
   }
