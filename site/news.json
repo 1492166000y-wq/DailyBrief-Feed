@@ -1,143 +1,143 @@
 {
   "version": 1,
   "date": "2027-01-02",
-  "generatedAt": "2027-01-01T16:39:29Z",
+  "generatedAt": "2027-01-01T23:33:24Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内焦点集中在春运购票优化、医疗减负、科技产业动态与宏观政策部署，同时涵盖跨年活动与极端天气等社会议题。",
+    "overview": "美伊冲突升级主导时政头条，国内关注医保、产业政策与科技进展，美股美债及大宗商品波动反映宏观风险。",
     "items": [
       {
-        "id": "e1944b6354ab4a8ac77a",
-        "title": "12306优化候补购票，新增“接受夜间兑现”功能",
-        "summary": "12306优化候补购票，新增“接受夜间兑现”功能，提升春运购票成功率。",
+        "id": "07a40d4219aec1a17eb7",
+        "title": "美以对伊朗境内多个目标发动袭击",
+        "summary": "美以对伊朗境内多个目标发动袭击，中东局势急剧升级，多国关注冲突外溢风险。",
+        "source": "百度热搜",
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A2%83%E5%86%85%E5%A4%9A%E4%B8%AA%E7%9B%AE%E6%A0%87%E5%8F%91%E5%8A%A8%E8%A2%AD%E5%87%BB",
+        "publishedAt": "2027-01-01T23:33:24Z"
+      },
+      {
+        "id": "8cd4a70138a2a7520bdc",
+        "title": "百万“抗癌针”首进国家医保，上海迎来首批获益患者",
+        "summary": "百万“抗癌针”首次纳入国家医保，上海迎来首批获益患者，高价创新药可及性提升。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34832162",
-        "publishedAt": "2027-01-01T16:39:29Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34833189",
+        "publishedAt": "2027-01-01T23:33:24Z"
       },
       {
-        "id": "f9ca54fe774f95c98ef6",
-        "title": "129万抗癌针纳入医保后患者自付10万",
-        "summary": "129万元抗癌针纳入医保后患者自付约10万元，大幅减轻用药负担。",
-        "source": "微博",
-        "url": "https://s.weibo.com/weibo?q=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87%23",
-        "publishedAt": "2027-01-01T16:39:29Z"
-      },
-      {
-        "id": "a2fca916797d70c357e1",
-        "title": "单粒价格从300元降至62元，一款罕见病药的新年破冰",
-        "summary": "一款罕见病药单粒价格从300元降至62元，新年实现大幅降价。",
+        "id": "81ea2d38efea9a5dafea",
+        "title": "汽车门把手、辅助驾驶两项强制国标今日实施，对消费者和车企意味着什么？",
+        "summary": "汽车门把手、辅助驾驶两项强制国标今日实施，明确安全底线，影响车企设计与供应链。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34786415",
-        "publishedAt": "2027-01-01T16:39:29Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34821929",
+        "publishedAt": "2027-01-01T23:33:24Z"
       },
       {
-        "id": "48a79338fcc3f583819e",
-        "title": "【早报】国常会重磅部署，要深入实施就业优先战略；特朗普：尚未决定是否打击伊朗",
-        "summary": "国常会部署深入实施就业优先战略，特朗普称尚未决定是否打击伊朗。",
+        "id": "4492523079f761995f0e",
+        "title": "2026年造车新势力交付成绩单：零跑超100万辆摘销冠，鸿蒙智行超47万辆，小鹏超45万辆，小米超43万辆，理想超40万辆",
+        "summary": "2026年造车新势力成绩单：零跑超100万辆摘冠，鸿蒙智行、小鹏、小米、理想均超40万辆。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789375",
+        "publishedAt": "2027-01-01T23:33:24Z"
+      },
+      {
+        "id": "9e11cbc31640f8384320",
+        "title": "个税APP改叫“个人税费”：从“税”到“费”，变的是什么",
+        "summary": "个税APP更名为“个人税费”，从单一税种扩展到税费综合服务，优化纳税人办事体验。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34809003",
+        "publishedAt": "2027-01-01T23:33:24Z"
+      },
+      {
+        "id": "72a88aa17c6d63fd72a3",
+        "title": "展望2027：三大抓手，锚定国产算力进阶方向",
+        "summary": "展望2027年，三大抓手锚定国产算力进阶方向，产业政策与自主技术路径受关注。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2579095",
-        "publishedAt": "2027-01-01T16:39:29Z"
+        "url": "https://www.cls.cn/detail/2579178",
+        "publishedAt": "2027-01-01T23:33:24Z"
+      },
+      {
+        "id": "29ef2b584ceeda1b037a",
+        "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
+        "summary": "美股四连跌收官2026，标普全年仍涨6%；油价与美铜大涨，通胀预期重挫美债，美元全年涨超9%。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789302",
+        "publishedAt": "2027-01-01T23:33:24Z"
       },
       {
         "id": "0035de053d7b1b86a8f6",
         "title": "先行赔付21条出台，证监会明确从出资到追偿全流程规范",
-        "summary": "证监会出台先行赔付21条，明确从出资到追偿全流程规范。",
+        "summary": "证监会出台先行赔付21条，明确从出资到追偿全流程规范，强化投资者保护机制。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2578915",
-        "publishedAt": "2027-01-01T16:39:29Z"
-      },
-      {
-        "id": "811a8fc26098062f77a5",
-        "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
-        "summary": "特斯拉第三代Optimus首秀，全程自主无遥控，手部动作灵巧引发关注。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2579128",
-        "publishedAt": "2027-01-01T16:39:29Z"
-      },
-      {
-        "id": "6fadfbc5e793ce9d85a9",
-        "title": "赫格塞思带7娃赴特朗普跨年宴，网友：美版“葫芦娃他爹”",
-        "summary": "特斯拉亮出第三代“擎天柱”，全程自主无遥控，网友称真实得像在骗人。",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8zKstYH6Nue",
-        "publishedAt": "2027-01-01T16:39:29Z"
-      },
-      {
-        "id": "e406348704089ebba071",
-        "title": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\"",
-        "summary": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，跻身“AI四强”。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789368",
-        "publishedAt": "2027-01-01T16:39:29Z"
+        "publishedAt": "2027-01-01T23:33:24Z"
       }
     ]
   },
   "global": {
-    "overview": "国际新闻围绕中东与俄乌冲突、美国贸易政策、欧洲极端天气及选举前瞻展开，并关注教皇新年致辞等全球性事件。",
+    "overview": "伊朗局势、美国对加关税及多地自然灾害构成主要国际风险，AI 监管与网络安全议题升温。",
     "items": [
       {
-        "id": "f25978fb953963b41705",
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-        "summary": "以色列袭击加沙致至少18名巴勒斯坦人死亡，为以新政府上任后最血腥一日。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2027-01-01T08:22:45Z"
-      },
-      {
-        "id": "9c4ffa795a1ca7262f68",
-        "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
-        "summary": "以军空袭加沙致至少18人死亡，约旦河西岸定居者与士兵冲突。",
+        "id": "1cb9727138f3ee2095f0",
+        "title": "Explosions reported in Iranian cities after Trump meets with security aides",
+        "summary": "特朗普会见安全幕僚后，伊朗德黑兰、马什哈德据报发生爆炸，事态范围尚待核实。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-        "publishedAt": "2027-01-01T07:56:35Z"
+        "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+        "publishedAt": "2027-01-01T14:58:36Z"
       },
       {
-        "id": "e9361845c6e4c20f60a4",
-        "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-        "summary": "刚果（金）政府与叛军达成一个月“人道主义”停火，以应对埃博拉疫情。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-        "publishedAt": "2027-01-01T07:49:49Z"
-      },
-      {
-        "id": "25332446538c40dd6950",
-        "title": "Powerful storm threatens second tornado near Los Angeles",
-        "summary": "强风暴威胁洛杉矶附近再发龙卷风，南加州面临暴雨、大风和洪水。",
+        "id": "df89ffac8203e22c5fb7",
+        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "summary": "英国外交部称已临时撤出驻伊朗使馆人员，此举发生在伊朗多城传出爆炸报道之前。",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2027-01-01T08:37:30Z"
-      },
-      {
-        "id": "810b3ee2001a927714ee",
-        "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-        "summary": "特朗普上调加拿大汽车关税，贸易战升级，加汽车产业承压。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-        "publishedAt": "2027-01-01T06:16:47Z"
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2027-01-01T15:06:33Z"
       },
       {
         "id": "55fa546ee2af217899ad",
         "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "summary": "特朗普将加拿大汽车及零部件关税从25%上调至35%，北美供应链受扰。",
+        "summary": "特朗普将加拿大汽车及零部件关税从25%上调至35%，北美供应链受扰，贸易战升级。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-31T20:10:27Z"
       },
       {
-        "id": "cb67ca9e5398d2979ddd",
-        "title": "Pope Leo calls for peace and salvation in New Year's message",
-        "summary": "教皇利奥新年致辞呼吁和平与救赎，警告“权力崇拜”和技术进步无法带来救赎。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2027-01-01T08:24:00Z"
+        "id": "134c4ce4ef109f85c4bb",
+        "title": "Avalanches kill dozens in the Indian Himalayas",
+        "summary": "印度喜马拉雅地区雪崩致数十人死亡或失踪，偏远村庄被埋，救援受大雪和低温阻碍。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+        "publishedAt": "2027-01-01T15:13:48Z"
+      },
+      {
+        "id": "81db7c74ef74ec1ff466",
+        "title": "Virginia governor declares state of emergency to tackle cyber threats",
+        "summary": "弗吉尼亚州长因“日益升级的网络威胁”宣布紧急状态，系美国第五个应对AI网络攻击的州。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+        "publishedAt": "2027-01-01T09:41:06Z"
       },
       {
         "id": "2b6511a164d297d73ea6",
         "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-        "summary": "中国拟立法遏制失控AI模型，赋予北京关闭系统权力，或促中美安全 pact。",
+        "summary": "中国拟立法遏制失控AI模型，赋予监管部门关闭系统权力，或推动中美AI安全合作。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
         "publishedAt": "2027-01-01T06:11:33Z"
+      },
+      {
+        "id": "2472173f7e248f9b2e1a",
+        "title": "Severe storm washes out New Year celebrations across California",
+        "summary": "强风暴重创加州，引发洪水、泥石流、停电和暴雪，玫瑰碗游行及比赛史上首次推迟。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2027-01-01T14:38:00Z"
+      },
+      {
+        "id": "f10efcaf5723fbc9e5ef",
+        "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+        "summary": "联合国驻黎巴嫩维和部队授权结束后开始分阶段撤离，部分行动将持续至2027年底。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+        "publishedAt": "2027-01-01T12:18:34Z"
       }
     ]
   }
