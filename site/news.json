@@ -1,95 +1,95 @@
 {
   "version": 1,
   "date": "2027-01-02",
-  "generatedAt": "2027-01-01T23:33:24Z",
+  "generatedAt": "2027-01-02T06:02:59Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "美伊冲突升级主导时政头条，国内关注医保、产业政策与科技进展，美股美债及大宗商品波动反映宏观风险。",
+    "overview": "国内方面，美以重启对伊朗军事行动引发广泛关注，多源报道涉及空袭、领导人遇袭及伊朗反击；医疗领域，百万抗癌针纳入医保后患者受益；汽车产业，新势力2026年销量成绩单公布，多家车企创历史新高；科技领域，特斯拉Optimus首秀、AI生成内容及算力发展受关注。",
     "items": [
       {
-        "id": "07a40d4219aec1a17eb7",
-        "title": "美以对伊朗境内多个目标发动袭击",
-        "summary": "美以对伊朗境内多个目标发动袭击，中东局势急剧升级，多国关注冲突外溢风险。",
-        "source": "百度热搜",
-        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A2%83%E5%86%85%E5%A4%9A%E4%B8%AA%E7%9B%AE%E6%A0%87%E5%8F%91%E5%8A%A8%E8%A2%AD%E5%87%BB",
-        "publishedAt": "2027-01-01T23:33:24Z"
+        "id": "ec23cdde1b79d8d4bc57",
+        "title": "美以发动新一轮空袭，预计将持续数天，镐山核设施遭打击，以媒称伊最高领袖已死亡",
+        "summary": "美以发动新一轮空袭，预计持续数天，镐山核设施遭打击，以媒称伊朗最高领袖已死亡。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789384",
+        "publishedAt": "2027-01-02T06:02:59Z"
+      },
+      {
+        "id": "72bbdfe5e2d1fd53c1ee",
+        "title": "美伊局势升级！特朗普下令对伊发动新一轮空袭 伊朗强硬回击",
+        "summary": "美伊局势升级！特朗普下令对伊发动新一轮空袭，伊朗强硬回击。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2579338",
+        "publishedAt": "2027-01-02T06:02:59Z"
       },
       {
         "id": "8cd4a70138a2a7520bdc",
         "title": "百万“抗癌针”首进国家医保，上海迎来首批获益患者",
-        "summary": "百万“抗癌针”首次纳入国家医保，上海迎来首批获益患者，高价创新药可及性提升。",
+        "summary": "百万“抗癌针”首进国家医保，上海迎来首批获益患者，大幅减轻患者负担。",
         "source": "澎湃新闻",
         "url": "https://www.thepaper.cn/newsDetail_forward_34833189",
-        "publishedAt": "2027-01-01T23:33:24Z"
+        "publishedAt": "2027-01-02T06:02:59Z"
       },
       {
-        "id": "81ea2d38efea9a5dafea",
-        "title": "汽车门把手、辅助驾驶两项强制国标今日实施，对消费者和车企意味着什么？",
-        "summary": "汽车门把手、辅助驾驶两项强制国标今日实施，明确安全底线，影响车企设计与供应链。",
+        "id": "58ab3b55e3c57fada6c3",
+        "title": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高",
+        "summary": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34821929",
-        "publishedAt": "2027-01-01T23:33:24Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34834341",
+        "publishedAt": "2027-01-02T06:02:59Z"
       },
       {
-        "id": "4492523079f761995f0e",
-        "title": "2026年造车新势力交付成绩单：零跑超100万辆摘销冠，鸿蒙智行超47万辆，小鹏超45万辆，小米超43万辆，理想超40万辆",
-        "summary": "2026年造车新势力成绩单：零跑超100万辆摘冠，鸿蒙智行、小鹏、小米、理想均超40万辆。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789375",
-        "publishedAt": "2027-01-01T23:33:24Z"
+        "id": "811a8fc26098062f77a5",
+        "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
+        "summary": "特斯拉第三代Optimus震撼首秀，球场穿裆过人惊艳全网，展示机器人运动能力。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2579128",
+        "publishedAt": "2027-01-02T06:02:59Z"
       },
       {
-        "id": "9e11cbc31640f8384320",
-        "title": "个税APP改叫“个人税费”：从“税”到“费”，变的是什么",
-        "summary": "个税APP更名为“个人税费”，从单一税种扩展到税费综合服务，优化纳税人办事体验。",
+        "id": "99a5f3903f2f8960bec3",
+        "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
+        "summary": "安徽卫视跨年晚会全员AI？平台制作，主持人、演员及观众均为AI生成，引发热议。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34809003",
-        "publishedAt": "2027-01-01T23:33:24Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34833005",
+        "publishedAt": "2027-01-02T06:02:59Z"
       },
       {
         "id": "72a88aa17c6d63fd72a3",
         "title": "展望2027：三大抓手，锚定国产算力进阶方向",
-        "summary": "展望2027年，三大抓手锚定国产算力进阶方向，产业政策与自主技术路径受关注。",
+        "summary": "展望2027：三大抓手锚定国产算力进阶方向，推动核心技术自主创新。",
         "source": "财联社热门",
         "url": "https://www.cls.cn/detail/2579178",
-        "publishedAt": "2027-01-01T23:33:24Z"
+        "publishedAt": "2027-01-02T06:02:59Z"
       },
       {
-        "id": "29ef2b584ceeda1b037a",
-        "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
-        "summary": "美股四连跌收官2026，标普全年仍涨6%；油价与美铜大涨，通胀预期重挫美债，美元全年涨超9%。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789302",
-        "publishedAt": "2027-01-01T23:33:24Z"
-      },
-      {
-        "id": "0035de053d7b1b86a8f6",
-        "title": "先行赔付21条出台，证监会明确从出资到追偿全流程规范",
-        "summary": "证监会出台先行赔付21条，明确从出资到追偿全流程规范，强化投资者保护机制。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2578915",
-        "publishedAt": "2027-01-01T23:33:24Z"
+        "id": "6a9cc7193d494f30e410",
+        "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+        "summary": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法，称将损害全球产业链。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34832630",
+        "publishedAt": "2027-01-02T06:02:59Z"
       }
     ]
   },
   "global": {
-    "overview": "伊朗局势、美国对加关税及多地自然灾害构成主要国际风险，AI 监管与网络安全议题升温。",
+    "overview": "国际方面，美以对伊朗发动新一轮空袭，伊朗最高领袖据报遇袭，地区局势急剧升级；美国将加拿大汽车关税上调至35%，贸易战加剧；AI网络攻击威胁蔓延至美国多州，弗吉尼亚宣布紧急状态；此外，加州遭遇冬季风暴引发洪水泥石流，法国风暴致大面积停电，印度喜马拉雅雪崩致数十人遇难。",
     "items": [
       {
-        "id": "1cb9727138f3ee2095f0",
-        "title": "Explosions reported in Iranian cities after Trump meets with security aides",
-        "summary": "特朗普会见安全幕僚后，伊朗德黑兰、马什哈德据报发生爆炸，事态范围尚待核实。",
+        "id": "cadf685aef8868652d11",
+        "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+        "summary": "美以对伊朗发动新一轮空袭，据报 targeting 最高领袖，美军部署“炸弹之母”。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-        "publishedAt": "2027-01-01T14:58:36Z"
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "publishedAt": "2027-01-01T21:35:38Z"
       },
       {
-        "id": "df89ffac8203e22c5fb7",
-        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-        "summary": "英国外交部称已临时撤出驻伊朗使馆人员，此举发生在伊朗多城传出爆炸报道之前。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2027-01-01T15:06:33Z"
+        "id": "a125e7c4cf125f79c614",
+        "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+        "summary": "美以空袭针对伊朗最高领袖及其他官员，伊朗前核谈判代表贾利利身亡。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+        "publishedAt": "2027-01-01T19:52:07Z"
       },
       {
         "id": "55fa546ee2af217899ad",
@@ -98,14 +98,6 @@
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-31T20:10:27Z"
-      },
-      {
-        "id": "134c4ce4ef109f85c4bb",
-        "title": "Avalanches kill dozens in the Indian Himalayas",
-        "summary": "印度喜马拉雅地区雪崩致数十人死亡或失踪，偏远村庄被埋，救援受大雪和低温阻碍。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
-        "publishedAt": "2027-01-01T15:13:48Z"
       },
       {
         "id": "81db7c74ef74ec1ff466",
@@ -132,12 +124,20 @@
         "publishedAt": "2027-01-01T14:38:00Z"
       },
       {
-        "id": "f10efcaf5723fbc9e5ef",
-        "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-        "summary": "联合国驻黎巴嫩维和部队授权结束后开始分阶段撤离，部分行动将持续至2027年底。",
+        "id": "3a367ded375198eacb85",
+        "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+        "summary": "法国遭遇“前所未有的”风暴埃里克，致55万户断电，3人受伤，交通严重受阻。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-        "publishedAt": "2027-01-01T12:18:34Z"
+        "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+        "publishedAt": "2027-01-01T18:06:00Z"
+      },
+      {
+        "id": "134c4ce4ef109f85c4bb",
+        "title": "Avalanches kill dozens in the Indian Himalayas",
+        "summary": "印度喜马拉雅地区雪崩致数十人死亡或失踪，偏远村庄被埋，救援受大雪和低温阻碍。",
+        "source": "NPR World",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+        "publishedAt": "2027-01-01T15:13:48Z"
       }
     ]
   }
