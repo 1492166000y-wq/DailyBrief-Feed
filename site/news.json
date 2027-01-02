@@ -1,132 +1,124 @@
 {
   "version": 1,
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T06:02:59Z",
+  "generatedAt": "2027-01-02T13:37:48Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "国内方面，美以重启对伊朗军事行动引发广泛关注，多源报道涉及空袭、领导人遇袭及伊朗反击；医疗领域，百万抗癌针纳入医保后患者受益；汽车产业，新势力2026年销量成绩单公布，多家车企创历史新高；科技领域，特斯拉Optimus首秀、AI生成内容及算力发展受关注。",
+    "overview": "美以对伊朗发动新一轮空袭，伊朗最高领袖安危说法矛盾，能源与避险资产波动加剧；国内聚焦A股展望、芯片与算力产业及AI监管动向。",
     "items": [
       {
-        "id": "ec23cdde1b79d8d4bc57",
-        "title": "美以发动新一轮空袭，预计将持续数天，镐山核设施遭打击，以媒称伊最高领袖已死亡",
-        "summary": "美以发动新一轮空袭，预计持续数天，镐山核设施遭打击，以媒称伊朗最高领袖已死亡。",
-        "source": "华尔街见闻",
-        "url": "https://wallstreetcn.com/articles/3789384",
-        "publishedAt": "2027-01-02T06:02:59Z"
+        "id": "bb81e34ae385f27e48b8",
+        "title": "特朗普证实对伊朗发动新一轮军事打击",
+        "summary": "特朗普证实美以对伊朗发动新一轮军事打击，地区紧张迅速升级。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34837368",
+        "publishedAt": "2027-01-02T13:37:48Z"
       },
       {
-        "id": "72bbdfe5e2d1fd53c1ee",
-        "title": "美伊局势升级！特朗普下令对伊发动新一轮空袭 伊朗强硬回击",
-        "summary": "美伊局势升级！特朗普下令对伊发动新一轮空袭，伊朗强硬回击。",
+        "id": "cffd3a1d11b23000b578",
+        "title": "伊朗前科学技术部长身亡",
+        "summary": "伊朗前科学技术部长在袭击中身亡，其涉核与导弹背景受关注。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7726132274932974107/",
+        "publishedAt": "2027-01-02T13:37:48Z"
+      },
+      {
+        "id": "60e22982c0eb4e3339f2",
+        "title": "国际原子能机构：伊朗证实福尔多核设施遭袭",
+        "summary": "国际原子能机构称伊朗确认福尔多核设施遭到袭击。",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8zMLs0Gjnt1",
+        "publishedAt": "2027-01-02T13:37:48Z"
+      },
+      {
+        "id": "8bf43b5e9e5383fdaee6",
+        "title": "黑天鹅突袭全球市场",
+        "summary": "美以打击伊朗引发全球市场避险，原油与比特币剧烈波动。",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7726028791488102922/",
+        "publishedAt": "2027-01-02T13:37:48Z"
+      },
+      {
+        "id": "3ce7024e60f08bd6f0b5",
+        "title": "十大券商把脉2027年A股：结构性机会增多，下半年震荡向上概率更大",
+        "summary": "十大券商研判2027年A股：结构性机会增多，下半年或震荡上行。",
+        "source": "澎湃新闻",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34829481",
+        "publishedAt": "2027-01-02T13:37:48Z"
+      },
+      {
+        "id": "e4b15935e679081954cb",
+        "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
+        "summary": "纽约州AI安全新规生效，OpenAI等须在72小时内报告重大事故。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2579338",
-        "publishedAt": "2027-01-02T06:02:59Z"
+        "url": "https://www.cls.cn/detail/2579291",
+        "publishedAt": "2027-01-02T13:37:48Z"
       },
       {
-        "id": "8cd4a70138a2a7520bdc",
-        "title": "百万“抗癌针”首进国家医保，上海迎来首批获益患者",
-        "summary": "百万“抗癌针”首进国家医保，上海迎来首批获益患者，大幅减轻患者负担。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34833189",
-        "publishedAt": "2027-01-02T06:02:59Z"
-      },
-      {
-        "id": "58ab3b55e3c57fada6c3",
-        "title": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高",
-        "summary": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34834341",
-        "publishedAt": "2027-01-02T06:02:59Z"
-      },
-      {
-        "id": "811a8fc26098062f77a5",
-        "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
-        "summary": "特斯拉第三代Optimus震撼首秀，球场穿裆过人惊艳全网，展示机器人运动能力。",
+        "id": "618c5dac9173d92a8f3c",
+        "title": "【早报】商务部发声！坚决反对美2026年网联汽车安全法案，将适时公布反制措施；美国白宫宣布对加拿大乘用车加征关税",
+        "summary": "商务部反对美国网联汽车安全法案，白宫对加拿大汽车加征关税。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2579128",
-        "publishedAt": "2027-01-02T06:02:59Z"
+        "url": "https://www.cls.cn/detail/2579315",
+        "publishedAt": "2027-01-02T13:37:48Z"
       },
       {
-        "id": "99a5f3903f2f8960bec3",
-        "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
-        "summary": "安徽卫视跨年晚会全员AI？平台制作，主持人、演员及观众均为AI生成，引发热议。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34833005",
-        "publishedAt": "2027-01-02T06:02:59Z"
-      },
-      {
-        "id": "72a88aa17c6d63fd72a3",
-        "title": "展望2027：三大抓手，锚定国产算力进阶方向",
-        "summary": "展望2027：三大抓手锚定国产算力进阶方向，推动核心技术自主创新。",
-        "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2579178",
-        "publishedAt": "2027-01-02T06:02:59Z"
-      },
-      {
-        "id": "6a9cc7193d494f30e410",
-        "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
-        "summary": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法，称将损害全球产业链。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34832630",
-        "publishedAt": "2027-01-02T06:02:59Z"
+        "id": "2084448a629464539265",
+        "title": "美媒：重启打击后美国传话伊朗勿报复",
+        "summary": "美媒：重启打击后美国传话伊朗勿报复",
+        "source": "今日头条",
+        "url": "https://www.toutiao.com/trending/7726113115036716580/",
+        "publishedAt": "2027-01-02T13:37:48Z"
       }
     ]
   },
   "global": {
-    "overview": "国际方面，美以对伊朗发动新一轮空袭，伊朗最高领袖据报遇袭，地区局势急剧升级；美国将加拿大汽车关税上调至35%，贸易战加剧；AI网络攻击威胁蔓延至美国多州，弗吉尼亚宣布紧急状态；此外，加州遭遇冬季风暴引发洪水泥石流，法国风暴致大面积停电，印度喜马拉雅雪崩致数十人遇难。",
+    "overview": "美以空袭伊朗引发海湾报复与航班中断，多国呼吁克制；美国芯片出口法案生效、AI监管收紧及多国央行动态受关注。",
     "items": [
       {
-        "id": "cadf685aef8868652d11",
-        "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
-        "summary": "美以对伊朗发动新一轮空袭，据报 targeting 最高领袖，美军部署“炸弹之母”。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-        "publishedAt": "2027-01-01T21:35:38Z"
+        "id": "fe2e779a555132affc6c",
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "summary": "BBC梳理美以最新空袭伊朗已知情况，美方称动用了“炸弹之母”。",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2027-01-02T05:36:05Z"
       },
       {
-        "id": "a125e7c4cf125f79c614",
-        "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-        "summary": "美以空袭针对伊朗最高领袖及其他官员，伊朗前核谈判代表贾利利身亡。",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-        "publishedAt": "2027-01-01T19:52:07Z"
+        "id": "62fcce4e61ac002fff87",
+        "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
+        "summary": "伊朗称穆杰塔巴未身亡，特朗普称斩首行动成功率50%至70%。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "publishedAt": "2027-01-02T05:16:00Z"
+      },
+      {
+        "id": "a0f7e289cc265ba18bf1",
+        "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+        "summary": "分析指特朗普再袭伊朗领导层是高危赌注，海湾国家再面临风险。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+        "publishedAt": "2027-01-02T04:00:49Z"
       },
       {
         "id": "55fa546ee2af217899ad",
         "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "summary": "特朗普将加拿大汽车及零部件关税从25%上调至35%，北美供应链受扰，贸易战升级。",
+        "summary": "特朗普将加拿大汽车及零部件关税从25%上调至35%，贸易战升级。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-31T20:10:27Z"
       },
       {
-        "id": "81db7c74ef74ec1ff466",
-        "title": "Virginia governor declares state of emergency to tackle cyber threats",
-        "summary": "弗吉尼亚州长因“日益升级的网络威胁”宣布紧急状态，系美国第五个应对AI网络攻击的州。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-        "publishedAt": "2027-01-01T09:41:06Z"
-      },
-      {
-        "id": "2b6511a164d297d73ea6",
-        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-        "summary": "中国拟立法遏制失控AI模型，赋予监管部门关闭系统权力，或推动中美AI安全合作。",
-        "source": "The Guardian World",
-        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-        "publishedAt": "2027-01-01T06:11:33Z"
-      },
-      {
-        "id": "2472173f7e248f9b2e1a",
-        "title": "Severe storm washes out New Year celebrations across California",
-        "summary": "强风暴重创加州，引发洪水、泥石流、停电和暴雪，玫瑰碗游行及比赛史上首次推迟。",
+        "id": "1a9be49a18d6aae73cae",
+        "title": "India news: Modi calls for de-escalation amid renewed Iran war",
+        "summary": "莫迪呼吁美伊冲突降级，担忧能源成本与印度海外劳工受冲击。",
         "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2027-01-01T14:38:00Z"
+        "url": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2027-01-02T00:00:00Z"
       },
       {
         "id": "3a367ded375198eacb85",
         "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-        "summary": "法国遭遇“前所未有的”风暴埃里克，致55万户断电，3人受伤，交通严重受阻。",
+        "summary": "法国遭遇“前所未有”的风暴埃里克，55万户断电，交通受阻。",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
         "publishedAt": "2027-01-01T18:06:00Z"
@@ -134,10 +126,18 @@
       {
         "id": "134c4ce4ef109f85c4bb",
         "title": "Avalanches kill dozens in the Indian Himalayas",
-        "summary": "印度喜马拉雅地区雪崩致数十人死亡或失踪，偏远村庄被埋，救援受大雪和低温阻碍。",
+        "summary": "印度喜马拉雅地区雪崩致数十人死亡或失踪，救援受天气阻挠。",
         "source": "NPR World",
         "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
         "publishedAt": "2027-01-01T15:13:48Z"
+      },
+      {
+        "id": "2b6511a164d297d73ea6",
+        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+        "summary": "中国拟立法遏制失控AI模型，赋予监管部门关闭系统权力。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+        "publishedAt": "2027-01-01T06:11:33Z"
       }
     ]
   }
