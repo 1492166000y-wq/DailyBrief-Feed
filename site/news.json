@@ -1,140 +1,140 @@
 {
   "version": 1,
-  "date": "2027-01-02",
-  "generatedAt": "2027-01-02T13:37:48Z",
+  "date": "2027-01-03",
+  "generatedAt": "2027-01-02T19:25:04Z",
   "generationMode": "ai",
   "domestic": {
-    "overview": "美以对伊朗发动新一轮空袭，伊朗最高领袖安危说法矛盾，能源与避险资产波动加剧；国内聚焦A股展望、芯片与算力产业及AI监管动向。",
+    "overview": "国内舆论聚焦美以新一轮空袭伊朗及伊朗最高领袖生死传闻，同时关注中国海水制氢技术突破、美国新国会AI政策动向等科技与产业话题。",
     "items": [
       {
-        "id": "bb81e34ae385f27e48b8",
-        "title": "特朗普证实对伊朗发动新一轮军事打击",
-        "summary": "特朗普证实美以对伊朗发动新一轮军事打击，地区紧张迅速升级。",
+        "id": "ec23cdde1b79d8d4bc57",
+        "title": "美以发动新一轮空袭，预计将持续数天，镐山核设施遭打击，以媒称伊最高领袖已死亡",
+        "summary": "美以发动新一轮空袭，预计持续数天，镐山核设施遭打击，以媒称伊最高领袖已死亡。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789384",
+        "publishedAt": "2027-01-02T19:25:04Z"
+      },
+      {
+        "id": "3f0c79752ecae09e714e",
+        "title": "外交部回应美以再次打击伊朗：敦促立即停止军事行动，避免局面进一步恶化",
+        "summary": "外交部回应美以再次打击伊朗，敦促立即停止军事行动，避免局面进一步恶化。",
         "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34837368",
-        "publishedAt": "2027-01-02T13:37:48Z"
+        "url": "https://www.thepaper.cn/newsDetail_forward_34839965",
+        "publishedAt": "2027-01-02T19:25:04Z"
       },
       {
-        "id": "cffd3a1d11b23000b578",
-        "title": "伊朗前科学技术部长身亡",
-        "summary": "伊朗前科学技术部长在袭击中身亡，其涉核与导弹背景受关注。",
+        "id": "e990ea424883598e41a0",
+        "title": "中国海水直接制氢技术突破意味着什么",
+        "summary": "中国海水直接制氢技术取得突破，引发对其能源转型与产业意义的讨论。",
         "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7726132274932974107/",
-        "publishedAt": "2027-01-02T13:37:48Z"
+        "url": "https://www.toutiao.com/trending/7726017434171215375/",
+        "publishedAt": "2027-01-02T19:25:04Z"
       },
       {
-        "id": "60e22982c0eb4e3339f2",
-        "title": "国际原子能机构：伊朗证实福尔多核设施遭袭",
-        "summary": "国际原子能机构称伊朗确认福尔多核设施遭到袭击。",
+        "id": "e3849f89ce244469b417",
+        "title": "新一届美国国会1月3日中午上任，民主党候任议长已放话：终结伊朗战争、暂停先进AI研发",
+        "summary": "新一届美国国会1月3日上任，民主党候任议长放话终结伊朗战争、暂停先进AI研发。",
+        "source": "华尔街见闻",
+        "url": "https://wallstreetcn.com/articles/3789388",
+        "publishedAt": "2027-01-02T19:25:04Z"
+      },
+      {
+        "id": "4cfb75e72f3bee54bd2a",
+        "title": "实时更新丨伊朗革命卫队总司令驳斥穆杰塔巴被杀传闻",
+        "summary": "伊朗革命卫队总司令驳斥穆杰塔巴被杀传闻，最高领袖生死信息仍存分歧。",
         "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8zMLs0Gjnt1",
-        "publishedAt": "2027-01-02T13:37:48Z"
+        "url": "https://news.ifeng.com/loc/timeline/event/8r727OWpK5W",
+        "publishedAt": "2027-01-02T19:25:04Z"
       },
       {
-        "id": "8bf43b5e9e5383fdaee6",
-        "title": "黑天鹅突袭全球市场",
-        "summary": "美以打击伊朗引发全球市场避险，原油与比特币剧烈波动。",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7726028791488102922/",
-        "publishedAt": "2027-01-02T13:37:48Z"
-      },
-      {
-        "id": "3ce7024e60f08bd6f0b5",
-        "title": "十大券商把脉2027年A股：结构性机会增多，下半年震荡向上概率更大",
-        "summary": "十大券商研判2027年A股：结构性机会增多，下半年或震荡上行。",
-        "source": "澎湃新闻",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34829481",
-        "publishedAt": "2027-01-02T13:37:48Z"
-      },
-      {
-        "id": "e4b15935e679081954cb",
-        "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
-        "summary": "纽约州AI安全新规生效，OpenAI等须在72小时内报告重大事故。",
+        "id": "6bb444f1e2a29f636623",
+        "title": "AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态",
+        "summary": "AI网络攻击席卷美国政府系统，已有五州宣布进入紧急状态。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2579291",
-        "publishedAt": "2027-01-02T13:37:48Z"
+        "url": "https://www.cls.cn/detail/2579285",
+        "publishedAt": "2027-01-02T19:25:04Z"
       },
       {
-        "id": "618c5dac9173d92a8f3c",
-        "title": "【早报】商务部发声！坚决反对美2026年网联汽车安全法案，将适时公布反制措施；美国白宫宣布对加拿大乘用车加征关税",
-        "summary": "商务部反对美国网联汽车安全法案，白宫对加拿大汽车加征关税。",
+        "id": "169f2139953ad3ba6adc",
+        "title": "英国正式开启“无烟世代”：2009年后出生者终身不得购买香烟",
+        "summary": "英国正式开启“无烟世代”，2009年后出生者终身不得购买香烟。",
         "source": "财联社热门",
-        "url": "https://www.cls.cn/detail/2579315",
-        "publishedAt": "2027-01-02T13:37:48Z"
+        "url": "https://www.cls.cn/detail/2579296",
+        "publishedAt": "2027-01-02T19:25:04Z"
       },
       {
-        "id": "2084448a629464539265",
-        "title": "美媒：重启打击后美国传话伊朗勿报复",
-        "summary": "美媒：重启打击后美国传话伊朗勿报复",
-        "source": "今日头条",
-        "url": "https://www.toutiao.com/trending/7726113115036716580/",
-        "publishedAt": "2027-01-02T13:37:48Z"
+        "id": "72a88aa17c6d63fd72a3",
+        "title": "展望2027：三大抓手，锚定国产算力进阶方向",
+        "summary": "展望2027：三大抓手锚定国产算力进阶方向，产业升级路径受关注。",
+        "source": "财联社热门",
+        "url": "https://www.cls.cn/detail/2579178",
+        "publishedAt": "2027-01-02T19:25:04Z"
       }
     ]
   },
   "global": {
-    "overview": "美以空袭伊朗引发海湾报复与航班中断，多国呼吁克制；美国芯片出口法案生效、AI监管收紧及多国央行动态受关注。",
+    "overview": "国际社会高度关注美以恢复对伊朗军事打击，伊朗最高领袖据称身亡但未获证实，冲突外溢至海湾多国并冲击全球航空与能源市场；美国新国会即将上任，AI监管与芯片出口政策亦受瞩目。",
     "items": [
+      {
+        "id": "1dc6a75294fc01f67510",
+        "title": "Trump says Iran’s supreme leader is dead and that US military action will continue – live",
+        "summary": "特朗普称伊朗最高领袖已死，美军行动将继续；伊朗尚未证实，局势高度紧张。",
+        "source": "The Guardian World",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "publishedAt": "2027-01-02T11:10:31Z"
+      },
+      {
+        "id": "f7713a1b3a534cbca84a",
+        "title": "‘No cessation of fire’: Iran’s Supreme Leader orders troops",
+        "summary": "伊朗最高领袖下令部队继续战斗，拒绝停火，美以恢复打击后冲突升级。",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss",
+        "publishedAt": "2027-01-02T11:01:11Z"
+      },
       {
         "id": "fe2e779a555132affc6c",
         "title": "What we know about US and Israel's latest strikes on Iran",
-        "summary": "BBC梳理美以最新空袭伊朗已知情况，美方称动用了“炸弹之母”。",
+        "summary": "解析美以最新对伊打击：特朗普指控德黑兰策划暗杀并研发生化武器。",
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2027-01-02T05:36:05Z"
+        "publishedAt": "2027-01-02T09:48:09Z"
       },
       {
-        "id": "62fcce4e61ac002fff87",
-        "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
-        "summary": "伊朗称穆杰塔巴未身亡，特朗普称斩首行动成功率50%至70%。",
+        "id": "13d5701fcf0aa05bc926",
+        "title": "Global travel hit as US-Israeli strikes on Iran lead to multiple flight cancellations",
+        "summary": "美以空袭伊朗致中东多国航班取消，全球航空旅行受到显著冲击。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-        "publishedAt": "2027-01-02T05:16:00Z"
+        "url": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+        "publishedAt": "2027-01-02T09:31:26Z"
       },
       {
-        "id": "a0f7e289cc265ba18bf1",
-        "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
-        "summary": "分析指特朗普再袭伊朗领导层是高危赌注，海湾国家再面临风险。",
+        "id": "0cbd9137e37ede38d860",
+        "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+        "summary": "伊朗报复性打击波及沙特、阿曼、巴林等至少八国，美使馆与军事基地成目标。",
         "source": "The Guardian World",
-        "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
-        "publishedAt": "2027-01-02T04:00:49Z"
+        "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+        "publishedAt": "2027-01-02T09:07:59Z"
       },
       {
-        "id": "55fa546ee2af217899ad",
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "summary": "特朗普将加拿大汽车及零部件关税从25%上调至35%，贸易战升级。",
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-31T20:10:27Z"
-      },
-      {
-        "id": "1a9be49a18d6aae73cae",
-        "title": "India news: Modi calls for de-escalation amid renewed Iran war",
-        "summary": "莫迪呼吁美伊冲突降级，担忧能源成本与印度海外劳工受冲击。",
-        "source": "DW Top Stories",
-        "url": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-top-1022-rdf",
-        "publishedAt": "2027-01-02T00:00:00Z"
-      },
-      {
-        "id": "3a367ded375198eacb85",
-        "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-        "summary": "法国遭遇“前所未有”的风暴埃里克，55万户断电，交通受阻。",
+        "id": "918c2a191d6588f5a6b5",
+        "title": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+        "summary": "伊拉克十省遭袭至少42人死亡，美以恢复对伊战争后地区安全急剧恶化。",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-        "publishedAt": "2027-01-01T18:06:00Z"
+        "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+        "publishedAt": "2027-01-02T08:28:14Z"
       },
       {
-        "id": "134c4ce4ef109f85c4bb",
-        "title": "Avalanches kill dozens in the Indian Himalayas",
-        "summary": "印度喜马拉雅地区雪崩致数十人死亡或失踪，救援受天气阻挠。",
-        "source": "NPR World",
-        "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
-        "publishedAt": "2027-01-01T15:13:48Z"
+        "id": "79e14684ff1127dd0762",
+        "title": "Trump lets chip export bill become law without his signature",
+        "summary": "特朗普未签署即让芯片出口管制法案成法，美对华芯片出口限制进一步收紧。",
+        "source": "DW Top Stories",
+        "url": "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-top-1022-rdf",
+        "publishedAt": "2027-01-02T05:26:00Z"
       },
       {
         "id": "2b6511a164d297d73ea6",
         "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-        "summary": "中国拟立法遏制失控AI模型，赋予监管部门关闭系统权力。",
+        "summary": "中国拟立法遏制失控AI模型，赋予监管部门关闭系统权力，或推动中美安全 pact。",
         "source": "The Guardian World",
         "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
         "publishedAt": "2027-01-01T06:11:33Z"
